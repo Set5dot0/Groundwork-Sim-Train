@@ -1,0 +1,22 @@
+{
+  "hooks": [
+    {
+      "symbol": "train_reader",
+      "address": 5461992064,
+      "original": "5657534883ec20"
+    }
+  ],
+  "symbols": {
+    "train_reader_return": 5461992071,
+    "train_reader_alloc": 5518517936,
+    "train_reader_native_read": 5372428080,
+    "train_reader_native_vectored": 5421173792,
+    "train_reader_native_read_to_end": 5372370960,
+    "train_reader_native_last": 5464012608,
+    "train_reader_native_oom": 5523881877
+  },
+  "model_symbols": [
+    "quarry_asset_table",
+    "quarry_asset_table_end"
+  ]
+}

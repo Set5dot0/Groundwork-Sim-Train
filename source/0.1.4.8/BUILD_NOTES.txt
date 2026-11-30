@@ -1,0 +1,29 @@
+Windows x64 Groundwork Simulator 0.1.4.8 railway build
+
+Build with Python 3, GCC, GNU ld and objcopy on x86-64 Linux. Run from this
+directory inside the release folder. Supply your own original 0.1.4.8
+game executable and the Menu Map Selector v0.3.3 release.
+
+python3 build_railway.py --game /path/to/game.exe --selector /path/to/selector.zip --map ../../Flat_Railway_No_17_Freight_Quarry_Track.groundwork-simulator-map --companion-map ../../Flat_Railway_No_17_Freight.groundwork-simulator-map --asset-directory ../.. --previous ../../Rail_Patch_Data_0.1.4.7.json --mapping railway_hooks.json --output ../../Rail_Patch_Data.json --fixtures fixtures
+python3 split_patch_tail.py ../../Rail_Patch_Data.json
+
+The native mapping covers the exact 0.1.4.8 Windows executable. The
+on-foot movement function now supplies simulation in RCX at the start
+and RSI at the finish. The assembly replays the replaced instructions
+and keeps the native input frame in RDX at the capture site. Railway
+audio uses the current executable hash and soundTelemetryRva.
+
+Run the native resolver and MAIN MAP v2 identity checks against your
+original executable and the integration tests against the patched PE:
+
+python3 test_native_resolver.py /path/to/game.exe
+python3 test_main_map_identity.py /path/to/game.exe
+python3 test_camera_pe.py .
+python3 test_freight_hooks.py
+python3 test_reader.py --assets ../../Rail_Patch_Data.json --game fixtures/game-railway-test.exe --fixtures fixtures
+python3 test_payload_manifest.py ../.. /path/to/game.exe
+
+The generated game executable, linked objects and fixtures are local
+test products. Install the release from the extracted ZIP using its CMD
+launchers. The MAIN MAP v2 map-delta installer checks the exact map archive
+and project hashes before writing a separate railway map.

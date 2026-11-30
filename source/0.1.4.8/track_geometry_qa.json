@@ -1,0 +1,209 @@
+{
+  "sourcePanelSha256": "0069a436c960227e602c47214796c209c553fb693c4c28999ce0c601ed4ee964",
+  "sha256": "1e82f77824ca4d570b8cc2ab849a93f041c82e545a45b3ac97e511951b0dc8a8",
+  "bytes": 26782648,
+  "routeLengthM": 163.99908760980597,
+  "gaugeM": 1.435,
+  "railTopRelativeToTerrainM": 0.2998,
+  "mapEntityPosition": [
+    0,
+    0.2998,
+    0
+  ],
+  "mapEntityScale": 1.00439453125,
+  "mapEntityRotation": [
+    0,
+    0,
+    0
+  ],
+  "triangles": 536223,
+  "materials": [
+    {
+      "name": "Weathered rail steel",
+      "sourceTriangles": 78752,
+      "visibleSourceTriangles": 78752,
+      "bakedTriangles": 102512,
+      "bakedVertices": 77270,
+      "linearRgbMin": [
+        0.06996261328458786,
+        0.04106202721595764,
+        0.016662852838635445
+      ],
+      "linearRgbMax": [
+        0.17198443412780762,
+        0.08851758390665054,
+        0.07215991616249084
+      ]
+    },
+    {
+      "name": "Burnished railhead",
+      "sourceTriangles": 12960,
+      "visibleSourceTriangles": 12960,
+      "bakedTriangles": 12960,
+      "bakedVertices": 10550,
+      "linearRgbMin": [
+        0.37123674154281616,
+        0.38643473386764526,
+        0.3662470579147339
+      ],
+      "linearRgbMax": [
+        0.37123674154281616,
+        0.38643473386764526,
+        0.3662470579147339
+      ]
+    },
+    {
+      "name": "Seasoned oak sleepers",
+      "sourceTriangles": 21600,
+      "visibleSourceTriangles": 14526,
+      "bakedTriangles": 142614,
+      "bakedVertices": 109458,
+      "linearRgbMin": [
+        0.053330279886722565,
+        0.029770351946353912,
+        0.015350576490163803
+      ],
+      "linearRgbMax": [
+        0.21469444036483765,
+        0.1438620537519455,
+        0.0940413549542427
+      ]
+    },
+    {
+      "name": "Sawn oak ends",
+      "sourceTriangles": 3240,
+      "visibleSourceTriangles": 3240,
+      "bakedTriangles": 13014,
+      "bakedVertices": 9747,
+      "linearRgbMin": [
+        0.07055772095918655,
+        0.045059893280267715,
+        0.024628061801195145
+      ],
+      "linearRgbMax": [
+        0.15059128403663635,
+        0.10366979241371155,
+        0.0635538250207901
+      ]
+    },
+    {
+      "name": "Cast tie plate",
+      "sourceTriangles": 60480,
+      "visibleSourceTriangles": 60480,
+      "bakedTriangles": 60480,
+      "bakedVertices": 95904,
+      "linearRgbMin": [
+        0.0953078493475914,
+        0.08650339394807816,
+        0.07421988248825073
+      ],
+      "linearRgbMax": [
+        0.0953078493475914,
+        0.08650339394807816,
+        0.07421988248825073
+      ]
+    },
+    {
+      "name": "Forged fasteners",
+      "sourceTriangles": 111456,
+      "visibleSourceTriangles": 111456,
+      "bakedTriangles": 111456,
+      "bakedVertices": 177552,
+      "linearRgbMin": [
+        0.05447470769286156,
+        0.0481727309525013,
+        0.04090943932533264
+      ],
+      "linearRgbMax": [
+        0.05447470769286156,
+        0.0481727309525013,
+        0.04090943932533264
+      ]
+    },
+    {
+      "name": "Crushed stone",
+      "sourceTriangles": 25312,
+      "visibleSourceTriangles": 15069,
+      "bakedTriangles": 30655,
+      "bakedVertices": 31213,
+      "linearRgbMin": [
+        0.03662165254354477,
+        0.034134432673454285,
+        0.029541466385126114
+      ],
+      "linearRgbMax": [
+        0.268818199634552,
+        0.2565499246120453,
+        0.221774622797966
+      ]
+    },
+    {
+      "name": "Ferruginous stone",
+      "sourceTriangles": 16200,
+      "visibleSourceTriangles": 10908,
+      "bakedTriangles": 10908,
+      "bakedVertices": 25488,
+      "linearRgbMin": [
+        0.1746547669172287,
+        0.13287556171417236,
+        0.10223544389009476
+      ],
+      "linearRgbMax": [
+        0.1746547669172287,
+        0.13287556171417236,
+        0.10223544389009476
+      ]
+    },
+    {
+      "name": "Slate",
+      "sourceTriangles": 12150,
+      "visibleSourceTriangles": 9450,
+      "bakedTriangles": 9450,
+      "bakedVertices": 22140,
+      "linearRgbMin": [
+        0.09083695709705353,
+        0.09306477755308151,
+        0.09990081936120987
+      ],
+      "linearRgbMax": [
+        0.09083695709705353,
+        0.09306477755308151,
+        0.09990081936120987
+      ]
+    },
+    {
+      "name": "Pale granite",
+      "sourceTriangles": 21465,
+      "visibleSourceTriangles": 16659,
+      "bakedTriangles": 16659,
+      "bakedVertices": 39015,
+      "linearRgbMin": [
+        0.2232242375612259,
+        0.2050812542438507,
+        0.16827648878097534
+      ],
+      "linearRgbMax": [
+        0.2232242375612259,
+        0.2050812542438507,
+        0.16827648878097534
+      ]
+    },
+    {
+      "name": "Greywacke",
+      "sourceTriangles": 31590,
+      "visibleSourceTriangles": 25515,
+      "bakedTriangles": 25515,
+      "bakedVertices": 59535,
+      "linearRgbMin": [
+        0.1441214680671692,
+        0.13563744723796844,
+        0.11953917890787125
+      ],
+      "linearRgbMax": [
+        0.1441214680671692,
+        0.13563744723796844,
+        0.11953917890787125
+      ]
+    }
+  ]
+}

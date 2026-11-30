@@ -6,7 +6,7 @@ Groundwork Railway Shuttle is a work-in-progress Windows mod for Groundwork Simu
 
 ## Download and install
 
-Download `Groundwork_Railway_Shuttle_v0.2.6.zip` from [Releases](https://github.com/Set5dot0/Groundwork-Sim-Train/releases). The current train, map, sound and caboose features were built for **Groundwork Simulator 0.1.4.7 on Windows x64**.
+Download `Groundwork_Railway_Shuttle_v0.2.7.zip` from [Releases](https://github.com/Set5dot0/Groundwork-Sim-Train/releases). The current train, map, sound and caboose features were built for **Groundwork Simulator 0.1.4.8 on Windows x64**.
 
 1. Close the game and extract the ZIP to a folder.
 2. Run `Install_Railway_Shuttle.cmd` from the extracted folder.
@@ -15,16 +15,17 @@ Download `Groundwork_Railway_Shuttle_v0.2.6.zip` from [Releases](https://github.
 
 Press **E** or **F7** near the locomotive cab to board. Drive with the usual vehicle controls. While parked, press **E** or **F7** near the caboose's rear side steps to board, then walk through the open door. See [START_HERE.txt](START_HERE.txt) for controls, legacy builds and how to restore the original executable.
 
-The v0.2.6 doors sit open on visible hinges. Their collision bounds follow the new poses, so the clear-glass caboose still has a walkable interior. Boarding and collision passed offline tests. Live Windows Steam play remains unverified. The flatbed's equipment tie-downs are still in development.
+Version 0.2.7 supports the new 0.1.4.8 executable and retains the 0.1.4.7 installer. The caboose doors sit open on visible hinges. Their collision bounds follow the new poses, so the clear-glass caboose still has a walkable interior. Native camera, input, asset reading, boarding, collision and audio telemetry passed offline tests. Live Windows Steam play remains unverified. The MAIN MAP v2 installer verifies the base map archive before writing a separate railway map.
 
 ## Source code
 
 | Path | Contents |
 | --- | --- |
-| [source/0.1.4.7/](source/0.1.4.7/) | Train runtime, camera, collision, caboose, model tools and tests |
+| [source/0.1.4.8/](source/0.1.4.8/) | 0.1.4.8 runtime, native mappings and test tools |
+| [source/0.1.4.7/](source/0.1.4.7/) | 0.1.4.7 runtime and tests |
 | [source/main-map-installer/](source/main-map-installer/) | Go map installer and map-delta build tools |
 | [source/main-perimeter-stops/](source/main-perimeter-stops/) | Loading-stop route, animation data and generators |
 | [source/sound/](source/sound/) and [RailwaySound.cs](RailwaySound.cs) | Sound synthesis, player and audio tests |
 | [Railway_Shuttle.ps1](Railway_Shuttle.ps1), [RailwayPayload.ps1](RailwayPayload.ps1) and the root `.cmd` files | Windows launchers, installer and patch assembly |
 
-The release ZIP includes the models, sound effects, map files and compiled map installer. The mod uses your local game installation. The [build notes](source/0.1.4.7/BUILD_NOTES.txt) describe the inputs and offline checks. [SHA256SUMS](SHA256SUMS) contains the installer ZIP checksum.
+The release ZIP includes the models, sound effects, map files and compiled map installer. The mod uses your local game installation. The [build notes](source/0.1.4.8/BUILD_NOTES.txt) describe the inputs and offline checks. [SHA256SUMS](SHA256SUMS) contains the installer ZIP checksum.

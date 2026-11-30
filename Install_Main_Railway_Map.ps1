@@ -74,10 +74,11 @@ try {
             try { $_.Path -ieq $GameExe } catch { $false }
         })
         if ($running.Count -gt 0) { throw 'Close Groundwork Simulator and run the map installer again.' }
-        $spec = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'Rail_Patch_Data.json') -Raw | ConvertFrom-Json
-        if ($spec.gameVersion -ne '0.1.4.7') { throw 'Extract the matching Railway Shuttle v0.2.6 package.' }
+        . (Join-Path $PSScriptRoot 'Get-RailwayPatchSpecs.ps1')
+        $specs = @(Get-RailwayPatchSpecs $PSScriptRoot)
         $gameHash = (Get-FileHash -LiteralPath $GameExe -Algorithm SHA256).Hash.ToLowerInvariant()
-        $allowed = @($spec.variants | ForEach-Object { $_.outputSha256 })
+        $allowed = @($specs | Where-Object { $_.gameVersion -in @('0.1.4.7', '0.1.4.8') } |
+            ForEach-Object { $_.variants } | ForEach-Object { $_.outputSha256 })
         if ($Route -ne 'Stops') {
             $allowed += '116d25a7bf31e71643a28e063457baac9331288f2fe114d5f0bbd78f83c2cd2f'
         }

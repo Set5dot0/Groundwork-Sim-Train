@@ -1,0 +1,1235 @@
+{
+  "gameVersion": "0.1.4.7",
+  "previousRailwaySha256": [
+    "00e303ca1d4dd13e6ae9deb3b654b69252893445a47510f637e023275d471bbb",
+    "10f7c19efd459d6629ebbca5d16eed89255ec428fb851fa23348e355b877da69",
+    "116d25a7bf31e71643a28e063457baac9331288f2fe114d5f0bbd78f83c2cd2f",
+    "2c8f00de44f178317c565cc00684f33f68adf7464f332d02d67fea37ec0fd16c",
+    "5fd5950870ac89ce46bc0f4476d333254dd7cfae40e95f8bcfc8f022f68b6a71",
+    "6a1702f46e782799322a13e6716102a029e9c08f7eb5fc745aab44d99b224e97",
+    "71e2a31865c0b0738fd2ff204e43d33f1edb0df7a5c3ec58f9c40e3648b7e468",
+    "836b25af77d67c3898338261100a422c65de7e396da1847f3a75e730ceee038e",
+    "b5d9b6876637c34c4451f96eb52eb95c36ad5f071ae3c19b68c41b2df5be5875",
+    "c83af021f595e4f0c10ad443b9d9b5978fab78c82b748a991c7573d2586e16e3",
+    "d916df1c4436bc9775ca55ac5e1bb06fa749a280338eb512d046d255c6c1a8b6",
+    "f0d6edd4dfa3e670f91b7785fca6195a1d6b43c179acdb4a3a437eaf7cdca765",
+    "f6bf7be0ff2f08753161653f8228594b3e4a8f920e241e0678c8adce6679f4bf"
+  ],
+  "assets": [
+    {
+      "assetFile": "Quarry_No_17.glb",
+      "assetPath": "models/map/quarry/no17.glb",
+      "assetSha256": "26726407cdbcd239bb652b061723958aace89e74332365d742c2bc46557f1833"
+    },
+    {
+      "assetFile": "Quarry_Coal_Tender.glb",
+      "assetPath": "models/map/quarry/no17-tender.glb",
+      "assetSha256": "6831f0b45ded31e1205417267e7b704423a1d1b2d5ece5713d3b49b4558191e1"
+    },
+    {
+      "assetFile": "Flatbed.glb",
+      "assetPath": "models/map/quarry/no17-flatbed.glb",
+      "assetSha256": "693909aa3b87c0a4530d608446ed3bf83df962966c7be862d9fb593be809bb82"
+    },
+    {
+      "assetFile": "Hopper.glb",
+      "assetPath": "models/map/quarry/no17-hopper.glb",
+      "assetSha256": "b1c0f3cc4d354f9c9110a77d4012e3f27bce1af4cb3e18245bfaf7a781ceb2ed"
+    },
+    {
+      "assetFile": "Caboose.glb",
+      "assetPath": "models/map/quarry/no17-caboose.glb",
+      "assetSha256": "c47f1a265cc308ba1cb4d9b5cc34747ec9d1ced22a3dcee08bd6a93779f80bfc"
+    },
+    {
+      "assetFile": "Quarry_Freight_Track.glb",
+      "assetPath": "models/map/quarry/track.glb",
+      "assetSha256": "1e82f77824ca4d570b8cc2ab849a93f041c82e545a45b3ac97e511951b0dc8a8"
+    },
+    {
+      "assetFile": "Quarry_Main_Loop_Track.glb",
+      "assetPath": "models/map/quarry/main-loop.glb",
+      "assetSha256": "98f269a7788be11922989efbb009ebe3745963ce16d926aa2eaf16969ff45e29"
+    },
+    {
+      "assetFile": "Quarry_Main_Loop_Bridges.glb",
+      "assetPath": "models/map/quarry/main-bridges.glb",
+      "assetSha256": "6771dc011669e48699ad4bd349898ccd0343b1087095216acb04ebd9f094fb85"
+    },
+    {
+      "assetFile": "Quarry_Mountain_Track_01.glb",
+      "assetPath": "models/map/quarry/mountain_track_01.glb",
+      "assetSha256": "73d20c777f084977d126fa1090e0b7c45fbea86f1d54bf08f068ca8c45a98018"
+    },
+    {
+      "assetFile": "Quarry_Mountain_Bridge_01.glb",
+      "assetPath": "models/map/quarry/quarry-mountain-bridge-01.glb",
+      "assetSha256": "92b4f843c15c4c8394a340ed03821d8a8c036cb99bb3c9b0c0a37461a256c2c9"
+    },
+    {
+      "assetFile": "Quarry_Mountain_Track_02.glb",
+      "assetPath": "models/map/quarry/mountain_track_02.glb",
+      "assetSha256": "bdebe569907c97d14483d2a4b70689cbc6f5857aabb5e850eaa61569ec885a7d"
+    },
+    {
+      "assetFile": "Quarry_Mountain_Track_03.glb",
+      "assetPath": "models/map/quarry/mountain_track_03.glb",
+      "assetSha256": "43a51084030ce99f633a541e3ee43acccebe720392b21ef5388124b19857ce72"
+    },
+    {
+      "assetFile": "Quarry_Mountain_Track_04.glb",
+      "assetPath": "models/map/quarry/mountain_track_04.glb",
+      "assetSha256": "b6aa37371e6bb6044d6e12b09500c0ed45d6a4102766a2bff4fb075458defdaf"
+    },
+    {
+      "assetFile": "Quarry_Mountain_Bridge_02.glb",
+      "assetPath": "models/map/quarry/quarry-mountain-bridge-02.glb",
+      "assetSha256": "b0b881a9098c8c48ae84e199437b871f714650068a046b4aca7217d6716ba33f"
+    },
+    {
+      "assetFile": "Quarry_Mountain_Bridge_03.glb",
+      "assetPath": "models/map/quarry/quarry-mountain-bridge-03.glb",
+      "assetSha256": "e9c0bb0f447e479b97aba839491ea90eb22e9e31b5005f4a91997433e4c021a3"
+    },
+    {
+      "assetFile": "Quarry_Mountain_Bridge_04.glb",
+      "assetPath": "models/map/quarry/quarry-mountain-bridge-04.glb",
+      "assetSha256": "18d3f152151fbfd7d6a5284b0e329f4c8d2eafb11f5d4dc4948443f14886ee6d"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Track_01.glb",
+      "assetPath": "models/map/quarry/perimeter_track_01.glb",
+      "assetSha256": "82ed17b80798dec6801a91adc9bbb9ee24c73d879fdd7d11755c7dd1d1e1280f"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Track_02.glb",
+      "assetPath": "models/map/quarry/perimeter_track_02.glb",
+      "assetSha256": "39e826d222b2a20da544e378d4d8dcb9f05ca9ae354902d96c876e5c8545db65"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Track_03.glb",
+      "assetPath": "models/map/quarry/perimeter_track_03.glb",
+      "assetSha256": "456ac38c3d0b4a6886b0b32b022b8401548a88aebbf61982353e7c4cf8372ac4"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Track_04.glb",
+      "assetPath": "models/map/quarry/perimeter_track_04.glb",
+      "assetSha256": "32bea41743edb288eb17ede78a65b79a9e34823fe326fdc8e380cd5533dad76c"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Track_05.glb",
+      "assetPath": "models/map/quarry/perimeter_track_05.glb",
+      "assetSha256": "884410fe78319779620bc52474ef4b7d993d64e347ccd374dc89fe4a777c1c2d"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Track_06.glb",
+      "assetPath": "models/map/quarry/perimeter_track_06.glb",
+      "assetSha256": "e41e89b279ce05c775111b6172460e350c4739ff8e7fca7521f7e54d4c0c82dc"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Track_07.glb",
+      "assetPath": "models/map/quarry/perimeter_track_07.glb",
+      "assetSha256": "d0ac69c50d4c0cc1c94d45eca3c627cc32e01975094b5db307a180b33343f8e8"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Track_08.glb",
+      "assetPath": "models/map/quarry/perimeter_track_08.glb",
+      "assetSha256": "f797366f5a24f03b430bdf8478fa734689125e21ea6aed10ca28e1a7d0b158bf"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Track_09.glb",
+      "assetPath": "models/map/quarry/perimeter_track_09.glb",
+      "assetSha256": "10975b0c9e2097df1b4eba5d6a76ca14cdd6f6ab34ad57947432dd52f3f45ad9"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Track_10.glb",
+      "assetPath": "models/map/quarry/perimeter_track_10.glb",
+      "assetSha256": "b4752eadc31b700ad34ceb2dc1a6d301a175bcce8a7d555ccba2c842afa2f8e1"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Track_11.glb",
+      "assetPath": "models/map/quarry/perimeter_track_11.glb",
+      "assetSha256": "4eeb77224127ecaa2b011ace069f31e15287d082ee7adc193d7a4bd01239a72b"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Track_12.glb",
+      "assetPath": "models/map/quarry/perimeter_track_12.glb",
+      "assetSha256": "4975750d92255615c6120d2b8af531a6879f4673d2581335cb37af0441c9ea92"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Track_13.glb",
+      "assetPath": "models/map/quarry/perimeter_track_13.glb",
+      "assetSha256": "2828d7ca8ea8063bd655164a76f58be7bbb7ca5e43ec870a4e91117173c0cccb"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Bridge_01_01.glb",
+      "assetPath": "models/map/quarry/quarry-perimeter-bridge-01-01.glb",
+      "assetSha256": "1c8605354bd21b3e274d959fdffb4adc1cd70403122f193de650e4df7270ef61"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Bridge_02_01.glb",
+      "assetPath": "models/map/quarry/quarry-perimeter-bridge-02-01.glb",
+      "assetSha256": "6bf1f6ce9de802be64060e27a2aca20a27cd317cfa1d648d89d8c2b5be980dd7"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Bridge_03_01.glb",
+      "assetPath": "models/map/quarry/quarry-perimeter-bridge-03-01.glb",
+      "assetSha256": "26d66e6a9597898540a448f929596fcc6727b478ac3dda5fb42b394d2063cde2"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Bridge_04_01.glb",
+      "assetPath": "models/map/quarry/quarry-perimeter-bridge-04-01.glb",
+      "assetSha256": "6fccd6d18a5226087261555f68b88ff687cb5cb66c464a4b51356d5aabe45b7f"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Bridge_05_01.glb",
+      "assetPath": "models/map/quarry/quarry-perimeter-bridge-05-01.glb",
+      "assetSha256": "3eee4476c281c43dcade1f1df0b81a4690fd371eba2959f10e84223c85435335"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Bridge_06_01.glb",
+      "assetPath": "models/map/quarry/quarry-perimeter-bridge-06-01.glb",
+      "assetSha256": "7f89a9205f1321611866877973d9e1eeaeb47eab9f45572efb363bb3f68a09bf"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Bridge_07_01.glb",
+      "assetPath": "models/map/quarry/quarry-perimeter-bridge-07-01.glb",
+      "assetSha256": "872eba8b8cdd40c49483f163ac1126e2845c7aee291379bb723efc878fea3674"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Bridge_08_01.glb",
+      "assetPath": "models/map/quarry/quarry-perimeter-bridge-08-01.glb",
+      "assetSha256": "a1412028f6fbe45b9ca221f358af539f65be7a85d86105386b1096a8b617f593"
+    },
+    {
+      "assetFile": "Quarry_Perimeter_Bridge_09_01.glb",
+      "assetPath": "models/map/quarry/quarry-perimeter-bridge-09-01.glb",
+      "assetSha256": "6dae85ce96d15470c2732ccec317cb5a052a5d868a9bb6606849a70c29d45a1d"
+    },
+    {
+      "assetFile": "Quarry_West_Loading_Stop.glb",
+      "assetPath": "models/map/quarry/west_loading_stop.glb",
+      "assetSha256": "a7b291c845b1ba3d28742efab2fd2b39e15bc69cf4c1f80f788405c06e2d9388"
+    },
+    {
+      "assetFile": "Quarry_East_Loading_Stop.glb",
+      "assetPath": "models/map/quarry/east_loading_stop.glb",
+      "assetSha256": "18037214a6f099e42f2d7304a913c6549174591217ec522aa7bab85e7568910d"
+    },
+    {
+      "assetFile": "Quarry_No_17_Body.glb",
+      "assetPath": "models/map/quarry/anim_quarry_no_17_body.glb",
+      "assetSha256": "f37aa08856ee89e1c2280d227e0ca93536a8ce9cafee0c4708cbc479ced12519"
+    },
+    {
+      "assetFile": "Quarry_Coal_Tender_Body.glb",
+      "assetPath": "models/map/quarry/anim_quarry_coal_tender_body.glb",
+      "assetSha256": "26dcb761a42440bc2ff2a0200efb388db1196ea4059f8ce099eccb43865e32ea"
+    },
+    {
+      "assetFile": "Flatbed_Body.glb",
+      "assetPath": "models/map/quarry/anim_flatbed_body.glb",
+      "assetSha256": "516c37f4a9ffe6a6c6c5d5f291f54587996af1ac5b68eb8dfb0ab7f5458ad902"
+    },
+    {
+      "assetFile": "Hopper_Body.glb",
+      "assetPath": "models/map/quarry/anim_hopper_body.glb",
+      "assetSha256": "3d31d68ddbe08098a13428c658e725a881500d06f9df880dfeca42d1eef72e4a"
+    },
+    {
+      "assetFile": "Caboose_Body.glb",
+      "assetPath": "models/map/quarry/anim_caboose_body.glb",
+      "assetSha256": "ce9ca29941100b48be142be5252ab069aed46b264007eaae83a6a9ad31f172aa"
+    },
+    {
+      "assetFile": "Quarry_No_17_Driving_axle_1.glb",
+      "assetPath": "models/map/quarry/anim_quarry_no_17_driving_axle_1.glb",
+      "assetSha256": "98367c11d2f567a3819c743b25ac80b8265ed051c87838268efd4187a69f7f5d"
+    },
+    {
+      "assetFile": "Quarry_No_17_Driving_axle_2.glb",
+      "assetPath": "models/map/quarry/anim_quarry_no_17_driving_axle_2.glb",
+      "assetSha256": "4f10a4ac0dd9bdfd045d86d3375ad45b077f891a21ff57bd5a454dae4acd688d"
+    },
+    {
+      "assetFile": "Quarry_No_17_Driving_axle_3.glb",
+      "assetPath": "models/map/quarry/anim_quarry_no_17_driving_axle_3.glb",
+      "assetSha256": "1254a9460b0e94cc4011685baf134d390edccf2a7d6e1a024ecbf7d424ad0f0a"
+    },
+    {
+      "assetFile": "Quarry_No_17_Coupling_rod_left.glb",
+      "assetPath": "models/map/quarry/anim_quarry_no_17_coupling_rod_left.glb",
+      "assetSha256": "5594a01f771246586e5199c5488103487ae7102d812a0145b086a50aee2c7fc1"
+    },
+    {
+      "assetFile": "Quarry_No_17_Connecting_rod_left.glb",
+      "assetPath": "models/map/quarry/anim_quarry_no_17_connecting_rod_left.glb",
+      "assetSha256": "c457c8fc9e8fc1592feed687fc9e3dee6dab1111574d35c571968cd18423939f"
+    },
+    {
+      "assetFile": "Quarry_No_17_Crosshead_and_piston_left.glb",
+      "assetPath": "models/map/quarry/anim_quarry_no_17_crosshead_and_piston_left.glb",
+      "assetSha256": "1ceabeb138bc45b37c0243faffec1a984e29159ff07e0856112c0fc12e31b121"
+    },
+    {
+      "assetFile": "Quarry_No_17_Coupling_rod_right.glb",
+      "assetPath": "models/map/quarry/anim_quarry_no_17_coupling_rod_right.glb",
+      "assetSha256": "2ab3290925103ff4612f79206a85b5a5aaf8f048705ab6b81ad6780a8a835ed4"
+    },
+    {
+      "assetFile": "Quarry_No_17_Connecting_rod_right.glb",
+      "assetPath": "models/map/quarry/anim_quarry_no_17_connecting_rod_right.glb",
+      "assetSha256": "e5086cec6ec8dde186ee52ab394dc174e8967d98bf9509ab2df6700d2b598a9f"
+    },
+    {
+      "assetFile": "Quarry_No_17_Crosshead_and_piston_right.glb",
+      "assetPath": "models/map/quarry/anim_quarry_no_17_crosshead_and_piston_right.glb",
+      "assetSha256": "8508be0d5f085f4dc6beb27dab2b6a33b60e5609c2503cef8649c23e56ea6b97"
+    },
+    {
+      "assetFile": "Quarry_Coal_Tender_Tender_axle_1.glb",
+      "assetPath": "models/map/quarry/anim_quarry_coal_tender_tender_axle_1.glb",
+      "assetSha256": "50f7e40cb71abbcae4c1008c682506828f78f2cf2695679d5ae93224e98ae2f5"
+    },
+    {
+      "assetFile": "Quarry_Coal_Tender_Tender_axle_2.glb",
+      "assetPath": "models/map/quarry/anim_quarry_coal_tender_tender_axle_2.glb",
+      "assetSha256": "6e3bbdeb9f7cb406e5271374f53717fa4813d87179920938c27033cd86a67812"
+    },
+    {
+      "assetFile": "Flatbed_Flatbed_axle_1.glb",
+      "assetPath": "models/map/quarry/anim_flatbed_flatbed_axle_1.glb",
+      "assetSha256": "ab9cf57e2086a579857fed69c685e25168c1f491e854e7c340ab440625782c56"
+    },
+    {
+      "assetFile": "Flatbed_Flatbed_axle_2.glb",
+      "assetPath": "models/map/quarry/anim_flatbed_flatbed_axle_2.glb",
+      "assetSha256": "30459fd84659f7d6faf66057da7fa01e7ecf68d9d6ae438535d78156cadc7142"
+    },
+    {
+      "assetFile": "Hopper_Hopper_axle_1.glb",
+      "assetPath": "models/map/quarry/anim_hopper_hopper_axle_1.glb",
+      "assetSha256": "0ff96c2f30c17a9824054399a57b01d410833db9e615a72da017362e64b441d5"
+    },
+    {
+      "assetFile": "Hopper_Hopper_axle_2.glb",
+      "assetPath": "models/map/quarry/anim_hopper_hopper_axle_2.glb",
+      "assetSha256": "def05ebffcb56710a833035b0ed085fc6f5ac0f9e09f29a9e1340e37696cce97"
+    },
+    {
+      "assetFile": "Caboose_Caboose_axle_1.glb",
+      "assetPath": "models/map/quarry/anim_caboose_caboose_axle_1.glb",
+      "assetSha256": "bf94196bf0948a3704054ea8c987f33b4ea6fb090388fe30a44db772f312fbb3"
+    },
+    {
+      "assetFile": "Caboose_Caboose_axle_2.glb",
+      "assetPath": "models/map/quarry/anim_caboose_caboose_axle_2.glb",
+      "assetSha256": "f1f614b3a5a96fcdc8c82a1e1fad985e34b2068b34099856f7a93e950aae138d"
+    },
+    {
+      "assetFile": "Quarry_Steam_Puff.glb",
+      "assetPath": "models/map/quarry/quarry-steam-puff.glb",
+      "assetSha256": "961b849ef125177cddfdb7e571a8eeb5c272e9c4e204dc242a9c1a1455697130"
+    }
+  ],
+  "mapTitle": "Flat Railway No. 17 Freight - Quarry Track",
+  "mapFile": "Flat_Railway_No_17_Freight_Quarry_Track.groundwork-simulator-map",
+  "mapSha256": "ccaa5fd888afb4354a50456a99ed64133a26506bd63eee894e3db8ff019777d6",
+  "companionMap": {
+    "mapTitle": "Flat Railway No. 17 Freight",
+    "mapFile": "Flat_Railway_No_17_Freight.groundwork-simulator-map",
+    "mapSha256": "9978c1cce529f2ea735de74e255706dd542987495e7adb68753d1439b97ee827"
+  },
+  "diagnostics": {
+    "detectionsRva": 483942408,
+    "framesRva": 483942416,
+    "genericRva": 483942424,
+    "childFramesRva": 483942432,
+    "streamRva": 483942440,
+    "simpleFramesRva": 483942456,
+    "batchRva": 483942464,
+    "collisionsRva": 483943168,
+    "assetRedirectsRva": 483942512,
+    "trackRedirectsRva": 483942520,
+    "modelReadsRva": 483942544,
+    "boardingRequestsRva": 483943304,
+    "boardingsRva": 483943296,
+    "nativeInputFramesRva": 483942976,
+    "cameraFramesRva": 483943072,
+    "soundTelemetryRva": 483942688
+  },
+  "variants": [
+    {
+      "kind": "original",
+      "inputSha256": "2651a16bac519ed5c8d9838aec82a4d8dc225f092bdadbe17349aa9702e9975d",
+      "inputSize": 216833976,
+      "outputSha256": "9051c056735a0122b1f3a048da12d3a6e47e0cb582fcbf6656fa53a7ff771823",
+      "outputSize": 483919800,
+      "changes": [
+        {
+          "offset": 286,
+          "before": "0600",
+          "after": "0b00"
+        },
+        {
+          "offset": 308,
+          "before": "00047e09008a6e03",
+          "after": "004e8a0900a84d13"
+        },
+        {
+          "offset": 360,
+          "before": "00d0ec0c",
+          "after": "0070d81c"
+        },
+        {
+          "offset": 368,
+          "before": "bfb9ec0c",
+          "after": "721ed81c"
+        },
+        {
+          "offset": 444,
+          "before": "ccc64b000066ec0c",
+          "after": "d8c64b0000ced71c"
+        },
+        {
+          "offset": 672,
+          "before": "ccc64b00",
+          "after": "d8c64b00"
+        },
+        {
+          "offset": 784,
+          "before": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "after": "2e67776d617000007c03000000d0ec0c000400000066ec0c000000000000000000000000200000602e677773746174654000000000e0ec0c00020000006aec0c000000000000000000000000400000c02e7261696c000000f8440c0000f0ec0c00460c00006cec0c000000000000000000000000200000602e7261696c726f001817df0f0040f90c0018df0f00b2f80c000000000000000000000000400000402e7261696c727700000400000060d81c0004000000cad71c000000000000000000000000400000c0"
+        },
+        {
+          "offset": 38793848,
+          "before": "4889442468",
+          "after": "e954fb9c0a"
+        },
+        {
+          "offset": 38856519,
+          "before": "4584e4741489ee",
+          "after": "e973019c0a9090"
+        },
+        {
+          "offset": 38857751,
+          "before": "4584f674244189e8",
+          "after": "e951fe9b0a909090"
+        },
+        {
+          "offset": 38858242,
+          "before": "418b7d00f7d7",
+          "after": "e915fe9b0a90"
+        },
+        {
+          "offset": 38863686,
+          "before": "488b8398000000",
+          "after": "e991e19b0a9090"
+        },
+        {
+          "offset": 38885251,
+          "before": "80bc24f001000000",
+          "after": "e9328f9b0a909090"
+        },
+        {
+          "offset": 62389760,
+          "before": "4d85e47471",
+          "after": "e944c93409"
+        },
+        {
+          "offset": 62709717,
+          "before": "f30f10b424b0010000",
+          "after": "e9a541300990909090"
+        },
+        {
+          "offset": 62713998,
+          "before": "8b842488000000ffc0",
+          "after": "e94632300990909090"
+        },
+        {
+          "offset": 63232470,
+          "before": "41c785c000000000000000",
+          "after": "e9c9442809909090909090"
+        },
+        {
+          "offset": 64406817,
+          "before": "42837c37900b4c8b85d8020000488b95c0020000",
+          "after": "e9f2281609909090909090909090909090909090"
+        },
+        {
+          "offset": 64817936,
+          "before": "498b084885c90f85cf220000488b4518488b48104885c94c8ba5e001000049ba6d61696e2d6d61700f8485010000488b4518488b400848c1e104488d148931c9eb1b66666666662e0f1f8400000000004883c1504839ca0f845601000048837c08480b75eb4c8b4408404d8b084d31d14d8b40034931f04d09c875d4",
+          "after": "498b08488b45184c8ba5e00100004885c00f849c010000483b48100f8392010000488b40084885c00f8485010000486bc950e945000000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090"
+        },
+        {
+          "offset": 72318960,
+          "before": "4157415641554154",
+          "after": "e9b3a69d08909090"
+        },
+        {
+          "offset": 72395381,
+          "before": "48898d8806000048898dd0040000",
+          "after": "e986399c08909090909090909090"
+        },
+        {
+          "offset": 72641508,
+          "before": "4883fe120f85f0000000",
+          "after": "e9e48298089090909090"
+        },
+        {
+          "offset": 72922628,
+          "before": "e8c33de504",
+          "after": "e94d669408"
+        },
+        {
+          "offset": 76507176,
+          "before": "8885df260000",
+          "after": "e9c9b65d0890"
+        },
+        {
+          "offset": 77085727,
+          "before": "488b85f034020048898530690400",
+          "after": "e9cc8a5408909090909090909090"
+        },
+        {
+          "offset": 77086728,
+          "before": "4883bd20f7030021751d488b8d18f7030041b821000000488d15089b7205e8a1b3a50485c07445",
+          "after": "e96700000090909090909090909090909090909090909090909090909090909090909090909090"
+        },
+        {
+          "offset": 78264799,
+          "before": "41b80400000031d2e8a42742044885c00f842d0b00004889c6c7004241434b41b81700000031d2e8852742044885c00f84650b00004889c70f1005829a60050f1100",
+          "after": "4c89f1488b15179a420848ff05389a4208488915399a420848833d299a4208017507488915309a42084c8d05812742044c8d0daab99304e8258a4208e9d00a000090"
+        },
+        {
+          "offset": 78285401,
+          "before": "48837a08000f84d3020000",
+          "after": "e9d9020000909090909090"
+        },
+        {
+          "offset": 78286135,
+          "before": "4885ff0f8424fdffff48c1e704488d04bf31ff48b96d61696e2d6d617049b86e2d6d61702d7632eb0d4883c7504839f80f84f7fcffff49837c3c480b75eb4d8b4c3c404d8b114931ca4d8b49034d31c14d09d175d4",
+          "after": "488b42084839f80f8320fdffff4d85e40f8417fdffff486bf850e936000000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090"
+        },
+        {
+          "offset": 78289420,
+          "before": "48898db8040000488b8560060000",
+          "after": "e9ef294208909090909090909090"
+        },
+        {
+          "offset": 78317677,
+          "before": "48837808000f84bd06000041b81600000031d2e80b5941044885c00f84f31600000f100592dc5f050f110048b9697320656d7074794889480e48c706160000004889460848c7461016000000e987030000",
+          "after": "4c8b4008488b8288000000488b004c3b40100f83f5070000488b42088b481c488b5010890a488b0848c701010000004c8941084889c8c6818d00000002e92cf5ffff909090909090909090909090909090"
+        },
+        {
+          "offset": 81526586,
+          "before": "e88df46104",
+          "after": "e9211d1108"
+        },
+        {
+          "offset": 93263600,
+          "before": "5657534883ec20",
+          "after": "e94a115e079090"
+        },
+        {
+          "offset": 120144348,
+          "before": "e8ebb11402",
+          "after": "e989dac305"
+        },
+        {
+          "offset": 121337975,
+          "before": "4c8baa98100000",
+          "after": "e9aeabb1059090"
+        },
+        {
+          "offset": 121352156,
+          "before": "f30f1087b0640000",
+          "after": "e98a75b105909090"
+        },
+        {
+          "offset": 123871731,
+          "before": "e8d4d1db01",
+          "after": "e954fa8a05"
+        },
+        {
+          "offset": 124774346,
+          "before": "e8fd0bce01",
+          "after": "e9a5347d05"
+        },
+        {
+          "offset": 215538892,
+          "before": "000000000000000000000000",
+          "after": "40d0ec0c92d2ec0c64d3ec0c"
+        }
+      ],
+      "insertOffset": 216819200,
+      "modelParts": [
+        {
+          "assetIndex": 0,
+          "offsetInPayload": 810896
+        },
+        {
+          "assetIndex": 1,
+          "offsetInPayload": 7108032
+        },
+        {
+          "assetIndex": 2,
+          "offsetInPayload": 11993440
+        },
+        {
+          "assetIndex": 3,
+          "offsetInPayload": 15925248
+        },
+        {
+          "assetIndex": 4,
+          "offsetInPayload": 17869776
+        },
+        {
+          "assetIndex": 5,
+          "offsetInPayload": 24136096
+        },
+        {
+          "assetIndex": 6,
+          "offsetInPayload": 50918752
+        },
+        {
+          "assetIndex": 7,
+          "offsetInPayload": 68189280
+        },
+        {
+          "assetIndex": 8,
+          "offsetInPayload": 73151152
+        },
+        {
+          "assetIndex": 9,
+          "offsetInPayload": 78403632
+        },
+        {
+          "assetIndex": 10,
+          "offsetInPayload": 89970496
+        },
+        {
+          "assetIndex": 11,
+          "offsetInPayload": 94796336
+        },
+        {
+          "assetIndex": 12,
+          "offsetInPayload": 99013328
+        },
+        {
+          "assetIndex": 13,
+          "offsetInPayload": 104118352
+        },
+        {
+          "assetIndex": 14,
+          "offsetInPayload": 109303312
+        },
+        {
+          "assetIndex": 15,
+          "offsetInPayload": 111571824
+        },
+        {
+          "assetIndex": 16,
+          "offsetInPayload": 124556352
+        },
+        {
+          "assetIndex": 17,
+          "offsetInPayload": 129839104
+        },
+        {
+          "assetIndex": 18,
+          "offsetInPayload": 135008512
+        },
+        {
+          "assetIndex": 19,
+          "offsetInPayload": 139537744
+        },
+        {
+          "assetIndex": 20,
+          "offsetInPayload": 145097200
+        },
+        {
+          "assetIndex": 21,
+          "offsetInPayload": 150409792
+        },
+        {
+          "assetIndex": 22,
+          "offsetInPayload": 155968176
+        },
+        {
+          "assetIndex": 23,
+          "offsetInPayload": 161465888
+        },
+        {
+          "assetIndex": 24,
+          "offsetInPayload": 166273888
+        },
+        {
+          "assetIndex": 25,
+          "offsetInPayload": 171297584
+        },
+        {
+          "assetIndex": 26,
+          "offsetInPayload": 175156176
+        },
+        {
+          "assetIndex": 27,
+          "offsetInPayload": 179203088
+        },
+        {
+          "assetIndex": 28,
+          "offsetInPayload": 183609536
+        },
+        {
+          "assetIndex": 29,
+          "offsetInPayload": 188149968
+        },
+        {
+          "assetIndex": 30,
+          "offsetInPayload": 191798112
+        },
+        {
+          "assetIndex": 31,
+          "offsetInPayload": 199946832
+        },
+        {
+          "assetIndex": 32,
+          "offsetInPayload": 202567440
+        },
+        {
+          "assetIndex": 33,
+          "offsetInPayload": 204866064
+        },
+        {
+          "assetIndex": 34,
+          "offsetInPayload": 213679488
+        },
+        {
+          "assetIndex": 35,
+          "offsetInPayload": 221900208
+        },
+        {
+          "assetIndex": 36,
+          "offsetInPayload": 226906032
+        },
+        {
+          "assetIndex": 37,
+          "offsetInPayload": 237966928
+        },
+        {
+          "assetIndex": 38,
+          "offsetInPayload": 242837872
+        },
+        {
+          "assetIndex": 39,
+          "offsetInPayload": 243117520
+        },
+        {
+          "assetIndex": 40,
+          "offsetInPayload": 243384288
+        },
+        {
+          "assetIndex": 41,
+          "offsetInPayload": 247935488
+        },
+        {
+          "assetIndex": 42,
+          "offsetInPayload": 251892336
+        },
+        {
+          "assetIndex": 43,
+          "offsetInPayload": 254848336
+        },
+        {
+          "assetIndex": 44,
+          "offsetInPayload": 255816848
+        },
+        {
+          "assetIndex": 45,
+          "offsetInPayload": 261107616
+        },
+        {
+          "assetIndex": 46,
+          "offsetInPayload": 261639008
+        },
+        {
+          "assetIndex": 47,
+          "offsetInPayload": 262170416
+        },
+        {
+          "assetIndex": 48,
+          "offsetInPayload": 262701824
+        },
+        {
+          "assetIndex": 49,
+          "offsetInPayload": 262739392
+        },
+        {
+          "assetIndex": 50,
+          "offsetInPayload": 262763040
+        },
+        {
+          "assetIndex": 51,
+          "offsetInPayload": 262770800
+        },
+        {
+          "assetIndex": 52,
+          "offsetInPayload": 262808384
+        },
+        {
+          "assetIndex": 53,
+          "offsetInPayload": 262832032
+        },
+        {
+          "assetIndex": 54,
+          "offsetInPayload": 262839792
+        },
+        {
+          "assetIndex": 55,
+          "offsetInPayload": 263303168
+        },
+        {
+          "assetIndex": 56,
+          "offsetInPayload": 263766544
+        },
+        {
+          "assetIndex": 57,
+          "offsetInPayload": 264253472
+        },
+        {
+          "assetIndex": 58,
+          "offsetInPayload": 264740400
+        },
+        {
+          "assetIndex": 59,
+          "offsetInPayload": 265227328
+        },
+        {
+          "assetIndex": 60,
+          "offsetInPayload": 265714256
+        },
+        {
+          "assetIndex": 61,
+          "offsetInPayload": 266201184
+        },
+        {
+          "assetIndex": 62,
+          "offsetInPayload": 266688112
+        }
+      ],
+      "appendFile": "Rail_Patch_Tail_0.1.4.7_original.bin",
+      "appendSha256": "d1e2f03fe8d07c4480becf40ce98c215b5c7b7afe739f47e24ae7533d347b5f1"
+    },
+    {
+      "kind": "menu-selector",
+      "inputSha256": "a38bdcc1677db822acac7c1df755462deae5b0e696f056eb261fd738465b6a2b",
+      "inputSize": 216835512,
+      "outputSha256": "9051c056735a0122b1f3a048da12d3a6e47e0cb582fcbf6656fa53a7ff771823",
+      "outputSize": 483919800,
+      "changes": [
+        {
+          "offset": 286,
+          "before": "0800",
+          "after": "0b00"
+        },
+        {
+          "offset": 308,
+          "before": "00087e09",
+          "after": "004e8a09"
+        },
+        {
+          "offset": 312,
+          "before": "008c6e03",
+          "after": "00a84d13"
+        },
+        {
+          "offset": 360,
+          "before": "00f0ec0c",
+          "after": "0070d81c"
+        },
+        {
+          "offset": 368,
+          "before": "cbf1ec0c",
+          "after": "721ed81c"
+        },
+        {
+          "offset": 448,
+          "before": "006cec0c",
+          "after": "00ced71c"
+        },
+        {
+          "offset": 864,
+          "before": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "after": "2e7261696c000000f8440c0000f0ec0c00460c00006cec0c000000000000000000000000200000602e7261696c726f001817df0f0040f90c0018df0f00b2f80c000000000000000000000000400000402e7261696c727700000400000060d81c0004000000cad71c000000000000000000000000400000c0"
+        },
+        {
+          "offset": 38793848,
+          "before": "4889442468",
+          "after": "e954fb9c0a"
+        },
+        {
+          "offset": 38856519,
+          "before": "4584e4741489ee",
+          "after": "e973019c0a9090"
+        },
+        {
+          "offset": 38857751,
+          "before": "4584f674244189e8",
+          "after": "e951fe9b0a909090"
+        },
+        {
+          "offset": 38858242,
+          "before": "418b7d00f7d7",
+          "after": "e915fe9b0a90"
+        },
+        {
+          "offset": 38863686,
+          "before": "488b8398000000",
+          "after": "e991e19b0a9090"
+        },
+        {
+          "offset": 38885251,
+          "before": "80bc24f001000000",
+          "after": "e9328f9b0a909090"
+        },
+        {
+          "offset": 62709717,
+          "before": "f30f10b424b0010000",
+          "after": "e9a541300990909090"
+        },
+        {
+          "offset": 62713998,
+          "before": "8b842488000000ffc0",
+          "after": "e94632300990909090"
+        },
+        {
+          "offset": 63232470,
+          "before": "41c785c000000000000000",
+          "after": "e9c9442809909090909090"
+        },
+        {
+          "offset": 64406817,
+          "before": "42837c37900b4c8b85d8020000488b95c0020000",
+          "after": "e9f2281609909090909090909090909090909090"
+        },
+        {
+          "offset": 72318960,
+          "before": "4157415641554154",
+          "after": "e9b3a69d08909090"
+        },
+        {
+          "offset": 72395381,
+          "before": "48898d8806000048898dd0040000",
+          "after": "e986399c08909090909090909090"
+        },
+        {
+          "offset": 72641508,
+          "before": "4883fe120f85f0000000",
+          "after": "e9e48298089090909090"
+        },
+        {
+          "offset": 72922628,
+          "before": "e8c33de504",
+          "after": "e94d669408"
+        },
+        {
+          "offset": 76507176,
+          "before": "8885df260000",
+          "after": "e9c9b65d0890"
+        },
+        {
+          "offset": 81526586,
+          "before": "e88df46104",
+          "after": "e9211d1108"
+        },
+        {
+          "offset": 93263600,
+          "before": "5657534883ec20",
+          "after": "e94a115e079090"
+        },
+        {
+          "offset": 120144348,
+          "before": "e8ebb11402",
+          "after": "e989dac305"
+        },
+        {
+          "offset": 121337975,
+          "before": "4c8baa98100000",
+          "after": "e9aeabb1059090"
+        },
+        {
+          "offset": 121352156,
+          "before": "f30f1087b0640000",
+          "after": "e98a75b105909090"
+        },
+        {
+          "offset": 123871731,
+          "before": "e8d4d1db01",
+          "after": "e954fa8a05"
+        },
+        {
+          "offset": 124774346,
+          "before": "e8fd0bce01",
+          "after": "e9a5347d05"
+        }
+      ],
+      "insertOffset": 216820736,
+      "modelParts": [
+        {
+          "assetIndex": 0,
+          "offsetInPayload": 809360
+        },
+        {
+          "assetIndex": 1,
+          "offsetInPayload": 7106496
+        },
+        {
+          "assetIndex": 2,
+          "offsetInPayload": 11991904
+        },
+        {
+          "assetIndex": 3,
+          "offsetInPayload": 15923712
+        },
+        {
+          "assetIndex": 4,
+          "offsetInPayload": 17868240
+        },
+        {
+          "assetIndex": 5,
+          "offsetInPayload": 24134560
+        },
+        {
+          "assetIndex": 6,
+          "offsetInPayload": 50917216
+        },
+        {
+          "assetIndex": 7,
+          "offsetInPayload": 68187744
+        },
+        {
+          "assetIndex": 8,
+          "offsetInPayload": 73149616
+        },
+        {
+          "assetIndex": 9,
+          "offsetInPayload": 78402096
+        },
+        {
+          "assetIndex": 10,
+          "offsetInPayload": 89968960
+        },
+        {
+          "assetIndex": 11,
+          "offsetInPayload": 94794800
+        },
+        {
+          "assetIndex": 12,
+          "offsetInPayload": 99011792
+        },
+        {
+          "assetIndex": 13,
+          "offsetInPayload": 104116816
+        },
+        {
+          "assetIndex": 14,
+          "offsetInPayload": 109301776
+        },
+        {
+          "assetIndex": 15,
+          "offsetInPayload": 111570288
+        },
+        {
+          "assetIndex": 16,
+          "offsetInPayload": 124554816
+        },
+        {
+          "assetIndex": 17,
+          "offsetInPayload": 129837568
+        },
+        {
+          "assetIndex": 18,
+          "offsetInPayload": 135006976
+        },
+        {
+          "assetIndex": 19,
+          "offsetInPayload": 139536208
+        },
+        {
+          "assetIndex": 20,
+          "offsetInPayload": 145095664
+        },
+        {
+          "assetIndex": 21,
+          "offsetInPayload": 150408256
+        },
+        {
+          "assetIndex": 22,
+          "offsetInPayload": 155966640
+        },
+        {
+          "assetIndex": 23,
+          "offsetInPayload": 161464352
+        },
+        {
+          "assetIndex": 24,
+          "offsetInPayload": 166272352
+        },
+        {
+          "assetIndex": 25,
+          "offsetInPayload": 171296048
+        },
+        {
+          "assetIndex": 26,
+          "offsetInPayload": 175154640
+        },
+        {
+          "assetIndex": 27,
+          "offsetInPayload": 179201552
+        },
+        {
+          "assetIndex": 28,
+          "offsetInPayload": 183608000
+        },
+        {
+          "assetIndex": 29,
+          "offsetInPayload": 188148432
+        },
+        {
+          "assetIndex": 30,
+          "offsetInPayload": 191796576
+        },
+        {
+          "assetIndex": 31,
+          "offsetInPayload": 199945296
+        },
+        {
+          "assetIndex": 32,
+          "offsetInPayload": 202565904
+        },
+        {
+          "assetIndex": 33,
+          "offsetInPayload": 204864528
+        },
+        {
+          "assetIndex": 34,
+          "offsetInPayload": 213677952
+        },
+        {
+          "assetIndex": 35,
+          "offsetInPayload": 221898672
+        },
+        {
+          "assetIndex": 36,
+          "offsetInPayload": 226904496
+        },
+        {
+          "assetIndex": 37,
+          "offsetInPayload": 237965392
+        },
+        {
+          "assetIndex": 38,
+          "offsetInPayload": 242836336
+        },
+        {
+          "assetIndex": 39,
+          "offsetInPayload": 243115984
+        },
+        {
+          "assetIndex": 40,
+          "offsetInPayload": 243382752
+        },
+        {
+          "assetIndex": 41,
+          "offsetInPayload": 247933952
+        },
+        {
+          "assetIndex": 42,
+          "offsetInPayload": 251890800
+        },
+        {
+          "assetIndex": 43,
+          "offsetInPayload": 254846800
+        },
+        {
+          "assetIndex": 44,
+          "offsetInPayload": 255815312
+        },
+        {
+          "assetIndex": 45,
+          "offsetInPayload": 261106080
+        },
+        {
+          "assetIndex": 46,
+          "offsetInPayload": 261637472
+        },
+        {
+          "assetIndex": 47,
+          "offsetInPayload": 262168880
+        },
+        {
+          "assetIndex": 48,
+          "offsetInPayload": 262700288
+        },
+        {
+          "assetIndex": 49,
+          "offsetInPayload": 262737856
+        },
+        {
+          "assetIndex": 50,
+          "offsetInPayload": 262761504
+        },
+        {
+          "assetIndex": 51,
+          "offsetInPayload": 262769264
+        },
+        {
+          "assetIndex": 52,
+          "offsetInPayload": 262806848
+        },
+        {
+          "assetIndex": 53,
+          "offsetInPayload": 262830496
+        },
+        {
+          "assetIndex": 54,
+          "offsetInPayload": 262838256
+        },
+        {
+          "assetIndex": 55,
+          "offsetInPayload": 263301632
+        },
+        {
+          "assetIndex": 56,
+          "offsetInPayload": 263765008
+        },
+        {
+          "assetIndex": 57,
+          "offsetInPayload": 264251936
+        },
+        {
+          "assetIndex": 58,
+          "offsetInPayload": 264738864
+        },
+        {
+          "assetIndex": 59,
+          "offsetInPayload": 265225792
+        },
+        {
+          "assetIndex": 60,
+          "offsetInPayload": 265712720
+        },
+        {
+          "assetIndex": 61,
+          "offsetInPayload": 266199648
+        },
+        {
+          "assetIndex": 62,
+          "offsetInPayload": 266686576
+        }
+      ],
+      "appendFile": "Rail_Patch_Tail_0.1.4.7_menu-selector.bin",
+      "appendSha256": "008ff4fa4c1cc0938b1764a871808eb2a15954bbf4db48292c96fcafe156e360"
+    }
+  ]
+}

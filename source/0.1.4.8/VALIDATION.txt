@@ -1,0 +1,18 @@
+Railway Shuttle v0.2.7 offline validation
+
+Target: Groundwork Simulator 0.1.4.8, Windows x64, SHA-256
+c16d7b048c2492c731de1aa2f9dfa5c05ec05dbfb58a4da1aab1987f1b050d7c
+
+Both the stock and Menu Map Selector routes reproduce the same executable
+and reverse to the corresponding original SHA-256. The patch verifies all
+22 native entry points and the image certificate position before linking.
+
+Offline integration verifies fresh native asset resolution at two image
+bases, exact installed camera and audio packet updates, vehicle input
+routing, the native camera mode switch, train speed and braking, route seams,
+the five MAIN MAP v2 landscape identity branches, on-foot collision and the
+walkable caboose. Live Windows Steam play remains unverified.
+
+The MAIN MAP v2 installer requires the exact supported source archive and
+preserves it when producing a separate railway map. The provided executable
+does not supply an independent 0.1.4.8 map archive for comparison.

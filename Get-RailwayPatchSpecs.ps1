@@ -1,6 +1,6 @@
 function Get-RailwayPatchSpecs {
     param([string]$Root)
-    foreach ($name in @('Rail_Patch_Data.json', 'Rail_Patch_Data_0.1.3.5.json', 'Rail_Patch_Data_0.1.3.3.json')) {
+    foreach ($name in @('Rail_Patch_Data.json', 'Rail_Patch_Data_0.1.4.7.json', 'Rail_Patch_Data_0.1.3.5.json', 'Rail_Patch_Data_0.1.3.3.json')) {
         Get-Content -LiteralPath (Join-Path $Root $name) -Raw | ConvertFrom-Json
     }
 }

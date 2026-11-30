@@ -50,7 +50,7 @@ function New-RailwayPayload {
     $parts = @(Get-RailwayModelParts $Variant $models.Count)
     if ($Variant.appendFile) {
         $tailName = [string]$Variant.appendFile
-        if ($tailName -notmatch '^Rail_Patch_Tail_(original|menu-selector)\.bin$') {
+        if ($tailName -notmatch '^Rail_Patch_Tail_(?:0\.1\.4\.7_)?(original|menu-selector)\.bin$') {
             throw 'Patch data contains an invalid binary filename.'
         }
         $tail = [IO.File]::ReadAllBytes((Join-Path $Root $tailName))

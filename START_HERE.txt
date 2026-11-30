@@ -1,6 +1,6 @@
-GROUNDWORK RAILWAY SHUTTLE v0.2.6
+GROUNDWORK RAILWAY SHUTTLE v0.2.7
 Created by SetAName
-Groundwork Simulator 0.1.4.7 for Windows x64
+Groundwork Simulator 0.1.4.8 for Windows x64
 
 DRIVING ON MAIN MAP v2
 
@@ -53,7 +53,8 @@ and stereo position depend on the camera's location and direction.
 Press the number-row 0 key while in the cab to blow the whistle.
 The Windows sound window can also be started while the game is running.
 The optional sound player uses RailwaySound.json for volume and whistle key.
-Keep the extracted files together. Sound supports Windows game build 0.1.4.7.
+Keep the extracted files together. Sound defaults to Windows game build 0.1.4.8. For 0.1.4.7, run
+Start_Railway_Sound.cmd -GameVersion 0.1.4.7.
 
 DRIVING NO. 17
 
@@ -69,7 +70,7 @@ Stand beside the locomotive cab. Use the game's vehicle bindings. Defaults:
 
 F7 also boards or exits. The train steers along its track. Set the parking
 brake before stepping down if you want it to stay put. The changes in this
-release apply to the No. 17 freight train on game build 0.1.4.7.
+release apply to the No. 17 freight train on game builds 0.1.4.8 and 0.1.4.7.
 
 REMOTE CONTROLS
 
@@ -84,7 +85,8 @@ hopper and C-22 caboose. The rail route and the individual car transforms
 work through the runtime hooks. Walking or driving equipment over the
 bridge decks and live Steam play remain unverified for this release.
 
-On game 0.1.4.7 the launcher accepts stock, Menu Map Selector v0.3.2,
+On game 0.1.4.8 the installer accepts stock and Menu Map Selector v0.3.3.
+On game 0.1.4.7 the installer accepts stock, Menu Map Selector v0.3.2,
 or Railway Shuttle v0.1.3 through v0.2.5 with the original verified backup.
 The 0.1.3.3 and 0.1.3.5 game builds use their legacy railway test maps.
 

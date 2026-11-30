@@ -1,9 +1,10 @@
 [CmdletBinding()]
-param()
+param([ValidateSet('0.1.4.7', '0.1.4.8')][string]$GameVersion = '0.1.4.8')
 
 $ErrorActionPreference = 'Stop'
 try {
-    $config = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'RailwaySound.json') -Raw |
+    $configFile = if ($GameVersion -eq '0.1.4.7') { 'RailwaySound_0.1.4.7.json' } else { 'RailwaySound.json' }
+    $config = Get-Content -LiteralPath (Join-Path $PSScriptRoot $configFile) -Raw |
         ConvertFrom-Json
     $volume = 0.85
     if ($null -ne $config.volume) { $volume = [double]$config.volume }

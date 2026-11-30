@@ -1,0 +1,39 @@
+{
+  "symbols": {
+    "main_map_native_memcmp": 5523863820,
+    "main_map_water_profile_return": 5492625976,
+    "main_map_tree_render_profile_return": 5441635033,
+    "main_map_tree_simulation_profile_return": 5450240735,
+    "main_map_tree_physics_profile_return": 5488925761,
+    "main_map_tree_reconcile_profile_return": 5493528591
+  },
+  "hooks": [
+    {
+      "symbol": "main_map_water_profile",
+      "address": 5492625971,
+      "original": "e8d4a6dc01"
+    },
+    {
+      "symbol": "main_map_tree_render_profile",
+      "address": 5441635028,
+      "original": "e833b6e604"
+    },
+    {
+      "symbol": "main_map_tree_simulation_profile",
+      "address": 5450240730,
+      "original": "e82d666304"
+    },
+    {
+      "symbol": "main_map_tree_physics_profile",
+      "address": 5488925756,
+      "original": "e8cb1c1502"
+    },
+    {
+      "symbol": "main_map_tree_reconcile_profile",
+      "address": 5493528586,
+      "original": "e8fde0ce01"
+    }
+  ],
+  "game_version": "0.1.4.8",
+  "original_sha256": "c16d7b048c2492c731de1aa2f9dfa5c05ec05dbfb58a4da1aab1987f1b050d7c"
+}

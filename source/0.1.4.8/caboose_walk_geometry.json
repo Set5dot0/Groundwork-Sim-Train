@@ -1,0 +1,70 @@
+{
+  "model": {
+    "asset": "Caboose.glb",
+    "bodyAsset": "Caboose_Body.glb",
+    "bodyMarkerOrdinal": 84,
+    "bodyMarkerScale": 1.04296875,
+    "perimeterPhysicalScale": 1.01953125,
+    "flatFreightPhysicalScale": 1.00390625,
+    "frame": "+X lateral, +Y vertical, +Z toward the locomotive. Dimensions below are native Caboose.glb local metres before physical car scale. Caboose_Body.glb compensates the marker scale to the perimeter physical scale."
+  },
+  "standingPlayer": {
+    "radiusMWorld": 0.22,
+    "headHeightMWorld": 1.75,
+    "footingSkinMModel": 0.01
+  },
+  "sharedFloor": {
+    "minimumXZ": [-1.1925, -3.035],
+    "maximumXZ": [1.1925, 3.035],
+    "plankCenterY": 1.24,
+    "adjacentPlankY": 1.248,
+    "maximumBevelY": 1.2545,
+    "standablePlaneYModel": 1.25
+  },
+  "mainInterior": {
+    "wallInsideX": [-1.0375, 1.0375],
+    "shellEndInsideZ": [-2.111, 2.111],
+    "sideShellEndZ": [-2.2015, 2.2015],
+    "roofClearUnderCenterY": 3.337,
+    "roofClearUnderSideYApprox": 3.22,
+    "clearGlassIsStillACollisionBoundary": true,
+    "upstairsCupolaAccessIncluded": false
+  },
+  "portals": {
+    "bulkheadNearAbsZ": 2.111,
+    "bulkheadFarAbsZ": 2.2655,
+    "clearOpeningX": [-0.34, 0.34],
+    "stockLintelY": 2.9485,
+    "updatedLintelY": 3.035,
+    "stockFloorToLintelM": 1.7085,
+    "minimumBevelToUpdatedLintelM": 1.7805,
+    "doorHingeDepthAbsZ": 2.264,
+    "heldOpenDegrees": {"front": 129, "rear": 154}
+  },
+  "interiorFurniture": [
+    {"name": "Conductor desk", "min": [0.309, 1.24, -2.1035], "max": [1.063, 2.4075, -0.7965]},
+    {"name": "Stove, flue and scuttle", "min": [0.4035, 1.24, 0.5485], "max": [1.0725, 3.10, 1.567]},
+    {"name": "Locker bench", "min": [-1.064, 1.254, 0.54], "max": [-0.581, 1.727, 2.06]},
+    {"name": "Positive-side cupola gallery", "min": [0.353, 2.199, -1.085], "max": [1.085, 2.67, 0.36]},
+    {"name": "Negative-side cupola gallery", "min": [-1.085, 2.199, -1.085], "max": [-0.353, 2.67, 0.36]},
+    {"name": "Positive-side ladder and grabs", "min": [0.352, 1.24, -0.254], "max": [0.498, 3.08, 0.09]},
+    {"name": "Negative-side ladder and grabs", "min": [-0.817, 1.24, -1.417], "max": [-0.373, 3.217, -0.866]}
+  ],
+  "endPlatforms": {
+    "outsideBulkheadAbsZ": 2.2655,
+    "guardrailFrontFaceAbsZ": 2.912,
+    "guardrailBackFaceAbsZ": 2.966,
+    "walkCenterAbsZMax": 2.685,
+    "landingXYZ": [[0, 1.25, -2.60], [0, 1.25, 2.60]],
+    "stairsModelAbsXRange": [1.035, 1.248],
+    "stairsModelAbsZRange": [2.32, 2.914],
+    "stairTreadTopYModel": [0.606, 0.824, 1.042]
+  },
+  "entry": {
+    "preferAssistedEAtTailSteps": true,
+    "preferredLanding": "Tail, away from the hopper",
+    "safeOutsideFootPosition": "Record native ground position on successful stationary E mount. For dismount after movement, confirm native adjacent ground and return to same side; never project over unsupported bridges.",
+    "recommendedGroundProximityWorldM": 2.2,
+    "mustBeStoppedToEnterExit": true
+  }
+}

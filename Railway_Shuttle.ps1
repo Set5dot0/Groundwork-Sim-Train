@@ -89,7 +89,7 @@ function Install-RailwayMaps([string]$AssetMaps, [object]$Spec) {
 
 
 try {
-    Write-Host 'Groundwork Railway Shuttle v0.2.6 | Created by SetAName'
+    Write-Host 'Groundwork Railway Shuttle v0.2.7 | Created by SetAName'
     . (Join-Path $PSScriptRoot 'Get-RailwayPatchSpecs.ps1')
     . (Join-Path $PSScriptRoot 'RailwayPayload.ps1')
     $specs = @(Get-RailwayPatchSpecs $PSScriptRoot)
