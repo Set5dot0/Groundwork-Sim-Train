@@ -1,0 +1,42 @@
+[
+  {
+    "ordinal": 13,
+    "assetFile": "Quarry_Mountain_Track_01.glb",
+    "assetPath": "models/map/quarry/mountain_track_01.glb"
+  },
+  {
+    "ordinal": 14,
+    "assetFile": "Quarry_Mountain_Bridge_01.glb",
+    "assetPath": "models/map/quarry/quarry-mountain-bridge-01.glb"
+  },
+  {
+    "ordinal": 20,
+    "assetFile": "Quarry_Mountain_Track_02.glb",
+    "assetPath": "models/map/quarry/mountain_track_02.glb"
+  },
+  {
+    "ordinal": 21,
+    "assetFile": "Quarry_Mountain_Track_03.glb",
+    "assetPath": "models/map/quarry/mountain_track_03.glb"
+  },
+  {
+    "ordinal": 22,
+    "assetFile": "Quarry_Mountain_Track_04.glb",
+    "assetPath": "models/map/quarry/mountain_track_04.glb"
+  },
+  {
+    "ordinal": 27,
+    "assetFile": "Quarry_Mountain_Bridge_02.glb",
+    "assetPath": "models/map/quarry/quarry-mountain-bridge-02.glb"
+  },
+  {
+    "ordinal": 28,
+    "assetFile": "Quarry_Mountain_Bridge_03.glb",
+    "assetPath": "models/map/quarry/quarry-mountain-bridge-03.glb"
+  },
+  {
+    "ordinal": 29,
+    "assetFile": "Quarry_Mountain_Bridge_04.glb",
+    "assetPath": "models/map/quarry/quarry-mountain-bridge-04.glb"
+  }
+]

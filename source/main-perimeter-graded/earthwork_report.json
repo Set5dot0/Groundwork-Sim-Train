@@ -1,0 +1,44 @@
+{
+  "map": "MAIN MAP v2",
+  "route_length_m": 2343.4028915786434,
+  "datum": "Absolute game coordinates, 1 m grid, little-endian float32 [Z][X]",
+  "raster_shape": [
+    753,
+    785
+  ],
+  "source_runtime_sha256": "418ec72e1cb4de6c8e27233f08ff754ada3675c9dc02e77f8db2ad5fccedbdca",
+  "result_runtime_sha256": "f9bdfc8c74e0cdbffde2d66cfc4565107b43805d9725817a08d0da06a823cdc6",
+  "modified_height_cells": 13596,
+  "modified_land_area_approx_m2": 13596,
+  "fill_volume_approx_m3": 23925.395391287282,
+  "maximum_fill_m": 6.513697624206543,
+  "minimum_dry_railhead_to_ground_m": 0.4222900671575509,
+  "max_dry_clearance_outside_bridge_transition_m": 0.6353075055946356,
+  "stock_dry_clearance_p95_outside_bridge_transition_m": 5.390375492832145,
+  "grounded_dry_clearance_p95_outside_bridge_transition_m": 0.6204573943294122,
+  "dry_rail_underfill_over_one_m_before": 1015.0530351488754,
+  "dry_rail_underfill_over_one_m_after": 0.0,
+  "protected_water_cells_raised": 0,
+  "protected_pavement_cells_raised": 0,
+  "protected_land_cells_raised": 0,
+  "bridge_cells_raised": 0,
+  "bridge_end_guard_m": 1.55,
+  "bridge_end_taper_m": 6.0,
+  "target_railhead_to_crest_m": 0.62,
+  "target_crest_half_width_m": 2.0,
+  "boarding": {
+    "position": [
+      -315.3997682044621,
+      18.993848682786187,
+      -103.57810582721395
+    ],
+    "start_m": 2035.865236454624,
+    "boarding_point": [
+      -312.7571427599749,
+      18.366363525390625,
+      -103.7756678684795
+    ],
+    "rail_height_above_boarding_m": 0.6274851573955615,
+    "dry_approach_m": 52
+  }
+}

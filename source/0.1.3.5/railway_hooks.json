@@ -1,0 +1,85 @@
+{
+  "symbols": {
+    "rail_async_key": 5521854880,
+    "rail_foreground": 5521854632,
+    "rail_window_pid": 5521854776,
+    "rail_own_pid": 5521857032,
+    "train_traversal_return": 5407502333,
+    "train_child_return": 5407593739,
+    "train_child_apply": 5407593820,
+    "train_simple0_return": 5407565006,
+    "train_simple0_apply": 5407565039,
+    "train_simple0_skip": 5407565024,
+    "train_simple1_return": 5407566239,
+    "train_simple1_apply": 5407566294,
+    "train_simple1_skip": 5407566272,
+    "train_simple2_return": 5407566728,
+    "train_simple2_apply": 5407566790,
+    "train_root_return": 5407572173,
+    "train_root_apply": 5407572222,
+    "train_stream_return": 5433395247,
+    "train_capture_return": 5440026084,
+    "train_batch_return": 5440272542,
+    "train_batch_miss": 5440272782,
+    "train_batch_skip": 5440273406,
+    "train_collision_begin_return": 5485752914,
+    "train_collision_end_return": 5485763183
+  },
+  "hooks": [
+    {
+      "symbol": "train_traversal",
+      "address": 5407502328,
+      "original": "4889442468"
+    },
+    {
+      "symbol": "train_child",
+      "address": 5407593731,
+      "original": "80bc24f001000000"
+    },
+    {
+      "symbol": "train_simple0",
+      "address": 5407564999,
+      "original": "4584e4741489ee"
+    },
+    {
+      "symbol": "train_simple1",
+      "address": 5407566231,
+      "original": "4584f674244189e8"
+    },
+    {
+      "symbol": "train_simple2",
+      "address": 5407566722,
+      "original": "418b7d00f7d7"
+    },
+    {
+      "symbol": "train_root",
+      "address": 5407572166,
+      "original": "488b8398000000"
+    },
+    {
+      "symbol": "train_stream",
+      "address": 5433395235,
+      "original": "837c37900b488b95b8020000"
+    },
+    {
+      "symbol": "train_capture",
+      "address": 5440026070,
+      "original": "48898d8806000048898dd0040000"
+    },
+    {
+      "symbol": "train_batch",
+      "address": 5440272532,
+      "original": "4883fe120f85f0000000"
+    },
+    {
+      "address": 5485752907,
+      "symbol": "train_collision_begin",
+      "original": "4c8bb220060000"
+    },
+    {
+      "address": 5485763174,
+      "symbol": "train_collision_end",
+      "original": "f3410f108580530000"
+    }
+  ]
+}

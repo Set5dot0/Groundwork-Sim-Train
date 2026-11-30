@@ -1,0 +1,14 @@
+The loop depends on the exact original MAIN MAP v2 file from
+Groundwork Simulator 0.1.4.7. The original map is a local input.
+The route JSON holds its surveyed railway additions and removal IDs.
+
+Run these commands from source/main-loop in the extracted package.
+Requires Python 3, NumPy, SciPy and Pillow.
+
+stock='/path/to/Groundwork Simulator/assets/maps/main-map.groundwork-simulator-map'
+
+python3 build_loop_track.py main_loop_route.json ../../Quarry_Main_Loop_Track.glb --origin 75 0 85 --scale 1.0048828125
+python3 layout_bridge_route.py --route main_loop_route.json --terrain "$stock" --output ../../Quarry_Main_Loop_Bridges.glb --layout-output bridge_layout.json --asset-origin 75 0 85 --scale 1.00537109375
+python3 ../0.1.4.7/build_loop_pose.py --route main_loop_route.json --metadata ../0.1.4.7/asset_metadata.json --freight-geometry ../0.1.4.7/motion_geometry_qa.json --assembly ../0.1.4.7/train_loop_samples.S --summary loop_poses.json
+python3 make_route_entities.py "$stock" main_loop_route.json loop_poses.json rail_entities.json
+python3 build_map_delta.py "$stock" rail_entities.json ../../Main_Railway_Map_Delta.json

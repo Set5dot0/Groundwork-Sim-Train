@@ -1,0 +1,26 @@
+MAIN MAP v2 loading stops and animated freight models
+
+The installed map stays on the surveyed 2.34 km perimeter track. The two
+loading pads are compacted native terrain with surface art at the dock.
+The moving wheel, rod and steam props use stock-size body geometry and the
+same rendered transforms as the existing train. Windows gameplay still
+needs a live check.
+
+To rebuild the site grading on Linux, use Python 3, NumPy and SciPy. From
+the extracted package root, choose an unmodified local stock map and run:
+
+stock=/path/to/main-map.groundwork-simulator-map
+mkdir -p build/graded build/stops
+python3 source/main-perimeter-graded/grade_perimeter.py --stock "$stock" --route source/main-perimeter/route.json --output build/graded
+python3 source/main-perimeter-stops/survey_loading_stops.py --stock "$stock" --graded-height build/graded/runtime-height.f32 --route build/graded/native_graded_route.json --output build/stops
+python3 source/main-perimeter-stops/build_loading_stop_models.py build/stops/loading_stops.json build/stops/runtime-height.f32 "$stock" build/stops
+
+To rebuild the animations and chimney asset:
+
+python3 source/0.1.4.7/build_animated_assets.py --source . --output build/stops --manifest build/stops/animated_assets.json
+python3 source/main-perimeter-stops/build_steam_puff.py --locomotive Quarry_No_17.glb --output build/stops
+
+The shipped model marker bindings are in freight_asset_roles.json. All
+extra prop positions before terrain-relative conversion are in extra_props.json.
+The staged entity and revised height sources build the map delta via the
+instructions in source/main-map-installer/BUILD.md.

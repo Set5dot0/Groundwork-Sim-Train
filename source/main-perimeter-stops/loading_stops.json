@@ -1,0 +1,439 @@
+{
+  "source_runtime_sha256": "f9bdfc8c74e0cdbffde2d66cfc4565107b43805d9725817a08d0da06a823cdc6",
+  "result_runtime_sha256": "e2c7e35b42532bac1bb311b99fc1a003465d91bead8d4e016eef6013b3eb71d6",
+  "route_length_m": 2343.4028915786434,
+  "raster_shape": [
+    753,
+    785
+  ],
+  "positive_fill_only": true,
+  "native_edit_minimum_rail_distance_m": 3.1,
+  "stops": [
+    {
+      "id": "west",
+      "name": "West Siding Loading Stop",
+      "side": "left",
+      "position": [
+        -314.282269273017,
+        18.98721276544037,
+        -88.63023886093484
+      ],
+      "heading": -3.066971707392644,
+      "pitch": 0.017706760896458944,
+      "scale": 1.0185546875,
+      "pose": {
+        "xyz": [
+          -314.282269273017,
+          18.98721276544037,
+          -88.63023886093484
+        ],
+        "rotation": [
+          0.00033024286508248114,
+          -0.9992648813975397,
+          0.008847103317011091,
+          0.037300355334893565
+        ],
+        "heading": -3.066971707392644,
+        "pitch": 0.017706760896458944,
+        "scale": 1.0185546875
+      },
+      "outward_xz": [
+        0.9972171488630814,
+        -0.0745517136851112
+      ],
+      "forward_xz": [
+        -0.0745517136851112,
+        -0.9972171488630814
+      ],
+      "route_plan_m": 2020.8755567643582,
+      "flatbed_arclength_m": 2022.0333692623365,
+      "locomotive_arclength_m": 2037.0240372310864,
+      "locomotive_phase": 203702404,
+      "dock": {
+        "top_y": 20.255942338997375,
+        "physics_deck_center_y": 20.300942338997377,
+        "along_grade": -0.017708611658497016,
+        "inner_edge_local_x": 1.72,
+        "platform_start_local_x": 2.55,
+        "platform_end_local_x": 6.0,
+        "platform_half_length_m": 5.4,
+        "native_pad_bounds_local": [
+          3.15,
+          13.4,
+          -8.0,
+          8.0
+        ]
+      },
+      "approach": {
+        "start_local_xz": [
+          10.2,
+          -7.0
+        ],
+        "end_local_xz": [
+          15.0,
+          -31.0
+        ],
+        "travel_width_m": 5.8,
+        "length_m": 24.475293665245367,
+        "maximum_designed_grade": 0.11584519958730974,
+        "design_end_y": 17.787832260131836,
+        "centerline_world_xyz": [
+          [
+            -303.5887923588178,
+            20.379901885986328,
+            -82.4101462984814
+          ],
+          [
+            -302.99098477309184,
+            20.244504928588867,
+            -80.26693144875182
+          ],
+          [
+            -302.3931771873659,
+            19.98602294921875,
+            -78.12371659902223
+          ],
+          [
+            -301.79536960163995,
+            19.72826385498047,
+            -75.98050174929266
+          ],
+          [
+            -301.19756201591395,
+            19.47050666809082,
+            -73.83728689956307
+          ],
+          [
+            -300.59975443018806,
+            19.21274757385254,
+            -71.6940720498335
+          ],
+          [
+            -300.00194684446205,
+            18.954988479614258,
+            -69.55085720010389
+          ],
+          [
+            -299.4041392587361,
+            18.697229385375977,
+            -67.40764235037432
+          ],
+          [
+            -298.80633167301016,
+            18.439472198486328,
+            -65.26442750064473
+          ],
+          [
+            -298.2085240872842,
+            18.181711196899414,
+            -63.121212650915155
+          ],
+          [
+            -297.6107165015583,
+            17.92428970336914,
+            -60.977997801185566
+          ],
+          [
+            -297.0129089158323,
+            17.7894344329834,
+            -58.83478295145599
+          ]
+        ],
+        "mouth_world_xz": [
+          -297.0129089158323,
+          -58.83478295145599
+        ],
+        "maximum_checked_running_grade": 0.12799928663748303
+      },
+      "earthwork": {
+        "changed_height_cells": 607,
+        "maximum_raise_m": 2.492172167980492,
+        "fill_m3_estimate": 687.8979794759001,
+        "nearest_rail_m_at_modified_cell": 3.1522160604432674,
+        "max_native_loading_apron_deviation_m": 1.6535754383539825e-06
+      }
+    },
+    {
+      "id": "east",
+      "name": "East Ridge Loading Stop",
+      "side": "left",
+      "position": [
+        270.1056876847707,
+        9.576446667590645,
+        -86.71709869152767
+      ],
+      "heading": -0.4338511856378688,
+      "pitch": 0.00689130346042016,
+      "scale": 1.0185546875,
+      "pose": {
+        "xyz": [
+          270.1056876847707,
+          9.576446667590645,
+          -86.71709869152767
+        ],
+        "rotation": [
+          0.0033648919610548655,
+          -0.21522701268160271,
+          0.0007416002635235941,
+          0.9765579657876396
+        ],
+        "heading": -0.4338511856378688,
+        "pitch": 0.00689130346042016,
+        "scale": 1.0185546875
+      },
+      "outward_xz": [
+        -0.9073535660824047,
+        -0.42036829818332305
+      ],
+      "forward_xz": [
+        -0.42036829818332305,
+        0.9073535660824047
+      ],
+      "route_plan_m": 776.0,
+      "flatbed_arclength_m": 776.4227314568783,
+      "locomotive_arclength_m": 791.4133994256283,
+      "locomotive_phase": 79141340,
+      "dock": {
+        "top_y": 10.845351015147916,
+        "physics_deck_center_y": 10.890351015147916,
+        "along_grade": -0.006891412551971844,
+        "inner_edge_local_x": 1.72,
+        "platform_start_local_x": 2.55,
+        "platform_end_local_x": 6.0,
+        "platform_half_length_m": 5.4,
+        "native_pad_bounds_local": [
+          3.15,
+          13.4,
+          -8.0,
+          8.0
+        ]
+      },
+      "approach": {
+        "start_local_xz": [
+          9.0,
+          7.0
+        ],
+        "end_local_xz": [
+          6.5,
+          22.0
+        ],
+        "travel_width_m": 5.8,
+        "length_m": 15.20690632574555,
+        "maximum_designed_grade": 0.12130039617621342,
+        "design_end_y": 9.20723819732666,
+        "centerline_world_xyz": [
+          [
+            258.9969275027458,
+            10.797393798828125,
+            -84.14893841260074
+          ],
+          [
+            258.4201931373824,
+            10.66044807434082,
+            -82.0544778073587
+          ],
+          [
+            257.843458772019,
+            10.397446632385254,
+            -79.96001720211663
+          ],
+          [
+            257.2667244066556,
+            10.133932113647461,
+            -77.86555659687457
+          ],
+          [
+            256.6899900412922,
+            9.870417594909668,
+            -75.77109599163252
+          ],
+          [
+            256.11325567592877,
+            9.606902122497559,
+            -73.67663538639047
+          ],
+          [
+            255.53652131056538,
+            9.345008850097656,
+            -71.58217478114842
+          ],
+          [
+            254.95978694520196,
+            9.38508129119873,
+            -69.48771417590638
+          ]
+        ],
+        "mouth_world_xz": [
+          254.95978694520196,
+          -69.48771417590638
+        ],
+        "maximum_checked_running_grade": 0.14694087646317927
+      },
+      "earthwork": {
+        "changed_height_cells": 474,
+        "maximum_raise_m": 4.108649363886532,
+        "fill_m3_estimate": 962.5035705937629,
+        "nearest_rail_m_at_modified_cell": 3.1368513079762113,
+        "max_native_loading_apron_deviation_m": 3.1539819406845027e-05
+      }
+    }
+  ],
+  "vegetation_clearance": [
+    {
+      "id": "entity-caf94f3c-6716-4e29-a9b2-ba0d12d1ef1a",
+      "asset": "swiggly-leaf-bush-04",
+      "stop": "west"
+    },
+    {
+      "id": "entity-f03c0d6a-3583-4132-b956-307fbd184cbf",
+      "asset": "swiggly-leaf-bush-03",
+      "stop": "west"
+    },
+    {
+      "id": "entity-b4fba4f6-9f06-482a-9247-c2506259ee1b",
+      "asset": "forest-stick-03",
+      "stop": "west"
+    },
+    {
+      "id": "entity-c574c5ec-2406-4efb-9ecd-b8edfa79b395",
+      "asset": "swiggly-leaf-bush-04",
+      "stop": "west"
+    },
+    {
+      "id": "entity-549218b8-8856-46ee-846b-c231af0d1fdd",
+      "asset": "swiggly-leaf-bush-04",
+      "stop": "west"
+    },
+    {
+      "id": "entity-d0ef7e9c-3726-4a0b-9a29-baf553cb345d",
+      "asset": "forest-stick-01",
+      "stop": "west"
+    },
+    {
+      "id": "entity-d257eb7f-d7f0-4142-a8b9-fc73dff0c725",
+      "asset": "swiggly-leaf-bush-04",
+      "stop": "west"
+    },
+    {
+      "id": "entity-57b61c5a-b5c7-405a-a693-644905e4a6d1",
+      "asset": "cartoon-plant-06",
+      "stop": "west"
+    },
+    {
+      "id": "entity-4728319c-76f3-4d5e-b62a-0a58255b9315",
+      "asset": "cartoon-plant-06",
+      "stop": "west"
+    },
+    {
+      "id": "entity-394caf6b-98d6-48c6-81c9-47b4cab2ef19",
+      "asset": "cartoon-plant-06",
+      "stop": "west"
+    },
+    {
+      "id": "entity-793f0b13-0450-49bb-9da6-b0e7a6fbbd5b",
+      "asset": "cartoon-plant-06",
+      "stop": "west"
+    },
+    {
+      "id": "entity-72ac0d89-8c1a-4d35-9986-1f28b749bb2c",
+      "asset": "cartoon-plant-06",
+      "stop": "west"
+    },
+    {
+      "id": "entity-60de31f7-8053-4a7e-b1a6-9fcd17c1e5e4",
+      "asset": "cartoon-plant-06",
+      "stop": "west"
+    },
+    {
+      "id": "entity-0823d9ce-59b8-4d1d-83e7-a3ece7c74c73",
+      "asset": "stylized-tree-27",
+      "stop": "east"
+    },
+    {
+      "id": "entity-3bac28b8-0bd4-4b20-9e46-3d3874c1c9e0",
+      "asset": "stylized-tree-15",
+      "stop": "east"
+    },
+    {
+      "id": "entity-a35181aa-93f3-4f41-8a9b-d05b04ef5f02",
+      "asset": "stylized-tree-11",
+      "stop": "east"
+    },
+    {
+      "id": "entity-452d89f4-4fb8-47ac-83d0-8d7cf200a8bf",
+      "asset": "stylized-tree-17",
+      "stop": "east"
+    },
+    {
+      "id": "entity-80355a2f-f8ae-442c-873b-c3b5663b1117",
+      "asset": "stylized-tree-17",
+      "stop": "east"
+    },
+    {
+      "id": "entity-996321e2-b3f5-4344-b4cf-2a1942523042",
+      "asset": "stylized-tree-29",
+      "stop": "east"
+    },
+    {
+      "id": "entity-18c31368-3915-4eaa-bc8c-8df9cfe99002",
+      "asset": "stylized-tree-27",
+      "stop": "east"
+    },
+    {
+      "id": "entity-93d814e7-f271-4b40-b7bd-7101f8d63c0d",
+      "asset": "stylized-tree-17",
+      "stop": "east"
+    },
+    {
+      "id": "entity-7f257a8b-7d6d-41e8-9a0d-6fe92dc57065",
+      "asset": "stylized-tree-30",
+      "stop": "east"
+    },
+    {
+      "id": "entity-5f8912f0-4f01-40e8-ac97-51b6284d6882",
+      "asset": "stylized-tree-17",
+      "stop": "east"
+    },
+    {
+      "id": "entity-7fd4bd98-4379-48dd-99a8-b776c47c6b34",
+      "asset": "stylized-tree-17",
+      "stop": "east"
+    },
+    {
+      "id": "entity-f9869f64-2011-4239-b4d9-33adfc0b4428",
+      "asset": "stylized-tree-15",
+      "stop": "east"
+    },
+    {
+      "id": "entity-6d056440-faa3-4d11-9616-9f50d3d00de1",
+      "asset": "stylized-tree-27",
+      "stop": "east"
+    },
+    {
+      "id": "entity-8e9b6531-56a0-4f5f-b86e-4ec256cbcc27",
+      "asset": "stylized-tree-17",
+      "stop": "east"
+    },
+    {
+      "id": "entity-e806edbf-f2d9-444c-bf2e-74bda00c314f",
+      "asset": "stylized-tree-17",
+      "stop": "east"
+    },
+    {
+      "id": "entity-497cf742-f040-45ec-b9e3-3cf2c9fe0081",
+      "asset": "stylized-tree-15",
+      "stop": "east"
+    },
+    {
+      "id": "entity-cbf530d2-ac0b-4bb0-9adb-abfe229ebdfd",
+      "asset": "stylized-tree-17",
+      "stop": "east"
+    },
+    {
+      "id": "entity-90468e91-e6df-4ee8-b3fb-b784f86079b1",
+      "asset": "stylized-tree-26",
+      "stop": "east"
+    }
+  ],
+  "stop_geometry_reference": "F20 native body pose; side left points toward the map interior."
+}

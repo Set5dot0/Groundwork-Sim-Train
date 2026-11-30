@@ -1,0 +1,130 @@
+Groundwork Railway Shuttle v0.2.2
+Windows x64 game build 0.1.4.7
+
+The supplied Menu Map Selector v0.3.2 executable was identified by SHA-256.
+Reversing that patch reproduced the stock game. The installer payloads for
+stock and Menu Map Selector produce the same railway executable. Restoration
+was checked against the SHA-256 of each respective input. The installer
+verifies the backup before upgrading v0.1.9.
+
+The v0.1.6 locomotive and tender generators reproduce the shipped GLBs byte for byte.
+The saddle crosses the smokebox/frame gap and the side-tank bearers seat
+against the deck. The tender has a continuous closed coal surface, 99 larger
+embedded chunks and 472 smaller fragments. Axle positions, cab clearance,
+model materials and the existing animation channels passed the asset checks.
+The model comparisons were rendered from the v0.1.5 and v0.1.6 assets.
+
+Both freight maps and the six existing GLBs match v0.1.9 byte for byte.
+Native fixtures exercise all eight model paths, five linked vehicle transforms, walking
+collision, cab entry and exit, and the original asset reader. The fixtures
+run at the preferred executable image base and at a relocated image base.
+
+The native keyboard bindings were captured from the 0.1.4.7 vehicle profile.
+The input tests cover mounted context selection, a separate simulation's
+pass-through, resolved digital actions, fractional pedals, parking-brake
+edges, and loss of focus. A synthetic 144 Hz drive test uses a coarse
+simulation clock with a high-resolution presentation clock.
+
+Both installed camera hooks and the game's native C camera change were
+exercised at both executable load addresses. The cab camera is anchored to the locomotive on every gameplay camera pass.
+Using 800 simulated forward/reverse frames, the cab and chase camera
+transforms followed the sampled track and retained the supplied look angle.
+If the game draws a locomotive pose before the camera pass, the model can
+trail the camera by one presentation interval. Camera updates write only
+during the game's own camera query. A world change, stale train or dismount
+returns control to the normal game camera.
+
+The separate Quarry Track map has the same terrain, consist and spawns.
+The custom static route follows the freight track for 164 m and preserves
+1.435 m rail-center spacing and the 0.2998 m rail-top height. The model
+contains profiles, sleepers, tie plates, fasteners and ballast. Embedded
+base-color art from the authored rail kit is sampled into vertex colors.
+The material baking and fit checks are recorded in track_geometry_qa.json.
+
+The new map draws the custom asset once and omits the procedural rail line.
+The route marker selects the sixth model and bypasses static batching while
+staying outside every moving-vehicle marker check. The model path resolved
+with all four native scene flag combinations. The geometry is decorative.
+The locomotive, tender, flatbed, hopper and caboose have walking collision
+boxes sized from their scaled meshes and rotated with their individual car
+poses. The hitboxes account for a walking player's horizontal clearance.
+Tests cover contact from both sides at the route ends and on the curve,
+overlapping coupler areas, moving-car contact, vertical clearance and cab
+entry and exit. The F-20 equipment deck and tie-downs are under development.
+
+The Linux fixtures supply Windows services and input events. Perceived
+smoothness, device-specific bindings and play on the two maps need a live
+Windows session.
+
+
+Sound is optional and runs in a separate Windows PowerShell window. The
+companion reads the matching process's versioned sound packet. It uses the
+camera pose for volume and stereo balance and the measured 0.73 m driving
+wheel radius for four exhaust beats per wheel revolution. The mixer quiets
+when the game loses focus or refreshed telemetry stops. The Windows default
+horn binding is the number-row 0 key, also used by the companion whistle.
+
+The PCM clips are deterministic original synthesis. Loop seams, one-shot
+edges and peaks were checked by the generator. Packet tests cover movement,
+flags, both height conventions, camera orientation and stale scenes.
+The patched camera fixture checked playback data at two executable base
+addresses. The Windows companion compiled as C# 5 and passed portable
+mixer tests for sample loading, packet validation, stereo pan, volume falloff,
+forward/reverse chuffs, the whistle and muting. Windows audio device output
+and full Steam play need a live Windows session.
+
+
+MAIN MAP v2 railway
+The route is 326.85 m along its 3D centerline, with a 52 m horizontal
+radius and grades up to 3.5%. Four measured wet crossings carry 23.5,
+19.0, 10.0 and 11.0 m swept pony-girder bridge assemblies. Structural
+steel clears the sampled water by at least 0.25 m. Rail, ties, ballast,
+bridge girders and masonry were imported and checked as glTF meshes.
+The original main-map archive stays local. The side-by-side installation
+adds seven entities and clears 34 overlapping scenery items in that new
+variant. ZIP content comparison verifies the terrain, water, mission data
+and every unedited member. The variant's distinct ID also selects the
+stock landscape profile at the five checked native comparison sites.
+
+The forward, reverse and automatic loop tests exercise the phase seam,
+grade and car spacing. Tests also verify cab-camera position and pitch,
+sound travel around the seam and the old out-and-back route.
+Live Steam rendering, controls and play across the crossings still need
+Windows testing. The bridge meshes are designed for the rail consist.
+
+MAIN MAP v2 mountain railway
+The mountain map selects a separate 752.267 m graded closed profile with five
+arc-length-sampled vehicle poses every 0.75 m. Existing freight and circle
+maps still select their original profiles and retain their IDs and assets.
+Both closed profiles preserve independent starts, drive in either direction
+through the seam and track speed, absolute height and car orientation. The
+motion solver was also exercised on a 1.37 km graded route with bends in both
+directions. The engine's optional sound packet still reports cumulative wheel
+travel in micrometres on both closed profiles.
+
+Installed-code tests at both preferred and relocated PE bases exercised all
+five mountain cars, static marker registration, forward and reverse lap
+wrapping, cab entry, complete camera transforms across the seam, walking
+collisions and height clearance on every car, and seamless audio distance.
+The stock MAIN MAP v2, circle and mountain map IDs select the same terrain
+profile at all five native comparison sites. Other IDs retain native results.
+
+MAIN MAP v2 perimeter railway
+The separate perimeter map uses its own 2,343.403 m graded route. All five
+vehicles can travel continuously forward or backward around the complete
+loop. Equal-distance poses cover each car every 0.75 m. The previous map
+IDs, asset roles and rail poses still select the freight, circle and mountain
+layouts. The stock landscape profile applies to all three MAIN MAP variants.
+
+Installed-code tests at two executable bases verify marker registration up to
+ordinal 127, all five car transforms and collisions, cab entry, absolute rail
+height, camera continuity and the audio odometer. Standalone drive tests run
+entire laps in both directions. Full live Windows play remains unverified.
+
+C-22 caboose doors
+
+Both caboose meshes were checked with the updated open doors and hinge
+geometry. The doors clear the floor, roof, steps, railings and brake wheels.
+The new angles leave at least 0.32 m from the centerline of the doorway to
+either door in model units. The glass material and original wheel clips are
+intact. The animated model matches the full model after applying its scale.

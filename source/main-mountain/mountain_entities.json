@@ -1,0 +1,328 @@
+{
+  "route_variant": "mountain",
+  "entities": [
+    {
+      "id": "entity-c34b9463-3d66-5697-bff3-943d9dce7b1f",
+      "label": "Quarry No. 17",
+      "assetId": "megacity-vehicles-train-01",
+      "tags": [],
+      "position": [
+        -75.05871597753914,
+        1.2456710128218447,
+        -18.51021257627113
+      ],
+      "rotation": [
+        -0.03438644043154288,
+        2.3399156453115926,
+        0.0
+      ],
+      "heading": 2.3399156453115926,
+      "scale": 1.00927734375
+    },
+    {
+      "id": "entity-7d7c8ca8-35ed-520c-b014-57d75bc542ca",
+      "label": "Coal tender",
+      "assetId": "megacity-vehicles-train-01",
+      "tags": [],
+      "position": [
+        -80.2560980482719,
+        0.9976688336850401,
+        -13.479349235453505
+      ],
+      "rotation": [
+        -0.03378275607873692,
+        2.3399156453115935,
+        0.0
+      ],
+      "heading": 2.3399156453115935,
+      "scale": 1.009765625
+    },
+    {
+      "id": "entity-8bb0fbd3-1db7-53dc-ae91-a6dbd669fb5d",
+      "label": "F-20 equipment flatbed",
+      "assetId": "megacity-vehicles-train-01",
+      "tags": [],
+      "position": [
+        -85.68126697195473,
+        0.8132718572841284,
+        -8.22799709615407
+      ],
+      "rotation": [
+        -0.00547546293916501,
+        2.3399156453115943,
+        0.0
+      ],
+      "heading": 2.3399156453115943,
+      "scale": 1.01025390625
+    },
+    {
+      "id": "entity-6acbd317-c68e-505d-9669-ddafaa4932a3",
+      "label": "Ore hopper",
+      "assetId": "megacity-vehicles-train-01",
+      "tags": [],
+      "position": [
+        -91.74705856825258,
+        0.7708008748076072,
+        -2.356547170104647
+      ],
+      "rotation": [
+        0.008058710976687611,
+        2.3399156453115926,
+        0.0
+      ],
+      "heading": 2.3399156453115926,
+      "scale": 1.0107421875
+    },
+    {
+      "id": "entity-6f2359f7-4522-5260-9baa-b0bef68e8dd2",
+      "label": "Caboose",
+      "assetId": "megacity-vehicles-train-01",
+      "tags": [],
+      "position": [
+        -97.09388141760095,
+        0.8359118716802545,
+        2.8189690218077974
+      ],
+      "rotation": [
+        -0.031044866429272466,
+        2.3399156453115926,
+        0.0
+      ],
+      "heading": 2.3399156453115926,
+      "scale": 1.01123046875
+    },
+    {
+      "id": "entity-acaf483a-226b-5a41-b670-7372cae12d2e",
+      "label": "Quarry Mountain Track 01",
+      "assetId": "megacity-vehicles-train-01",
+      "tags": [],
+      "position": [
+        34.803087647695975,
+        3.3256993621724424,
+        -33.132136845805235
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "heading": 0.0,
+      "scale": 1.00830078125
+    },
+    {
+      "id": "entity-de0274de-5c5a-5d61-a0a6-1929098315c7",
+      "label": "Quarry Mountain Track 02",
+      "assetId": "megacity-vehicles-train-01",
+      "tags": [],
+      "position": [
+        48.03399919418488,
+        0.9151765710204723,
+        118.45492514072603
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "heading": 0.0,
+      "scale": 1.01171875
+    },
+    {
+      "id": "entity-6e49ddec-24c8-52a7-b419-c4f29068d218",
+      "label": "Quarry Mountain Track 03",
+      "assetId": "megacity-vehicles-train-01",
+      "tags": [],
+      "position": [
+        -103.34957800486227,
+        5.604561138982936,
+        172.1578548467058
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "heading": 0.0,
+      "scale": 1.01220703125
+    },
+    {
+      "id": "entity-d37b50f4-707b-57c1-89d2-56dd71bebfbd",
+      "label": "Quarry Mountain Track 04",
+      "assetId": "megacity-vehicles-train-01",
+      "tags": [],
+      "position": [
+        -113.28340416552854,
+        2.3731409653693465,
+        18.489796255488333
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "heading": 0.0,
+      "scale": 1.0126953125
+    },
+    {
+      "id": "entity-7fc25f34-895a-5edf-8ff3-6b0ad444998a",
+      "label": "East Floodplain Viaduct",
+      "assetId": "megacity-vehicles-train-01",
+      "tags": [],
+      "position": [
+        88.62089093358895,
+        5.6048846686938605,
+        33.00750599370488
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "heading": 0.0,
+      "scale": 1.0087890625
+    },
+    {
+      "id": "entity-76407c82-33b0-5b34-9ef6-708658182fc2",
+      "label": "South Creek Bridge",
+      "assetId": "megacity-vehicles-train-01",
+      "tags": [],
+      "position": [
+        -13.032335666972505,
+        3.7639363441083695,
+        177.6700793906144
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "heading": 0.0,
+      "scale": 1.01513671875
+    },
+    {
+      "id": "entity-c2711400-6a37-5a89-b57b-85ed378269da",
+      "label": "South Meadows Timber Trestle",
+      "assetId": "megacity-vehicles-train-01",
+      "tags": [],
+      "position": [
+        -88.76928145685328,
+        4.9247123889730196,
+        185.6596564192688
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "heading": 0.0,
+      "scale": 1.015625
+    },
+    {
+      "id": "entity-e77d3de8-c540-53fe-af98-e03b245202b0",
+      "label": "West Road Viaduct",
+      "assetId": "megacity-vehicles-train-01",
+      "tags": [],
+      "position": [
+        -156.45244077715347,
+        9.025043181107566,
+        82.02647817682406
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "heading": 0.0,
+      "scale": 1.01611328125
+    }
+  ],
+  "remove_entity_ids": [
+    "entity-5f5e01e4-ada9-4f4e-aabd-cd3a7d18a787",
+    "entity-e8c13c02-3a59-4ee6-b8f3-ba97f331de89",
+    "entity-0f795eca-6341-44b6-9807-8f111e6a1f67",
+    "entity-41b81038-dabb-4c05-8676-f5b730c8b8ce",
+    "entity-b8055fe4-760b-4f16-9f22-24b8335501ec",
+    "entity-f910721a-0c59-44db-a36c-b9e7377d2bd7",
+    "entity-0bacbc02-1fbc-409c-a092-d3b1e2f8c1c8",
+    "entity-b4d5b5fd-1c3f-45fc-bc5c-324a3e9409a7",
+    "entity-cb07ee73-07fe-44f0-8346-8f15a648d8b0",
+    "entity-80f8ba55-3e9e-44e5-9007-f4bcaff3a74f",
+    "entity-2ce9b46a-4849-4d4a-8d75-ea442ba48002",
+    "entity-56717cbe-e269-4725-8d68-7a86a302de2b",
+    "entity-109b4d82-f63a-4885-bd77-2d0a8ebde66e",
+    "entity-ea68f036-9dc5-402f-98cd-c1310900183a",
+    "entity-95975e07-d50d-47e3-a413-a81ee0b0341b",
+    "entity-cce62d05-8447-43a3-a8ac-6b438e4a8d31",
+    "entity-5b04d8ab-0b42-47bc-ae00-0bbfd2f58704",
+    "entity-a99f642b-8753-453c-9da0-2f8b704ec61a",
+    "entity-3f9db52f-595e-4418-93c9-6da4c870b6da",
+    "entity-45cacbc9-a929-4ea5-a0fb-ae2e00ccf498",
+    "entity-fb5dd415-86b6-4c33-a5de-6634f617665c",
+    "entity-83bcfbd6-73fc-4340-aefd-c43061ef6b62",
+    "entity-c9dde1b5-0e9e-4db9-85b0-5981346228a6",
+    "entity-6eb49d88-a4a1-4908-b4f1-dca037eecb2b",
+    "entity-cde8b72c-73fa-4182-836b-bb04b5226daa",
+    "entity-1e8cadf1-1625-44e5-a657-9534f5e3c748",
+    "entity-df89f692-2552-4e47-8ac0-7ac6657a8dc3",
+    "entity-47aafb67-bb3e-462c-b5f1-280ae7617b43",
+    "entity-17b5da77-9aae-4ae2-b83c-8238094b7de3",
+    "entity-02f461cb-a60e-4dc2-b6c2-9cbcb9539aaa",
+    "entity-efe0d9bb-ca5e-4668-9b86-d054f5d85597",
+    "entity-fa60700b-4986-4de0-a41f-cdc76c285b01",
+    "entity-10bc1d94-eb6a-4230-8c14-4bf266e09024",
+    "entity-f9e42911-cf8a-45e0-a4d4-57f9d4e20bd4",
+    "entity-480cddf3-fbda-46ff-82f8-a943b53de019",
+    "entity-1487ff16-2c71-45b3-82d9-39a8dc153550",
+    "entity-c1cf982a-8269-438c-b345-faafa5d6240f",
+    "entity-1bbcfe1a-9ce5-4dde-a4ac-b6106685188f",
+    "entity-247dcf12-e005-4df2-bce3-ebef096bd2b8",
+    "entity-ffa79f40-8daf-45e8-817b-fdcf4b8e2b92",
+    "entity-bd684213-925e-4502-b676-737ae8099448",
+    "entity-72cdb8e4-6cfc-4889-ac42-83f25aea2d8a",
+    "entity-207d1f0e-253c-4ced-bee2-93093ef4aae4",
+    "entity-cb99cc5f-6516-4df6-abb3-84c0895152c2",
+    "entity-6c6693b5-4c4e-4180-9694-795cb406dec9",
+    "entity-05ab6ff1-ea56-4f9d-af9b-a9e74b793cf4",
+    "entity-465c1a68-8547-4f06-99e3-c7a527fd589b",
+    "entity-d95a77d2-7981-4c28-adda-da021d5dc0ef",
+    "entity-375afb0c-4b4b-476c-8481-ebda1851520b",
+    "entity-a0403d4d-c0ad-4d5f-908d-ef4252bb7cea",
+    "entity-4720b9b5-621d-4609-96d8-7fd25ccdb384",
+    "entity-f9921df9-3b53-41e9-a56d-075f3dfceac3",
+    "entity-63d423b1-244a-404b-bf53-2ac91aeec376",
+    "entity-408f4031-57d9-44d7-b4a0-3a2d7f4dd7d3",
+    "entity-17b98ac3-5df1-4d8a-a5d6-be858c30afd0",
+    "entity-49805bae-9dc7-41d9-9130-1b68767f3048",
+    "entity-d61afbc2-e464-4800-8994-9f26ac49d89d",
+    "entity-39c4604c-13f1-4ed9-9ce8-c94cbca0087f",
+    "entity-3567f069-a7a8-4e4f-bdb6-1cb76a0b1614",
+    "entity-d46df2f8-578b-4621-9bb0-1e1f86952680",
+    "entity-5abb4f7c-d344-460c-8591-1272183409df",
+    "entity-3f6c4194-bb50-4772-af50-9f7bf765df55",
+    "entity-4891eb51-126f-4186-9b57-db7459cd391a",
+    "entity-a9926504-ec66-441d-8a8e-d8bf8c1a8086",
+    "entity-5a0efde5-821b-4a75-a3a0-d403d4cb6699",
+    "entity-2acda2ad-bcd9-40c9-9b4d-c4fca22c52cc",
+    "entity-567538a0-1d5d-4d4c-9be9-0855fac32573",
+    "entity-033c98e3-f97d-49b4-bdfc-63c31d7e0da5",
+    "entity-6e64a80d-c174-4fb0-80a0-111d5201c70e",
+    "entity-c584c0b9-eca4-46ba-a968-f29a22026baf",
+    "entity-e173e96a-d559-40e3-a7fd-7a8c7bada204",
+    "entity-84a746d4-23b2-473f-a88c-dacf0a6bcf59",
+    "entity-cf2b21c2-d70c-4016-9db2-ccbfd0209c21",
+    "entity-4cce7838-68e6-4c96-b227-bc588c56591c",
+    "entity-d1a1e1c0-f072-422b-812e-aa189141577f",
+    "entity-a17367dc-47c6-48a2-b853-9f4301e88feb",
+    "entity-1a417d90-6131-4e97-8b2b-f2af0f5a1eda",
+    "entity-d5229dda-fc85-4892-b7e8-fad70f58045f",
+    "entity-53b3b887-ce3c-4a10-b769-06642992acbc",
+    "entity-a6d99a0c-adfc-4723-b7b4-8100d6383007",
+    "entity-72807152-c0ae-41de-9395-97fcffb1e489",
+    "entity-3f2323ed-33ac-4046-818e-21d0a2195014",
+    "entity-12ff1d45-889d-48b3-845e-15e4a987bcb8",
+    "entity-44271a24-1254-4a5e-be9e-bbd9916c7d5d",
+    "entity-eff679e5-bcec-4342-96a0-b6a1dffdf05b",
+    "entity-e6d1e8a1-5078-46a4-b159-72968b1fff0f",
+    "entity-7dfb12bd-ccf8-4ab7-89b2-480fa8ce076d"
+  ]
+}

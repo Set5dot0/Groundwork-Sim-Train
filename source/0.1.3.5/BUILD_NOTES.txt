@@ -1,0 +1,20 @@
+Reproduction uses x86-64 Linux, Python 3, GCC, GNU ld, and GNU objcopy.
+The player-facing Windows installer uses the supplied data and map.
+
+From this source directory, set the following paths to an unmodified
+0.1.3.5 executable and the existing 0.3.1 selector ZIP.
+
+game_path='/path/to/game.exe'
+selector_zip='/path/to/Groundwork_Menu_Map_Selector_v0.3.1.zip'
+
+python3 build_drive_map.py ../../Flat_Railway_Shuttle.groundwork-simulator-map Flat_Railway_Drive.groundwork-simulator-map
+python3 build_railway.py --game "$game_path" --selector "$selector_zip" --map Flat_Railway_Drive.groundwork-simulator-map --mapping railway_hooks.json --output Rail_Patch_Data.json --fixtures fixtures
+python3 test_hooks.py
+gcc -std=c11 -O2 -Wall -Wextra -Werror -maccumulate-outgoing-args test_train_drive.c train_samples.S -o test_train_drive
+./test_train_drive
+gcc -std=c11 -O2 -Wall -Wextra -Werror -maccumulate-outgoing-args -mno-red-zone test_contact.c test_contact.S train_collision.c train_collision.S -o test_contact
+./test_contact
+gcc -std=c11 -O2 -Wall -Wextra -Werror test_ride.c -o test_ride
+./test_ride
+
+The fixture executable and build products are local test outputs.

@@ -1,0 +1,112 @@
+[
+  {
+    "ordinal": 37,
+    "assetFile": "Quarry_Perimeter_Track_01.glb",
+    "assetPath": "models/map/quarry/perimeter_track_01.glb"
+  },
+  {
+    "ordinal": 38,
+    "assetFile": "Quarry_Perimeter_Track_02.glb",
+    "assetPath": "models/map/quarry/perimeter_track_02.glb"
+  },
+  {
+    "ordinal": 39,
+    "assetFile": "Quarry_Perimeter_Track_03.glb",
+    "assetPath": "models/map/quarry/perimeter_track_03.glb"
+  },
+  {
+    "ordinal": 40,
+    "assetFile": "Quarry_Perimeter_Track_04.glb",
+    "assetPath": "models/map/quarry/perimeter_track_04.glb"
+  },
+  {
+    "ordinal": 41,
+    "assetFile": "Quarry_Perimeter_Track_05.glb",
+    "assetPath": "models/map/quarry/perimeter_track_05.glb"
+  },
+  {
+    "ordinal": 42,
+    "assetFile": "Quarry_Perimeter_Track_06.glb",
+    "assetPath": "models/map/quarry/perimeter_track_06.glb"
+  },
+  {
+    "ordinal": 43,
+    "assetFile": "Quarry_Perimeter_Track_07.glb",
+    "assetPath": "models/map/quarry/perimeter_track_07.glb"
+  },
+  {
+    "ordinal": 44,
+    "assetFile": "Quarry_Perimeter_Track_08.glb",
+    "assetPath": "models/map/quarry/perimeter_track_08.glb"
+  },
+  {
+    "ordinal": 45,
+    "assetFile": "Quarry_Perimeter_Track_09.glb",
+    "assetPath": "models/map/quarry/perimeter_track_09.glb"
+  },
+  {
+    "ordinal": 46,
+    "assetFile": "Quarry_Perimeter_Track_10.glb",
+    "assetPath": "models/map/quarry/perimeter_track_10.glb"
+  },
+  {
+    "ordinal": 47,
+    "assetFile": "Quarry_Perimeter_Track_11.glb",
+    "assetPath": "models/map/quarry/perimeter_track_11.glb"
+  },
+  {
+    "ordinal": 48,
+    "assetFile": "Quarry_Perimeter_Track_12.glb",
+    "assetPath": "models/map/quarry/perimeter_track_12.glb"
+  },
+  {
+    "ordinal": 49,
+    "assetFile": "Quarry_Perimeter_Track_13.glb",
+    "assetPath": "models/map/quarry/perimeter_track_13.glb"
+  },
+  {
+    "ordinal": 64,
+    "assetFile": "Quarry_Perimeter_Bridge_01_01.glb",
+    "assetPath": "models/map/quarry/quarry-perimeter-bridge-01-01.glb"
+  },
+  {
+    "ordinal": 65,
+    "assetFile": "Quarry_Perimeter_Bridge_02_01.glb",
+    "assetPath": "models/map/quarry/quarry-perimeter-bridge-02-01.glb"
+  },
+  {
+    "ordinal": 66,
+    "assetFile": "Quarry_Perimeter_Bridge_03_01.glb",
+    "assetPath": "models/map/quarry/quarry-perimeter-bridge-03-01.glb"
+  },
+  {
+    "ordinal": 67,
+    "assetFile": "Quarry_Perimeter_Bridge_04_01.glb",
+    "assetPath": "models/map/quarry/quarry-perimeter-bridge-04-01.glb"
+  },
+  {
+    "ordinal": 68,
+    "assetFile": "Quarry_Perimeter_Bridge_05_01.glb",
+    "assetPath": "models/map/quarry/quarry-perimeter-bridge-05-01.glb"
+  },
+  {
+    "ordinal": 69,
+    "assetFile": "Quarry_Perimeter_Bridge_06_01.glb",
+    "assetPath": "models/map/quarry/quarry-perimeter-bridge-06-01.glb"
+  },
+  {
+    "ordinal": 70,
+    "assetFile": "Quarry_Perimeter_Bridge_07_01.glb",
+    "assetPath": "models/map/quarry/quarry-perimeter-bridge-07-01.glb"
+  },
+  {
+    "ordinal": 71,
+    "assetFile": "Quarry_Perimeter_Bridge_08_01.glb",
+    "assetPath": "models/map/quarry/quarry-perimeter-bridge-08-01.glb"
+  },
+  {
+    "ordinal": 72,
+    "assetFile": "Quarry_Perimeter_Bridge_09_01.glb",
+    "assetPath": "models/map/quarry/quarry-perimeter-bridge-09-01.glb"
+  }
+]

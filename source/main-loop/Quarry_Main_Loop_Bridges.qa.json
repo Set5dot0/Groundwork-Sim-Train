@@ -1,0 +1,190 @@
+[
+  {
+    "span_m": 23.480192405886424,
+    "profile": "pony",
+    "maximum_width_m": 6.04,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -0.8694999999999999,
+    "overhead_obstructions": false,
+    "pier_count": 1,
+    "girder_bottom_m": -0.72,
+    "bed_below_rail_head_m": 2.579442501267111,
+    "lowest_geometry_m": -2.636051637253234,
+    "triangle_count": 19656,
+    "start": [
+      34.952424706405004,
+      1.6516763395244685,
+      51.83086203857809
+    ],
+    "end": [
+      53.43973977507622,
+      1.0687053744251471,
+      37.68028762731572
+    ],
+    "centerline_samples": 48,
+    "asset_bounding_box_m": [
+      [
+        -43.30309476071778,
+        -1.4103802551087978,
+        -50.54732057112469
+      ],
+      [
+        -18.52401958321582,
+        2.781735378021424,
+        -29.666033865971414
+      ]
+    ],
+    "measured_minimum_rail_height_over_water_m": 1.4715751707464477,
+    "measured_minimum_superstructure_height_over_water_m": 0.6020751707464478,
+    "abutment_depths_m": [
+      2.300616981088415,
+      1.636882656745148
+    ],
+    "pier_depths_m": [
+      2.316051637253234
+    ]
+  },
+  {
+    "span_m": 18.983985349440083,
+    "profile": "pony",
+    "maximum_width_m": 6.04,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -0.8694999999999999,
+    "overhead_obstructions": false,
+    "pier_count": 1,
+    "girder_bottom_m": -0.72,
+    "bed_below_rail_head_m": 2.1721025147863005,
+    "lowest_geometry_m": -2.127101748230178,
+    "triangle_count": 15816,
+    "start": [
+      69.76329704828294,
+      1.2084670968260625,
+      33.26435520653601
+    ],
+    "end": [
+      88.57919083225445,
+      1.05687738948083,
+      34.804327115365645
+    ],
+    "centerline_samples": 39,
+    "asset_bounding_box_m": [
+      [
+        -7.326596215478747,
+        -1.1368872791795397,
+        -54.601971611599765
+      ],
+      [
+        16.05058423096636,
+        2.340893936036802,
+        -46.57137773552887
+      ]
+    ],
+    "measured_minimum_rail_height_over_water_m": 1.3232301566611238,
+    "measured_minimum_superstructure_height_over_water_m": 0.4537301566611238,
+    "abutment_depths_m": [
+      1.76150741147649,
+      1.8671017482301777
+    ],
+    "pier_depths_m": [
+      1.682713816649202
+    ]
+  },
+  {
+    "span_m": 9.991571236547385,
+    "profile": "pony",
+    "maximum_width_m": 6.04,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -0.8694999999999999,
+    "overhead_obstructions": false,
+    "pier_count": 0,
+    "girder_bottom_m": -0.72,
+    "bed_below_rail_head_m": 1.817150394824534,
+    "lowest_geometry_m": -1.9879647415778907,
+    "triangle_count": 11088,
+    "start": [
+      109.86897938362057,
+      1.074362706390718,
+      46.42339728871082
+    ],
+    "end": [
+      116.59409842815907,
+      0.7387434145754881,
+      53.79213278757078
+    ],
+    "centerline_samples": 21,
+    "asset_bounding_box_m": [
+      [
+        31.31199824679549,
+        -1.2678160079876124,
+        -41.815003989897605
+      ],
+      [
+        44.86150166314699,
+        2.20750598479271,
+        -27.772299799040166
+      ]
+    ],
+    "measured_minimum_rail_height_over_water_m": 1.2247791503861305,
+    "measured_minimum_superstructure_height_over_water_m": 0.35527915038613056,
+    "abutment_depths_m": [
+      1.7279647415778907,
+      1.6293058616617593
+    ],
+    "pier_depths_m": []
+  },
+  {
+    "span_m": 10.990728360202125,
+    "profile": "pony",
+    "maximum_width_m": 6.04,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -0.8694999999999999,
+    "overhead_obstructions": false,
+    "pier_count": 0,
+    "girder_bottom_m": -0.72,
+    "bed_below_rail_head_m": 2.286153549324256,
+    "lowest_geometry_m": -2.4181511040255366,
+    "triangle_count": 11928,
+    "start": [
+      35.59711093278102,
+      0.7670535628796882,
+      118.93246724239832
+    ],
+    "end": [
+      29.355252188667777,
+      0.8700792571957384,
+      109.91098145878404
+    ],
+    "centerline_samples": 23,
+    "asset_bounding_box_m": [
+      [
+        -48.902550897154114,
+        -1.657518043172811,
+        21.724866378700636
+      ],
+      [
+        -35.727905013564126,
+        2.004313899337966,
+        37.08758266477829
+      ]
+    ],
+    "measured_minimum_rail_height_over_water_m": 1.122738066428916,
+    "measured_minimum_superstructure_height_over_water_m": 0.253238066428916,
+    "abutment_depths_m": [
+      2.158151104025537,
+      1.6009947514546568
+    ],
+    "pier_depths_m": []
+  }
+]

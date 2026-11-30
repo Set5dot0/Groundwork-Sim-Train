@@ -1,0 +1,22 @@
+[
+  {
+    "ordinal": 13,
+    "assetFile": "Quarry_Mountain_Track_01.glb",
+    "assetPath": "models/map/quarry/mountain_track_01.glb"
+  },
+  {
+    "ordinal": 20,
+    "assetFile": "Quarry_Mountain_Track_02.glb",
+    "assetPath": "models/map/quarry/mountain_track_02.glb"
+  },
+  {
+    "ordinal": 21,
+    "assetFile": "Quarry_Mountain_Track_03.glb",
+    "assetPath": "models/map/quarry/mountain_track_03.glb"
+  },
+  {
+    "ordinal": 22,
+    "assetFile": "Quarry_Mountain_Track_04.glb",
+    "assetPath": "models/map/quarry/mountain_track_04.glb"
+  }
+]

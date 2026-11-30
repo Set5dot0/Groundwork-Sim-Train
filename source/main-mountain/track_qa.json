@@ -1,0 +1,381 @@
+{
+  "standardGaugeCenterSpacingM": 1.435,
+  "routeLengthM": 752.2669182711528,
+  "railHeadIsRouteY": true,
+  "tiles": [
+    {
+      "assetFile": "Quarry_Mountain_Track_01.glb",
+      "markerOrdinal": 13,
+      "scale": 1.00830078125,
+      "bytes": 5252476,
+      "sha256": "73d20c777f084977d126fa1090e0b7c45fbea86f1d54bf08f068ca8c45a98018",
+      "radiusM": 93.56995401903987,
+      "features": [
+        {
+          "fromM": 0.0,
+          "toM": 31.3444549279647,
+          "primitives": 4,
+          "triangles": 12584,
+          "vertices": 24846,
+          "radiusM": 83.437689691782,
+          "bridge": false,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 31.3444549279647,
+          "toM": 62.6889098559294,
+          "primitives": 4,
+          "triangles": 12740,
+          "vertices": 25099,
+          "radiusM": 61.09157903119922,
+          "bridge": false,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 62.6889098559294,
+          "toM": 89.04812761497786,
+          "primitives": 4,
+          "triangles": 10466,
+          "vertices": 20182,
+          "radiusM": 32.07923797890544,
+          "bridge": false,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 89.04812761497786,
+          "toM": 94.0333647838941,
+          "primitives": 3,
+          "triangles": 1636,
+          "vertices": 2808,
+          "radiusM": 5.3035714698489755,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 94.0333647838941,
+          "toM": 125.3778197118588,
+          "primitives": 3,
+          "triangles": 9496,
+          "vertices": 16000,
+          "radiusM": 31.354496791027486,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 125.3778197118588,
+          "toM": 156.7222746398235,
+          "primitives": 3,
+          "triangles": 9496,
+          "vertices": 16000,
+          "radiusM": 62.69392738118768,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 156.7222746398235,
+          "toM": 188.0667295677882,
+          "primitives": 3,
+          "triangles": 9496,
+          "vertices": 16000,
+          "radiusM": 93.56995401903987,
+          "bridge": true,
+          "roadCrossing": false
+        }
+      ]
+    },
+    {
+      "assetFile": "Quarry_Mountain_Track_02.glb",
+      "markerOrdinal": 20,
+      "scale": 1.01171875,
+      "bytes": 4825840,
+      "sha256": "bdebe569907c97d14483d2a4b70689cbc6f5857aabb5e850eaa61569ec885a7d",
+      "radiusM": 94.07245329022408,
+      "features": [
+        {
+          "fromM": 188.0667295677882,
+          "toM": 219.4111844957529,
+          "primitives": 3,
+          "triangles": 9628,
+          "vertices": 16256,
+          "radiusM": 89.79426124691963,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 219.4111844957529,
+          "toM": 250.7556394237176,
+          "primitives": 3,
+          "triangles": 9496,
+          "vertices": 16000,
+          "radiusM": 62.44634298980236,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 250.7556394237176,
+          "toM": 270.1549978676811,
+          "primitives": 3,
+          "triangles": 5848,
+          "vertices": 9872,
+          "radiusM": 31.354493394494057,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 270.1549978676811,
+          "toM": 282.1000943516823,
+          "primitives": 4,
+          "triangles": 4838,
+          "vertices": 8899,
+          "radiusM": 12.946079041808844,
+          "bridge": false,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 282.1000943516823,
+          "toM": 313.444549279647,
+          "primitives": 4,
+          "triangles": 12600,
+          "vertices": 23481,
+          "radiusM": 31.4451140537858,
+          "bridge": false,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 313.444549279647,
+          "toM": 329.17576871776475,
+          "primitives": 4,
+          "triangles": 6490,
+          "vertices": 12123,
+          "radiusM": 47.40934193134308,
+          "bridge": false,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 329.17576871776475,
+          "toM": 344.7890042076117,
+          "primitives": 3,
+          "triangles": 4720,
+          "vertices": 8000,
+          "radiusM": 62.682665675878525,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 344.7890042076117,
+          "toM": 376.1334591355764,
+          "primitives": 3,
+          "triangles": 9496,
+          "vertices": 16000,
+          "radiusM": 94.07245329022408,
+          "bridge": true,
+          "roadCrossing": false
+        }
+      ]
+    },
+    {
+      "assetFile": "Quarry_Mountain_Track_03.glb",
+      "markerOrdinal": 21,
+      "scale": 1.01220703125,
+      "bytes": 4216984,
+      "sha256": "43a51084030ce99f633a541e3ee43acccebe720392b21ef5388124b19857ce72",
+      "radiusM": 92.3583468273282,
+      "features": [
+        {
+          "fromM": 376.1334591355764,
+          "toM": 405.21730567101895,
+          "primitives": 3,
+          "triangles": 8744,
+          "vertices": 14752,
+          "radiusM": 85.50736124441028,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 405.21730567101895,
+          "toM": 407.4779140635411,
+          "primitives": 3,
+          "triangles": 752,
+          "vertices": 1304,
+          "radiusM": 62.812943955883384,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 407.4779140635411,
+          "toM": 438.8223689915058,
+          "primitives": 3,
+          "triangles": 9496,
+          "vertices": 16000,
+          "radiusM": 60.727923503145576,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 438.8223689915058,
+          "toM": 470.1668239194705,
+          "primitives": 3,
+          "triangles": 9628,
+          "vertices": 16256,
+          "radiusM": 31.609948975034058,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 470.1668239194705,
+          "toM": 495.27043024622964,
+          "primitives": 3,
+          "triangles": 7616,
+          "vertices": 12880,
+          "radiusM": 25.220616043545306,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 495.27043024622964,
+          "toM": 501.51127884743516,
+          "primitives": 3,
+          "triangles": 1880,
+          "vertices": 3176,
+          "radiusM": 31.354499372653663,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 501.51127884743516,
+          "toM": 532.8557337753998,
+          "primitives": 3,
+          "triangles": 9496,
+          "vertices": 16000,
+          "radiusM": 62.75735720805824,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 532.8557337753998,
+          "toM": 564.2001887033646,
+          "primitives": 3,
+          "triangles": 9496,
+          "vertices": 16000,
+          "radiusM": 92.3583468273282,
+          "bridge": true,
+          "roadCrossing": false
+        }
+      ]
+    },
+    {
+      "assetFile": "Quarry_Mountain_Track_04.glb",
+      "markerOrdinal": 22,
+      "scale": 1.0126953125,
+      "bytes": 5105016,
+      "sha256": "b6aa37371e6bb6044d6e12b09500c0ed45d6a4102766a2bff4fb075458defdaf",
+      "radiusM": 94.10967525839806,
+      "features": [
+        {
+          "fromM": 564.2001887033646,
+          "toM": 595.5446436313293,
+          "primitives": 3,
+          "triangles": 9628,
+          "vertices": 16256,
+          "radiusM": 90.64805163443089,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 595.5446436313293,
+          "toM": 626.889098559294,
+          "primitives": 3,
+          "triangles": 9496,
+          "vertices": 16000,
+          "radiusM": 62.25445383042097,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 626.889098559294,
+          "toM": 658.2335534872586,
+          "primitives": 3,
+          "triangles": 9496,
+          "vertices": 16000,
+          "radiusM": 31.3543903157115,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 658.2335534872586,
+          "toM": 663.3650924406592,
+          "primitives": 3,
+          "triangles": 1636,
+          "vertices": 2808,
+          "radiusM": 5.303703123703599,
+          "bridge": true,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 663.3650924406592,
+          "toM": 689.5780084152234,
+          "primitives": 4,
+          "triangles": 10450,
+          "vertices": 19474,
+          "radiusM": 31.4275753069669,
+          "bridge": false,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 689.5780084152234,
+          "toM": 720.9224633431882,
+          "primitives": 4,
+          "triangles": 12740,
+          "vertices": 23570,
+          "radiusM": 62.807058557868004,
+          "bridge": false,
+          "roadCrossing": false
+        },
+        {
+          "fromM": 720.9224633431882,
+          "toM": 752.2669182711528,
+          "primitives": 4,
+          "triangles": 12584,
+          "vertices": 23124,
+          "radiusM": 94.10967525839806,
+          "bridge": false,
+          "roadCrossing": false
+        }
+      ]
+    }
+  ],
+  "closed": true,
+  "totalTriangles": 252168,
+  "totalVertices": 445166,
+  "tiePitchM": 0.5998938742194201,
+  "totalSleepers": 1254,
+  "bridgeSleepers": 859,
+  "ballastLengthM": 236.97072429555513,
+  "bridges": [
+    [
+      89.04812761497786,
+      270.1549978676811
+    ],
+    [
+      329.17576871776475,
+      405.21730567101895
+    ],
+    [
+      405.21730567101895,
+      495.27043024622964
+    ],
+    [
+      495.27043024622964,
+      663.3650924406592
+    ]
+  ],
+  "roadCrossingLengthM": 0.0,
+  "roadCrossings": [],
+  "roadRailheadClearanceM": null,
+  "maxSpanEndpointErrorM": 5.329070518200751e-15,
+  "maxBallastShoulderHalfWidthM": 5.94582019947419,
+  "maxDryBallastFillM": 3.4232134663161276,
+  "minimumSkirtEmbedInTerrainM": 0.22999999999999976,
+  "maxAssetRadiusM": 94.10967525839806,
+  "totalBytes": 19400316
+}

@@ -1,0 +1,51 @@
+{
+  "steam_idle": {
+    "seconds": 6.0,
+    "peak_dbfs": -10.46,
+    "rms_dbfs": -24.73,
+    "seam_amplitude": 0.032473,
+    "seam_neighbor_change_percentile": 90.91
+  },
+  "exhaust_chuff": {
+    "seconds": 0.365,
+    "peak_dbfs": -2.38,
+    "rms_dbfs": -18.65,
+    "seam_amplitude": 0.0
+  },
+  "rolling_loop": {
+    "seconds": 4.0,
+    "peak_dbfs": -7.54,
+    "rms_dbfs": -20.96,
+    "seam_amplitude": 0.000105,
+    "seam_neighbor_change_percentile": 2.07
+  },
+  "rail_clack": {
+    "seconds": 0.16,
+    "peak_dbfs": -4.44,
+    "rms_dbfs": -21.74,
+    "seam_amplitude": 0.0
+  },
+  "whistle": {
+    "seconds": 3.04,
+    "peak_dbfs": -1.72,
+    "rms_dbfs": -12.64,
+    "seam_amplitude": 0.0
+  },
+  "brake": {
+    "seconds": 1.7,
+    "peak_dbfs": -3.35,
+    "rms_dbfs": -22.95,
+    "seam_amplitude": 0.0
+  },
+  "demo": {
+    "seconds": 15.0,
+    "peak_dbfs": -1.11,
+    "rms_dbfs": -19.72,
+    "seam_amplitude": 0.0
+  },
+  "format": {
+    "codec": "PCM s16le",
+    "channels": 1,
+    "sample_rate": 48000
+  }
+}

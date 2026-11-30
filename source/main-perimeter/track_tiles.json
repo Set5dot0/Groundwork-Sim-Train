@@ -1,0 +1,171 @@
+[
+  {
+    "name": "Quarry Perimeter Track 01",
+    "file": "Quarry_Perimeter_Track_01.glb",
+    "markerOrdinal": 37,
+    "position": [
+      -99.67655569868737,
+      6.665553022607294,
+      -325.6190385246426
+    ],
+    "start_m": 0.0,
+    "end_m": 180.26176089066487,
+    "radius_m": 90.24389961361885
+  },
+  {
+    "name": "Quarry Perimeter Track 02",
+    "file": "Quarry_Perimeter_Track_02.glb",
+    "markerOrdinal": 38,
+    "position": [
+      80.06966940565894,
+      0.1299962781060891,
+      -336.61617159355023
+    ],
+    "start_m": 180.26176089066487,
+    "end_m": 360.52352178132975,
+    "radius_m": 90.35847991704941
+  },
+  {
+    "name": "Quarry Perimeter Track 03",
+    "file": "Quarry_Perimeter_Track_03.glb",
+    "markerOrdinal": 39,
+    "position": [
+      259.369249657903,
+      6.15898153938589,
+      -324.6053933251927
+    ],
+    "start_m": 360.52352178132975,
+    "end_m": 540.7852826719947,
+    "radius_m": 90.57620027661324
+  },
+  {
+    "name": "Quarry Perimeter Track 04",
+    "file": "Quarry_Perimeter_Track_04.glb",
+    "markerOrdinal": 40,
+    "position": [
+      344.628737276434,
+      10.376544134686958,
+      -211.3022566199063
+    ],
+    "start_m": 540.7852826719947,
+    "end_m": 721.0470435626595,
+    "radius_m": 90.20351070165634
+  },
+  {
+    "name": "Quarry Perimeter Track 05",
+    "file": "Quarry_Perimeter_Track_05.glb",
+    "markerOrdinal": 41,
+    "position": [
+      258.36324751991964,
+      9.97602847429345,
+      -54.13223487984197
+    ],
+    "start_m": 721.0470435626595,
+    "end_m": 901.3088044533243,
+    "radius_m": 90.93662741407752
+  },
+  {
+    "name": "Quarry Perimeter Track 06",
+    "file": "Quarry_Perimeter_Track_06.glb",
+    "markerOrdinal": 42,
+    "position": [
+      263.3989144052081,
+      16.321410046539846,
+      124.8029515191606
+    ],
+    "start_m": 901.3088044533243,
+    "end_m": 1081.5705653439893,
+    "radius_m": 91.70629475265741
+  },
+  {
+    "name": "Quarry Perimeter Track 07",
+    "file": "Quarry_Perimeter_Track_07.glb",
+    "markerOrdinal": 43,
+    "position": [
+      226.667318868777,
+      19.085565975097392,
+      259.2697879047691
+    ],
+    "start_m": 1081.5705653439893,
+    "end_m": 1261.8323262346541,
+    "radius_m": 90.62894431874156
+  },
+  {
+    "name": "Quarry Perimeter Track 08",
+    "file": "Quarry_Perimeter_Track_08.glb",
+    "markerOrdinal": 44,
+    "position": [
+      50.96047661735674,
+      25.795383252363052,
+      298.27643945422653
+    ],
+    "start_m": 1261.8323262346541,
+    "end_m": 1442.094087125319,
+    "radius_m": 90.4136039018631
+  },
+  {
+    "name": "Quarry Perimeter Track 09",
+    "file": "Quarry_Perimeter_Track_09.glb",
+    "markerOrdinal": 45,
+    "position": [
+      -125.42675152332075,
+      28.8731007960726,
+      280.8798139259746
+    ],
+    "start_m": 1442.094087125319,
+    "end_m": 1622.3558480159838,
+    "radius_m": 89.89759319275618
+  },
+  {
+    "name": "Quarry Perimeter Track 10",
+    "file": "Quarry_Perimeter_Track_10.glb",
+    "markerOrdinal": 46,
+    "position": [
+      -279.4922169829118,
+      22.986815835492454,
+      188.98685346480715
+    ],
+    "start_m": 1622.3558480159838,
+    "end_m": 1802.6176089066487,
+    "radius_m": 91.58748790621758
+  },
+  {
+    "name": "Quarry Perimeter Track 11",
+    "file": "Quarry_Perimeter_Track_11.glb",
+    "markerOrdinal": 47,
+    "position": [
+      -335.48993857847745,
+      20.25699815561227,
+      36.695170884938555
+    ],
+    "start_m": 1802.6176089066487,
+    "end_m": 1982.8793697973135,
+    "radius_m": 91.20555694028735
+  },
+  {
+    "name": "Quarry Perimeter Track 12",
+    "file": "Quarry_Perimeter_Track_12.glb",
+    "markerOrdinal": 48,
+    "position": [
+      -318.0806786663863,
+      17.636704821120468,
+      -139.4384469923962
+    ],
+    "start_m": 1982.8793697973135,
+    "end_m": 2163.1411306879786,
+    "radius_m": 90.353137627244
+  },
+  {
+    "name": "Quarry Perimeter Track 13",
+    "file": "Quarry_Perimeter_Track_13.glb",
+    "markerOrdinal": 49,
+    "position": [
+      -277.29515836356285,
+      12.205135536636678,
+      -301.1335654011154
+    ],
+    "start_m": 2163.1411306879786,
+    "end_m": 2343.4028915786434,
+    "radius_m": 90.29356095194817
+  }
+]

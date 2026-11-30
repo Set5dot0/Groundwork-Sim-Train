@@ -1,0 +1,191 @@
+{
+  "source": "Quarry I-rail, creosoted timber and crushed stone",
+  "standardGaugeCenterSpacingM": 1.435,
+  "routeLengthM": 326.8507593094029,
+  "closed": true,
+  "mapOrigin": [
+    75.0,
+    0.0,
+    85.0
+  ],
+  "mapScale": 1.0048828125,
+  "meshNodes": 18,
+  "totalTriangles": 162612,
+  "totalVertices": 406040,
+  "railHeadIsRouteY": true,
+  "features": [
+    {
+      "fromM": 0.0,
+      "toM": 32.68507593094029,
+      "primitives": 4,
+      "triangles": 16776,
+      "vertices": 42421,
+      "bridge": false
+    },
+    {
+      "fromM": 32.68507593094029,
+      "toM": 35.98900850718488,
+      "primitives": 4,
+      "triangles": 1790,
+      "vertices": 4507,
+      "bridge": false
+    },
+    {
+      "fromM": 35.98900850718488,
+      "toM": 59.48177861400611,
+      "primitives": 3,
+      "triangles": 9852,
+      "vertices": 24048,
+      "bridge": true
+    },
+    {
+      "fromM": 59.48177861400611,
+      "toM": 65.37015186188059,
+      "primitives": 4,
+      "triangles": 3046,
+      "vertices": 7669,
+      "bridge": false
+    },
+    {
+      "fromM": 65.37015186188059,
+      "toM": 76.47606147382818,
+      "primitives": 4,
+      "triangles": 5802,
+      "vertices": 14665,
+      "bridge": false
+    },
+    {
+      "fromM": 76.47606147382818,
+      "toM": 95.4698568597947,
+      "primitives": 3,
+      "triangles": 7900,
+      "vertices": 19306,
+      "bridge": true
+    },
+    {
+      "fromM": 95.4698568597947,
+      "toM": 98.05522779282089,
+      "primitives": 4,
+      "triangles": 1490,
+      "vertices": 3728,
+      "bridge": false
+    },
+    {
+      "fromM": 98.05522779282089,
+      "toM": 119.9624108727859,
+      "primitives": 4,
+      "triangles": 11214,
+      "vertices": 28364,
+      "bridge": false
+    },
+    {
+      "fromM": 119.9624108727859,
+      "toM": 129.9596758049008,
+      "primitives": 3,
+      "triangles": 4260,
+      "vertices": 10382,
+      "bridge": true
+    },
+    {
+      "fromM": 129.9596758049008,
+      "toM": 130.74030372376117,
+      "primitives": 4,
+      "triangles": 378,
+      "vertices": 984,
+      "bridge": false
+    },
+    {
+      "fromM": 130.74030372376117,
+      "toM": 163.42537965470146,
+      "primitives": 4,
+      "triangles": 16776,
+      "vertices": 42038,
+      "bridge": false
+    },
+    {
+      "fromM": 163.42537965470146,
+      "toM": 196.11045558564177,
+      "primitives": 4,
+      "triangles": 17004,
+      "vertices": 41435,
+      "bridge": false
+    },
+    {
+      "fromM": 196.11045558564177,
+      "toM": 228.79553151658206,
+      "primitives": 4,
+      "triangles": 16932,
+      "vertices": 42748,
+      "bridge": false
+    },
+    {
+      "fromM": 228.79553151658206,
+      "toM": 261.48060744752235,
+      "primitives": 4,
+      "triangles": 16848,
+      "vertices": 42038,
+      "bridge": false
+    },
+    {
+      "fromM": 261.48060744752235,
+      "toM": 289.86514904785173,
+      "primitives": 4,
+      "triangles": 14554,
+      "vertices": 36743,
+      "bridge": false
+    },
+    {
+      "fromM": 289.86514904785173,
+      "toM": 294.16568337846263,
+      "primitives": 3,
+      "triangles": 1764,
+      "vertices": 4288,
+      "bridge": true
+    },
+    {
+      "fromM": 294.16568337846263,
+      "toM": 300.86056601697305,
+      "primitives": 3,
+      "triangles": 2928,
+      "vertices": 7084,
+      "bridge": true
+    },
+    {
+      "fromM": 300.86056601697305,
+      "toM": 326.8507593094029,
+      "primitives": 4,
+      "triangles": 13298,
+      "vertices": 33592,
+      "bridge": false
+    }
+  ],
+  "tiePitchM": 0.5997261638704641,
+  "totalSleepers": 545,
+  "bridgeSleepers": 106,
+  "ballastLengthM": 263.37151191537896,
+  "bridges": [
+    [
+      35.98900850718488,
+      59.48177861400611
+    ],
+    [
+      76.47606147382818,
+      95.4698568597947
+    ],
+    [
+      119.9624108727859,
+      129.9596758049008
+    ],
+    [
+      289.86514904785173,
+      300.86056601697305
+    ]
+  ],
+  "maxBridgeEndpointErrorM": 0.0,
+  "ballastHasTerrainSkirts": true,
+  "ballastShoulderBaseHalfWidthM": 2.1,
+  "maxDryBallastFillM": 1.9113694256717768,
+  "minimumSkirtEmbedInTerrainM": 0.1687275825306911,
+  "modelBytes": 17270528,
+  "sha256": "98f269a7788be11922989efbb009ebe3745963ce16d926aa2eaf16969ff45e29"
+}

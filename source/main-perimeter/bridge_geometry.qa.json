@@ -1,0 +1,785 @@
+[
+  {
+    "span_m": 34.99999999999999,
+    "profile": "pony",
+    "maximum_width_m": 6.04,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -0.8694999999999999,
+    "overhead_obstructions": false,
+    "pier_count": 1,
+    "pier_stations_m": [
+      13.23283061144693
+    ],
+    "abutment_count": 2,
+    "trestle_bearings": [],
+    "girder_bottom_m": -0.72,
+    "bed_below_rail_head_m": 5.866610964144774,
+    "lowest_geometry_m": -6.126610964144774,
+    "triangle_count": 40056,
+    "start": [
+      -17.046365613843584,
+      3.4309873005878906,
+      -332.5870019253
+    ],
+    "end": [
+      17.923550976173942,
+      2.06598730058789,
+      -334.0378408850809
+    ],
+    "centerline_samples": 75,
+    "measured_minimum_rail_height_over_water_m": 2.8713705029672907,
+    "measured_minimum_superstructure_height_over_water_m": 2.0018705029672907,
+    "dry_superstructure_at_surveyed_water": true,
+    "local_support_exclusions_m": [
+      [
+        13.23283061144693,
+        26.1513713859748
+      ]
+    ],
+    "footings_touching_pavement": 0,
+    "longest_supported_bay_m": 21.49716938855306,
+    "abutment_depths_m": [
+      5.866610964144774,
+      4.5491230959554665
+    ],
+    "pier_depths_m": [
+      5.34563246661569
+    ],
+    "crossing_wet_fraction": 0.13113113113113112,
+    "route_start_m": 173.0,
+    "route_end_m": 208.0,
+    "name": "North Cut River Bridge",
+    "tiles": [
+      {
+        "asset_file": "Quarry_Perimeter_Bridge_01_01.glb",
+        "marker_ordinal": 64,
+        "asset_origin_m": [
+          0.4385926811651726,
+          2.7484873005878896,
+          -333.31242140519043
+        ],
+        "maximum_asset_radius_m": 20.244824753549356,
+        "triangle_count": 40056,
+        "asset_bounding_box_m": [
+          [
+            -18.832430261023603,
+            -5.380520985121365,
+            -3.677426066681821
+          ],
+          [
+            18.832430261023724,
+            1.7687712665406436,
+            3.677426066681714
+          ]
+        ],
+        "sha256": "1c8605354bd21b3e274d959fdffb4adc1cd70403122f193de650e4df7270ef61"
+      }
+    ]
+  },
+  {
+    "span_m": 97.99990233899089,
+    "profile": "deck",
+    "maximum_width_m": 5.66,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -2.202831705649848,
+    "overhead_obstructions": false,
+    "pier_count": 4,
+    "pier_stations_m": [
+      19.59998046779818,
+      39.19996093559636,
+      58.79994140339454,
+      78.39992187119272
+    ],
+    "abutment_count": 2,
+    "trestle_bearings": [],
+    "girder_bottom_m": -2.0533317056498483,
+    "bed_below_rail_head_m": 12.239297751540892,
+    "lowest_geometry_m": -12.488686843662114,
+    "triangle_count": 89664,
+    "start": [
+      233.05198122615425,
+      5.131612561584722,
+      -323.44599953528956
+    ],
+    "end": [
+      327.04267586504784,
+      8.952708978839588,
+      -308.6315658323706
+    ],
+    "centerline_samples": 206,
+    "measured_minimum_rail_height_over_water_m": null,
+    "local_support_exclusions_m": [],
+    "footings_touching_pavement": 0,
+    "longest_supported_bay_m": 19.599980467798183,
+    "abutment_depths_m": [
+      5.5168024473271196,
+      3.1274573342650243
+    ],
+    "pier_depths_m": [
+      10.235162233508909,
+      10.920453332635756,
+      11.67744647960522,
+      12.168686843662114
+    ],
+    "crossing_wet_fraction": 0.0,
+    "route_start_m": 424.0,
+    "route_end_m": 522.0,
+    "name": "Northeast Ravine Viaduct",
+    "tiles": [
+      {
+        "asset_file": "Quarry_Perimeter_Bridge_02_01.glb",
+        "marker_ordinal": 65,
+        "asset_origin_m": [
+          282.0078197194798,
+          7.042610983405266,
+          -325.4540300125588
+        ],
+        "maximum_asset_radius_m": 51.40197311067373,
+        "triangle_count": 89664,
+        "asset_bounding_box_m": [
+          [
+            -49.255043791512406,
+            -11.356958598263793,
+            -2.7507343432208087
+          ],
+          [
+            46.495910887573736,
+            2.75962243488403,
+            19.28541314812952
+          ]
+        ],
+        "sha256": "6bf1f6ce9de802be64060e27a2aca20a27cd317cfa1d648d89d8c2b5be980dd7"
+      }
+    ]
+  },
+  {
+    "span_m": 60.99996861034793,
+    "profile": "trestle",
+    "maximum_width_m": 5.75,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -0.98,
+    "overhead_obstructions": false,
+    "pier_count": 11,
+    "pier_stations_m": [
+      5.083330717528994,
+      10.166661435057987,
+      15.249992152586982,
+      20.333322870115975,
+      25.41665358764497,
+      30.499984305173964,
+      35.583315022702955,
+      40.66664574023195,
+      45.749976457760944,
+      50.83330717528994,
+      55.91663789281893
+    ],
+    "abutment_count": 2,
+    "trestle_bearings": [],
+    "girder_bottom_m": -0.98,
+    "bed_below_rail_head_m": 10.05705410451645,
+    "lowest_geometry_m": -10.54705410451645,
+    "triangle_count": 30456,
+    "start": [
+      27.546799818203827,
+      25.0108116495656,
+      302.4955330988239
+    ],
+    "end": [
+      -32.902505825473284,
+      26.55246793764195,
+      302.86741298564596
+    ],
+    "centerline_samples": 129,
+    "measured_minimum_rail_height_over_water_m": null,
+    "local_support_exclusions_m": [],
+    "footings_touching_pavement": 0,
+    "longest_supported_bay_m": 5.083330717528995,
+    "abutment_depths_m": [
+      4.068020778526424,
+      3.724374821599035
+    ],
+    "pier_depths_m": [
+      4.323827581861618,
+      4.630997085067339,
+      4.619210697945842,
+      4.378544824681349,
+      4.238896210248075,
+      6.198225818656383,
+      9.005386779456913,
+      10.05705410451645,
+      9.723507049588566,
+      8.087534766573157,
+      5.8171231093573255
+    ],
+    "crossing_wet_fraction": 0.0,
+    "route_start_m": 1375.0,
+    "route_end_m": 1436.0,
+    "name": "South Gulch Timber Trestle",
+    "tiles": [
+      {
+        "asset_file": "Quarry_Perimeter_Bridge_03_01.glb",
+        "marker_ordinal": 66,
+        "asset_origin_m": [
+          -2.6572818909359386,
+          25.547788943929806,
+          306.36635281973355
+        ],
+        "maximum_asset_radius_m": 32.77586736791013,
+        "triangle_count": 30456,
+        "asset_bounding_box_m": [
+          [
+            -31.419275605634922,
+            -10.005367288789929,
+            -6.44870191560665
+          ],
+          [
+            31.39675413599276,
+            1.8828246360351608,
+            2.739249671213417
+          ]
+        ],
+        "sha256": "26d66e6a9597898540a448f929596fcc6727b478ac3dda5fb42b394d2063cde2"
+      }
+    ]
+  },
+  {
+    "span_m": 50.99999845870524,
+    "profile": "trestle",
+    "maximum_width_m": 5.66,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -0.98,
+    "overhead_obstructions": false,
+    "pier_count": 9,
+    "pier_stations_m": [
+      5.099999845870524,
+      10.199999691741048,
+      15.299999537611573,
+      20.399999383482097,
+      25.49999922935262,
+      30.599999075223145,
+      35.699998921093666,
+      40.799998766964194,
+      45.89999861283472
+    ],
+    "abutment_count": 2,
+    "trestle_bearings": [],
+    "girder_bottom_m": -0.98,
+    "bed_below_rail_head_m": 6.013013682630287,
+    "lowest_geometry_m": -6.503013682630288,
+    "triangle_count": 26712,
+    "start": [
+      -33.88809269233648,
+      26.591467937641955,
+      302.6982428704755
+    ],
+    "end": [
+      -84.14976069535992,
+      28.580467937641952,
+      294.05224142737
+    ],
+    "centerline_samples": 108,
+    "measured_minimum_rail_height_over_water_m": null,
+    "local_support_exclusions_m": [],
+    "footings_touching_pavement": 0,
+    "longest_supported_bay_m": 5.099999845870528,
+    "abutment_depths_m": [
+      3.4107639788471005,
+      3.9886976004338486
+    ],
+    "pier_depths_m": [
+      4.07285959281446,
+      4.879550798457522,
+      5.374105759285278,
+      5.7827956492723835,
+      6.013013682630287,
+      5.967485427946709,
+      5.686129564859794,
+      5.481689316725138,
+      4.9015043856339595
+    ],
+    "crossing_wet_fraction": 0.0,
+    "route_start_m": 1437.0,
+    "route_end_m": 1488.0,
+    "name": "South Rim Timber Trestle",
+    "tiles": [
+      {
+        "asset_file": "Quarry_Perimeter_Bridge_04_01.glb",
+        "marker_ordinal": 67,
+        "asset_origin_m": [
+          -59.020557037808146,
+          27.585967907586703,
+          298.38440506399985
+        ],
+        "maximum_asset_radius_m": 27.76391465690932,
+        "triangle_count": 26712,
+        "asset_bounding_box_m": [
+          [
+            -26.497627963260307,
+            -6.298690864571413,
+            -6.904661885770592
+          ],
+          [
+            26.46299862875343,
+            1.8720981885574093,
+            6.862709361676649
+          ]
+        ],
+        "sha256": "6fccd6d18a5226087261555f68b88ff687cb5cb66c464a4b51356d5aabe45b7f"
+      }
+    ]
+  },
+  {
+    "span_m": 112.99993311120686,
+    "profile": "deck",
+    "maximum_width_m": 5.66,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -2.138943515433428,
+    "overhead_obstructions": false,
+    "pier_count": 5,
+    "pier_stations_m": [
+      18.833322185201144,
+      37.66664437040229,
+      56.49996655560343,
+      75.33328874080458,
+      94.16661092600572
+    ],
+    "abutment_count": 2,
+    "trestle_bearings": [],
+    "girder_bottom_m": -1.9894435154334285,
+    "bed_below_rail_head_m": 17.043739614538488,
+    "lowest_geometry_m": -13.537728372239059,
+    "triangle_count": 97056,
+    "start": [
+      -204.96741591076037,
+      26.385896897096146,
+      236.7169963792638
+    ],
+    "end": [
+      -298.6628645130089,
+      22.03451738977796,
+      173.98650242122608
+    ],
+    "centerline_samples": 238,
+    "measured_minimum_rail_height_over_water_m": null,
+    "local_support_exclusions_m": [],
+    "footings_touching_pavement": 0,
+    "longest_supported_bay_m": 18.833322185201148,
+    "abutment_depths_m": [
+      3.753581192135389,
+      3.5745726897659047
+    ],
+    "pier_depths_m": [
+      5.958294520810423,
+      11.773769770391564,
+      13.217728372239058,
+      10.380042902430157,
+      7.663997747428608
+    ],
+    "crossing_wet_fraction": 0.0,
+    "route_start_m": 1623.0,
+    "route_end_m": 1736.0,
+    "name": "Southwest Bluff Viaduct",
+    "tiles": [
+      {
+        "asset_file": "Quarry_Perimeter_Bridge_05_01.glb",
+        "marker_ordinal": 68,
+        "asset_origin_m": [
+          -252.3341906827601,
+          24.1823980759694,
+          205.9384472757794
+        ],
+        "maximum_asset_radius_m": 58.96319914138046,
+        "triangle_count": 97056,
+        "asset_bounding_box_m": [
+          [
+            -47.76383641093443,
+            -13.120534444667612,
+            -33.78428203437017
+          ],
+          [
+            48.602629660808205,
+            3.0391535781450836,
+            32.74363113094556
+          ]
+        ],
+        "sha256": "3eee4476c281c43dcade1f1df0b81a4690fd371eba2959f10e84223c85435335"
+      }
+    ]
+  },
+  {
+    "span_m": 92.99987414249449,
+    "profile": "deck",
+    "maximum_width_m": 5.66,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -2.119497902374908,
+    "overhead_obstructions": false,
+    "pier_count": 4,
+    "pier_stations_m": [
+      18.599974828498897,
+      37.199949656997795,
+      55.799924485496696,
+      74.39989931399559
+    ],
+    "abutment_count": 2,
+    "trestle_bearings": [],
+    "girder_bottom_m": -1.9699979023749081,
+    "bed_below_rail_head_m": 15.107978479974548,
+    "lowest_geometry_m": -15.143886170945134,
+    "triangle_count": 90384,
+    "start": [
+      -304.1508967316607,
+      21.683517389777958,
+      166.8537598140953
+    ],
+    "end": [
+      -350.0889039054522,
+      21.127670161743445,
+      88.1580122999256
+    ],
+    "centerline_samples": 195,
+    "measured_minimum_rail_height_over_water_m": null,
+    "local_support_exclusions_m": [],
+    "footings_touching_pavement": 0,
+    "longest_supported_bay_m": 18.5999748284989,
+    "abutment_depths_m": [
+      3.4791645003526206,
+      5.203170614430899
+    ],
+    "pier_depths_m": [
+      14.823886170945134,
+      13.459437344865792,
+      10.884279070981425,
+      9.16060919887881
+    ],
+    "crossing_wet_fraction": 0.0,
+    "route_start_m": 1745.0,
+    "route_end_m": 1838.0,
+    "name": "West Highline Viaduct",
+    "tiles": [
+      {
+        "asset_file": "Quarry_Perimeter_Bridge_06_01.glb",
+        "marker_ordinal": 69,
+        "asset_origin_m": [
+          -332.38386373514135,
+          19.900304023361887,
+          129.90590843122965
+        ],
+        "maximum_asset_radius_m": 48.41527163101018,
+        "triangle_count": 90384,
+        "asset_bounding_box_m": [
+          [
+            -19.83420461539116,
+            -13.641389268780046,
+            -42.147127710024826
+          ],
+          [
+            30.271591021991217,
+            2.631900506562995,
+            38.56709089634596
+          ]
+        ],
+        "sha256": "7f89a9205f1321611866877973d9e1eeaeb47eab9f45572efb363bb3f68a09bf"
+      }
+    ]
+  },
+  {
+    "span_m": 115.99995428618986,
+    "profile": "trestle",
+    "maximum_width_m": 5.75,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -0.98,
+    "overhead_obstructions": false,
+    "pier_count": 22,
+    "pier_stations_m": [
+      5.043476273312603,
+      10.086952546625206,
+      15.130428819937809,
+      20.17390509325041,
+      25.217381366563014,
+      30.260857639875617,
+      35.304333913188216,
+      40.34781018650082,
+      45.39128645981342,
+      50.43476273312603,
+      55.47823900643863,
+      60.521715279751234,
+      65.56519155306384,
+      70.60866782637643,
+      75.65214409968904,
+      80.69562037300165,
+      85.73909664631425,
+      90.78257291962684,
+      95.82604919293945,
+      100.86952546625206,
+      105.91300173956466,
+      110.95647801287726
+    ],
+    "abutment_count": 2,
+    "trestle_bearings": [],
+    "girder_bottom_m": -0.98,
+    "bed_below_rail_head_m": 10.270681150643693,
+    "lowest_geometry_m": -10.75014655662661,
+    "triangle_count": 54396,
+    "start": [
+      -346.3296723482058,
+      20.665969358367736,
+      69.62377827891643
+    ],
+    "end": [
+      -311.34162238806226,
+      17.868211698206206,
+      -40.87448244038756
+    ],
+    "centerline_samples": 243,
+    "measured_minimum_rail_height_over_water_m": null,
+    "local_support_exclusions_m": [],
+    "footings_touching_pavement": 0,
+    "longest_supported_bay_m": 5.043476273312606,
+    "abutment_depths_m": [
+      6.559769673931575,
+      4.987937900517645
+    ],
+    "pier_depths_m": [
+      5.7472437387347295,
+      5.504974483391294,
+      6.079818520768885,
+      7.015164409645378,
+      7.945171817684933,
+      8.663744374792094,
+      9.161081469694626,
+      9.419239898537604,
+      9.529805520574357,
+      9.635585727913925,
+      9.84316350274431,
+      10.08740107611119,
+      10.2562285898162,
+      10.26014655662661,
+      10.080921036337479,
+      9.698235640839963,
+      9.204449732269058,
+      8.69995424105299,
+      8.252172968213195,
+      7.760129909801609,
+      7.087401058361987,
+      6.09822091113983
+    ],
+    "crossing_wet_fraction": 0.0,
+    "route_start_m": 1857.0,
+    "route_end_m": 1973.0,
+    "name": "West Slope Timber Trestle",
+    "tiles": [
+      {
+        "asset_file": "Quarry_Perimeter_Bridge_07_01.glb",
+        "marker_ordinal": 70,
+        "asset_origin_m": [
+          -328.1940860277757,
+          19.347007616876162,
+          14.532056056664574
+        ],
+        "maximum_asset_radius_m": 60.51857576244291,
+        "triangle_count": 54396,
+        "asset_bounding_box_m": [
+          [
+            -20.36243971097697,
+            -10.880261112901144,
+            -55.47152507032564
+          ],
+          [
+            18.982654330697773,
+            2.4903226471091764,
+            55.62394282694231
+          ]
+        ],
+        "sha256": "872eba8b8cdd40c49483f163ac1126e2845c7aee291379bb723efc878fea3674"
+      }
+    ]
+  },
+  {
+    "span_m": 155.0608183113492,
+    "profile": "deck",
+    "maximum_width_m": 5.66,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -2.1847168574098874,
+    "overhead_obstructions": false,
+    "pier_count": 7,
+    "pier_stations_m": [
+      19.38260228891865,
+      38.7652045778373,
+      58.14780686675596,
+      77.5304091556746,
+      96.91301144459325,
+      116.29561373351191,
+      135.67821602243055
+    ],
+    "abutment_count": 2,
+    "trestle_bearings": [],
+    "girder_bottom_m": -2.0352168574098877,
+    "bed_below_rail_head_m": 12.082849365241712,
+    "lowest_geometry_m": -12.330618055818471,
+    "triangle_count": 121944,
+    "start": [
+      -316.602642476674,
+      18.409905174934558,
+      -119.66796872751357
+    ],
+    "end": [
+      -310.1956058912285,
+      13.545811609350757,
+      -271.20315057338115
+    ],
+    "centerline_samples": 325,
+    "measured_minimum_rail_height_over_water_m": null,
+    "local_support_exclusions_m": [],
+    "footings_touching_pavement": 0,
+    "longest_supported_bay_m": 19.38260228891866,
+    "abutment_depths_m": [
+      4.721505993079207,
+      4.319064291413023
+    ],
+    "pier_depths_m": [
+      10.568493910720065,
+      5.942635191092787,
+      4.187602588955338,
+      12.01061805581847,
+      5.946656804068791,
+      8.213780578956996,
+      7.237751556962932
+    ],
+    "crossing_wet_fraction": 0.0,
+    "route_start_m": 2052.0,
+    "route_end_m": 2207.060903795041,
+    "name": "Northwest Hillside Viaduct",
+    "tiles": [
+      {
+        "asset_file": "Quarry_Perimeter_Bridge_08_01.glb",
+        "marker_ordinal": 71,
+        "asset_origin_m": [
+          -323.1447224946881,
+          16.252384212970572,
+          -196.89946087060494
+        ],
+        "maximum_asset_radius_m": 79.42320773687322,
+        "triangle_count": 121944,
+        "asset_bounding_box_m": [
+          [
+            -5.1374450508866145,
+            -11.931306274359988,
+            -74.50585649382616
+          ],
+          [
+            15.496141720864953,
+            2.99050538393888,
+            76.46329902770948
+          ]
+        ],
+        "sha256": "a1412028f6fbe45b9ca221f358af539f65be7a85d86105386b1096a8b617f593"
+      }
+    ]
+  },
+  {
+    "span_m": 57.99996222307492,
+    "profile": "lattice",
+    "maximum_width_m": 6.04,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -0.7170000000000001,
+    "overhead_obstructions": false,
+    "pier_count": 2,
+    "pier_stations_m": [
+      19.333320741024973,
+      43.906850686251715
+    ],
+    "abutment_count": 2,
+    "trestle_bearings": [],
+    "girder_bottom_m": -0.56,
+    "bed_below_rail_head_m": 12.50279105561103,
+    "lowest_geometry_m": -10.718355018924926,
+    "triangle_count": 53076,
+    "start": [
+      -277.22805033028334,
+      12.202164884762482,
+      -301.16959945483177
+    ],
+    "end": [
+      -221.21251913186094,
+      10.039066369160652,
+      -314.2945813621607
+    ],
+    "centerline_samples": 123,
+    "measured_minimum_rail_height_over_water_m": 8.80848665236026,
+    "measured_minimum_superstructure_height_over_water_m": 8.09148665236026,
+    "dry_superstructure_at_surveyed_water": true,
+    "local_support_exclusions_m": [
+      [
+        24.749225563332253,
+        43.906850686251715
+      ]
+    ],
+    "footings_touching_pavement": 0,
+    "longest_supported_bay_m": 24.573529945226742,
+    "abutment_depths_m": [
+      4.907246983375845,
+      3.3266633786769972
+    ],
+    "pier_depths_m": [
+      9.96742885343739,
+      10.398355018924926
+    ],
+    "crossing_wet_fraction": 0.22647237401335762,
+    "route_start_m": 2252.060903795041,
+    "route_end_m": 2310.060903795041,
+    "name": "Granite Bend River Bridge",
+    "tiles": [
+      {
+        "asset_file": "Quarry_Perimeter_Bridge_09_01.glb",
+        "marker_ordinal": 72,
+        "asset_origin_m": [
+          -249.9774845297968,
+          11.07116449419236,
+          -310.77296817413117
+        ],
+        "maximum_asset_radius_m": 31.437598751281335,
+        "triangle_count": 53076,
+        "asset_bounding_box_m": [
+          [
+            -29.215504935995085,
+            -10.932193451139531,
+            -6.441277934550326
+          ],
+          [
+            29.780189989640732,
+            2.481416572451794,
+            12.652111089716625
+          ]
+        ],
+        "sha256": "6dae85ce96d15470c2732ccec317cb5a052a5d868a9bb6606849a70c29d45a1d"
+      }
+    ]
+  }
+]

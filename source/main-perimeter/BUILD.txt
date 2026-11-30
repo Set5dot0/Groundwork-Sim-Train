@@ -1,0 +1,23 @@
+MAIN MAP v2 Perimeter Railway for Groundwork Simulator 0.1.4.7
+
+The surveyed path in route.json defines the continuous rail centerline.
+Track assets, bridge decks and the five car centers use the same heights
+and alignment. Track and bridge models have local terrain anchors.
+
+Rebuild the source assets from the extracted package root using Python 3
+and NumPy. Use the original main map from the matching game installation.
+
+stock=/path/to/main-map.groundwork-simulator-map
+perimeter=source/main-perimeter
+installer=source/main-map-installer
+native=source/0.1.4.7
+
+python3 "$perimeter/build_perimeter_track.py" "$perimeter/route.json" "$perimeter/track-build"
+python3 "$perimeter/layout_bridge_route.py" --route "$perimeter/route.json" --terrain "$stock" --tile-directory "$perimeter/bridge-build"
+python3 "$native/build_loop_pose.py" --profile perimeter --route "$perimeter/route.json" --metadata "$native/asset_metadata.json" --freight-geometry "$native/motion_geometry_qa.json" --assembly "$native/train_perimeter_samples.S" --summary "$perimeter/perimeter_poses.json"
+python3 "$installer/make_route_entities.py" "$stock" "$perimeter/route.json" "$perimeter/perimeter_poses.json" "$perimeter/perimeter_entities.json" --route-variant perimeter --track-tiles "$perimeter/track-build/track_tiles.json" --bridge-tiles "$perimeter/bridge-build/bridge_tiles.json"
+python3 "$installer/build_map_delta.py" "$stock" "$perimeter/perimeter_entities.json" Main_Perimeter_Railway_Map_Delta.json
+
+To update the game patch, copy the rebuilt GLBs to the package root and
+follow the native build steps in source/0.1.4.7/BUILD_NOTES.txt. Use the
+previous release's manifest as --previous to preserve upgrades.

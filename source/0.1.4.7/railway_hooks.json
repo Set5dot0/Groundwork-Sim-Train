@@ -1,0 +1,162 @@
+{
+  "game_version": "0.1.4.7",
+  "original_sha256": "2651a16bac519ed5c8d9838aec82a4d8dc225f092bdadbe17349aa9702e9975d",
+  "symbols": {
+    "train_traversal_return": 5407506045,
+    "train_child_return": 5407597451,
+    "train_child_apply": 5407597532,
+    "train_simple0_return": 5407568718,
+    "train_simple0_apply": 5407568751,
+    "train_simple0_skip": 5407568736,
+    "train_simple1_return": 5407569951,
+    "train_simple1_apply": 5407570006,
+    "train_simple1_skip": 5407569984,
+    "train_simple2_return": 5407570440,
+    "train_simple2_apply": 5407570502,
+    "train_root_return": 5407575885,
+    "train_root_apply": 5407575934,
+    "train_stream_return": 5433119029,
+    "train_capture_return": 5441107587,
+    "train_batch_return": 5441353710,
+    "train_batch_miss": 5441353950,
+    "train_batch_skip": 5441354574,
+    "rail_async_key": 5527970208,
+    "rail_foreground": 5527969960,
+    "rail_window_pid": 5527970104,
+    "rail_own_pid": 5527972360,
+    "train_collision_begin_return": 5490050174,
+    "train_collision_end_return": 5490064356,
+    "train_asset_return": 5441031160,
+    "train_reader_return": 5461975799,
+    "train_reader_alloc": 5518421392,
+    "train_reader_native_read": 5372428080,
+    "train_reader_native_vectored": 5421170848,
+    "train_reader_native_read_to_end": 5372370960,
+    "train_reader_native_last": 5463996320,
+    "train_reader_native_oom": 5523785301,
+    "rail_counter": 5527972632,
+    "rail_frequency": 5527972640,
+    "train_input_context_return": 5445219374,
+    "train_camera_anchor_return": 5431421918,
+    "train_camera_output_return": 5431426199,
+    "main_map_native_memcmp": 5523767244,
+    "main_map_water_profile_return": 5492583928,
+    "main_map_tree_render_profile_return": 5441634825,
+    "main_map_tree_simulation_profile_return": 5450238783,
+    "main_map_tree_physics_profile_return": 5488856545,
+    "main_map_tree_reconcile_profile_return": 5493486543,
+    "train_caboose_material_return": 5431944673
+  },
+  "hooks": [
+    {
+      "symbol": "train_traversal",
+      "address": 5407506040,
+      "original": "4889442468"
+    },
+    {
+      "symbol": "train_child",
+      "address": 5407597443,
+      "original": "80bc24f001000000"
+    },
+    {
+      "symbol": "train_simple0",
+      "address": 5407568711,
+      "original": "4584e4741489ee"
+    },
+    {
+      "symbol": "train_simple1",
+      "address": 5407569943,
+      "original": "4584f674244189e8"
+    },
+    {
+      "symbol": "train_simple2",
+      "address": 5407570434,
+      "original": "418b7d00f7d7"
+    },
+    {
+      "symbol": "train_root",
+      "address": 5407575878,
+      "original": "488b8398000000"
+    },
+    {
+      "symbol": "train_stream",
+      "address": 5433119009,
+      "original": "42837c37900b4c8b85d8020000488b95c0020000"
+    },
+    {
+      "symbol": "train_capture",
+      "address": 5441107573,
+      "original": "48898d8806000048898dd0040000"
+    },
+    {
+      "symbol": "train_batch",
+      "address": 5441353700,
+      "original": "4883fe120f85f0000000"
+    },
+    {
+      "symbol": "train_collision_begin",
+      "address": 5490050167,
+      "original": "4c8baa98100000"
+    },
+    {
+      "symbol": "train_collision_end",
+      "address": 5490064348,
+      "original": "f30f1087b0640000"
+    },
+    {
+      "symbol": "train_asset",
+      "address": 5441031152,
+      "original": "4157415641554154"
+    },
+    {
+      "symbol": "train_reader",
+      "address": 5461975792,
+      "original": "5657534883ec20"
+    },
+    {
+      "symbol": "train_input_context",
+      "address": 5445219368,
+      "original": "8885df260000"
+    },
+    {
+      "symbol": "train_camera_anchor",
+      "address": 5431421909,
+      "original": "f30f10b424b0010000"
+    },
+    {
+      "symbol": "train_camera_output",
+      "address": 5431426190,
+      "original": "8b842488000000ffc0"
+    },
+    {
+      "symbol": "main_map_water_profile",
+      "address": 5492583923,
+      "original": "e8d4d1db01"
+    },
+    {
+      "symbol": "main_map_tree_render_profile",
+      "address": 5441634820,
+      "original": "e8c33de504"
+    },
+    {
+      "symbol": "main_map_tree_simulation_profile",
+      "address": 5450238778,
+      "original": "e88df46104"
+    },
+    {
+      "symbol": "main_map_tree_physics_profile",
+      "address": 5488856540,
+      "original": "e8ebb11402"
+    },
+    {
+      "symbol": "main_map_tree_reconcile_profile",
+      "address": 5493486538,
+      "original": "e8fd0bce01"
+    },
+    {
+      "symbol": "train_caboose_material",
+      "address": 5431944662,
+      "original": "41c785c000000000000000"
+    }
+  ]
+}

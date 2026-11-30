@@ -1,0 +1,50 @@
+[
+  {
+    "name": "East Floodplain Viaduct",
+    "file": "Quarry_Mountain_Bridge_01.glb",
+    "markerOrdinal": 14,
+    "position": [
+      88.62089093358895,
+      4.907651380216194,
+      33.00750599370488
+    ],
+    "start_m": 89.0,
+    "end_m": 270.0
+  },
+  {
+    "name": "South Creek Bridge",
+    "file": "Quarry_Mountain_Bridge_02.glb",
+    "markerOrdinal": 27,
+    "position": [
+      -13.032335666972505,
+      1.7058986598796613,
+      177.6700793906144
+    ],
+    "start_m": 329.0,
+    "end_m": 405.0
+  },
+  {
+    "name": "South Meadows Timber Trestle",
+    "file": "Quarry_Mountain_Bridge_03.glb",
+    "markerOrdinal": 28,
+    "position": [
+      -88.76928145685328,
+      4.561101004595903,
+      185.6596564192688
+    ],
+    "start_m": 405.0,
+    "end_m": 495.0
+  },
+  {
+    "name": "West Road Viaduct",
+    "file": "Quarry_Mountain_Bridge_04.glb",
+    "markerOrdinal": 29,
+    "position": [
+      -156.45244077715347,
+      8.998700171492478,
+      82.02647817682406
+    ],
+    "start_m": 495.0,
+    "end_m": 663.0
+  }
+]

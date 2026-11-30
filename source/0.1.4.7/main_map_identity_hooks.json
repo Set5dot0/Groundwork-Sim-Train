@@ -1,0 +1,37 @@
+{
+  "symbols": {
+    "main_map_native_memcmp": 5523767244,
+    "main_map_water_profile_return": 5492583928,
+    "main_map_tree_render_profile_return": 5441634825,
+    "main_map_tree_simulation_profile_return": 5450238783,
+    "main_map_tree_physics_profile_return": 5488856545,
+    "main_map_tree_reconcile_profile_return": 5493486543
+  },
+  "hooks": [
+    {
+      "symbol": "main_map_water_profile",
+      "address": 5492583923,
+      "original": "e8d4d1db01"
+    },
+    {
+      "symbol": "main_map_tree_render_profile",
+      "address": 5441634820,
+      "original": "e8c33de504"
+    },
+    {
+      "symbol": "main_map_tree_simulation_profile",
+      "address": 5450238778,
+      "original": "e88df46104"
+    },
+    {
+      "symbol": "main_map_tree_physics_profile",
+      "address": 5488856540,
+      "original": "e8ebb11402"
+    },
+    {
+      "symbol": "main_map_tree_reconcile_profile",
+      "address": 5493486538,
+      "original": "e8fd0bce01"
+    }
+  ]
+}

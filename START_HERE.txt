@@ -1,0 +1,92 @@
+GROUNDWORK RAILWAY SHUTTLE v0.2.6
+Created by SetAName
+Groundwork Simulator 0.1.4.7 for Windows x64
+
+DRIVING ON MAIN MAP v2
+
+1. Close the game. In File Explorer, right-click this ZIP and choose
+   Extract All. Open the extracted folder and run Install_Railway_Shuttle.cmd.
+2. Run Install_Main_Railway_Map.cmd from the same folder. Select the same
+   installation if asked. The map installer creates the Loading Stops entry
+   from the MAIN MAP v2 file in that installation.
+3. To hear No. 17's sound, start Start_Railway_Sound.cmd and leave it open.
+4. Launch from Steam. Choose New Game > MAIN MAP v2 - Perimeter Railway
+   (Loading Stops) in an empty single-player slot.
+
+The railway runs 2.34 km around the outside of MAIN MAP v2, with
+straightaways, curves and 9 custom crossings. It supports continuous laps
+in either direction. Find No. 17 near X -315.4 / Z -103.6 and press E or F7 by the cab.
+F6 toggles automatic laps.
+
+The West Loading Pad is beside the parked F-20 flatbed. The East Worksite
+Pad is about 1.1 km forward along the rails, near the east excavator.
+Use the terrain approaches to reach each staging pad. Stop with the F-20
+flatbed alongside the dock marked WEST LOADING or EAST UNLOADING.
+The flatbed deck collision and equipment tie-downs still need separate work.
+
+On the Loading Stops map, No. 17's driving wheels and side rods, and the
+four cars' wheelsets follow the distance traveled. Steam follows the exhaust
+events in the same runtime packet as the optional sound companion.
+
+The new terrain starts with a new save. Continue prior saves on their own
+map entries. Use -Route Graded, -Route Perimeter, -Route Mountain or
+-Route Circle with Install_Main_Railway_Map.cmd to reinstall those maps.
+
+WALKING INSIDE THE CABOOSE
+
+Park the train. Approach the rear side steps of the C-22 and press E or F7
+to step up onto the platform. Walk through the open doorway and along the
+interior aisle. At your boarding stop, return to the rear platform and
+press E or F7 to step back to the ground. At another stop, use the side
+opening when there is clear ground beside the platform. The clear windows
+let you look into or out of the cabin.
+
+If your railway map is already installed, close the game and run
+Install_Railway_Shuttle.cmd to update the caboose in your current save.
+
+TRAIN SOUND
+
+No. 17 has idle steam, exhaust chuffs, rolling wheels, rail clacks,
+braking and a steam whistle. Chuffs follow distance rolled. Volume
+and stereo position depend on the camera's location and direction.
+
+Press the number-row 0 key while in the cab to blow the whistle.
+The Windows sound window can also be started while the game is running.
+The optional sound player uses RailwaySound.json for volume and whistle key.
+Keep the extracted files together. Sound supports Windows game build 0.1.4.7.
+
+DRIVING NO. 17
+
+Stand beside the locomotive cab. Use the game's vehicle bindings. Defaults:
+
+    E                Board or step down beside the cab
+    W / Up arrow     Drive forward
+    S / Down arrow   Reverse
+    Space            Apply the service brake
+    B                Toggle the parking brake
+    C                Change camera
+    Mouse            Look around
+
+F7 also boards or exits. The train steers along its track. Set the parking
+brake before stepping down if you want it to stay put. The changes in this
+release apply to the No. 17 freight train on game build 0.1.4.7.
+
+REMOTE CONTROLS
+
+With Num Lock on, Numpad 8 drives forward, Numpad 2 reverses and Numpad 5
+brakes. F6 toggles automatic running. Switching away from the game
+stops the train and turns off the automatic shuttle.
+
+MODELS AND INSTALLATION
+
+The consist includes your locomotive, coal tender, F-20 flatbed, H-21
+hopper and C-22 caboose. The rail route and the individual car transforms
+work through the runtime hooks. Walking or driving equipment over the
+bridge decks and live Steam play remain unverified for this release.
+
+On game 0.1.4.7 the launcher accepts stock, Menu Map Selector v0.3.2,
+or Railway Shuttle v0.1.3 through v0.2.5 with the original verified backup.
+The 0.1.3.3 and 0.1.3.5 game builds use their legacy railway test maps.
+
+To restore, close the game and run Restore_Previous_Game.cmd. To check a
+running installation, open the railway save and run Check_Railway_Movement.cmd.

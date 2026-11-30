@@ -1,0 +1,71 @@
+Build on x86-64 Linux with Python 3, GCC, GNU ld and objcopy. The bundled
+GLBs are ready to use. To rebuild the railroad mesh from the authored panel,
+install NumPy and Pillow and extract the Quarry Replacement Track kit.
+
+Run from this directory:
+
+previous_dir='/path/to/extracted/Groundwork_Railway_Shuttle_v0.2.1'
+track_kit='/path/to/extracted/Quarry_Replacement_Track'
+game_path='/path/to/original/0.1.4.7/game.exe'
+selector_zip='/path/to/Groundwork_Menu_Map_Selector_v0.3.2.zip'
+
+python3 build_quarry_rails.py '../../Flat_Railway_No_17_Freight.groundwork-simulator-map' "$track_kit" '../../Quarry_Freight_Track.glb'
+python3 build_quarry_map.py '../../Flat_Railway_No_17_Freight.groundwork-simulator-map' '../../Flat_Railway_No_17_Freight_Quarry_Track.groundwork-simulator-map'
+python3 build_railway.py --game "$game_path" --selector "$selector_zip" --map ../../Flat_Railway_No_17_Freight_Quarry_Track.groundwork-simulator-map --companion-map ../../Flat_Railway_No_17_Freight.groundwork-simulator-map --asset-directory ../.. --mountain-assets ../../mountain_asset_roles.json --perimeter-assets ../../perimeter_asset_roles.json --previous "$previous_dir/Rail_Patch_Data.json" --mapping railway_hooks.json --output ../../Rail_Patch_Data.json --fixtures fixtures
+python3 split_patch_tail.py ../../Rail_Patch_Data.json
+
+RailwaySound.json points to the finished executable hash and soundTelemetryRva
+printed in Rail_Patch_Data.json. The WAV synthesizer is in ../sound.
+Builds of the Windows companion use the installed .NET Framework via
+PowerShell Add-Type. The companion reads only the train's sound packet.
+Run this standalone packet test from this directory:
+
+gcc -std=c11 -O2 -Wall -Wextra -Werror test_train_sound.c train_loop.c train_loop_samples.S train_mountain_samples.S train_perimeter_samples.S -lm -o fixtures/test_train_sound
+fixtures/test_train_sound
+
+The Loading Stops map uses separate body, wheel, linkage and steam scene
+assets. The original perimeter poses and consist dimensions are reused.
+The linker expects freight_asset_roles.json in the asset directory, or an
+explicit --freight-assets path. The generated train_freight_animation_data.h
+is included at build time and holds the source linkage and axle keyframes.
+The shared wheel clock derives signed movement from the published rail phase.
+The v2 audio packet adds the chuff serial at byte 64 and preserves the first
+64 bytes' field layout. A listener uses the exact event when flag 32 is set.
+
+The portable companion checks run with Mono or the .NET Framework
+compiler. From the release root with Mono:
+
+mcs -langversion:5 -warnaserror -out:/tmp/Test_RailwaySound.exe RailwaySound.cs source/sound/Test_RailwaySound.cs
+mono /tmp/Test_RailwaySound.exe RailwaySounds
+
+The original circle poses come from ../main-loop/main_loop_route.json.
+The mountain poses use the railhead points in the mountain map source.
+With mountain_route pointing to that JSON, regenerate the poses and matching
+authored train transforms as follows:
+
+python3 build_loop_pose.py --profile mountain --route "$mountain_route" --metadata asset_metadata.json --freight-geometry motion_geometry_qa.json --assembly train_mountain_samples.S --summary mountain_pose_summary.json
+
+The assets manifest lists individual bridge and track tiles keyed by marker
+ordinal. The five vehicle markers alias the same GLBs on all four profiles.
+With perimeter_route pointing to the perimeter map's survey JSON, generate
+its runtime poses and the five corresponding authored train transforms:
+
+python3 build_loop_pose.py --profile perimeter --route "$perimeter_route" --metadata asset_metadata.json --freight-geometry motion_geometry_qa.json --assembly train_perimeter_samples.S --summary perimeter_pose_summary.json
+
+Run the integration checks from this directory:
+
+python3 test_freight_hooks.py
+python3 test_main_map_identity.py "$game_path"
+python3 test_camera_pe.py .
+python3 test_native_resolver.py "$game_path"
+gcc -std=c11 -O2 -Wall -Wextra -Werror test_caboose_walk.c -lm -o fixtures/test_caboose_walk
+fixtures/test_caboose_walk
+gcc -std=c11 -O2 -Wall -Wextra -Werror test_contact.c test_contact.S train_collision.c train_collision.S train_caboose.c train_loop.c train_loop_samples.S train_mountain_samples.S train_perimeter_samples.S -lm -o fixtures/test_contact
+fixtures/test_contact
+gcc -std=c11 -O2 -Wall -Wextra -Werror test_loop_runtime.c train_samples.S train_loop.c train_loop_samples.S train_mountain_samples.S train_perimeter_samples.S -lm -o fixtures/test_loop_runtime
+fixtures/test_loop_runtime
+python3 test_reader.py --assets ../../Rail_Patch_Data.json --game fixtures/game-railway-test.exe --fixtures fixtures
+python3 test_payload_manifest.py ../.. "$game_path"
+
+The executable, linked objects and fixtures are local test products.
+Windows installation uses the CMD launchers from the extracted package folder.

@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Quarry Mountain Track 01",
+    "file": "Quarry_Mountain_Track_01.glb",
+    "markerOrdinal": 13,
+    "position": [
+      34.803087647695975,
+      7.849458695889988,
+      -33.132136845805235
+    ],
+    "start_m": 0.0,
+    "end_m": 188.0667295677882,
+    "radius_m": 93.56995401903987
+  },
+  {
+    "name": "Quarry Mountain Track 02",
+    "file": "Quarry_Mountain_Track_02.glb",
+    "markerOrdinal": 20,
+    "position": [
+      48.03399919418488,
+      1.3838209426376318,
+      118.45492514072603
+    ],
+    "start_m": 188.0667295677882,
+    "end_m": 376.1334591355764,
+    "radius_m": 94.07245329022408
+  },
+  {
+    "name": "Quarry Mountain Track 03",
+    "file": "Quarry_Mountain_Track_03.glb",
+    "markerOrdinal": 21,
+    "position": [
+      -103.34957800486227,
+      5.246046295246199,
+      172.1578548467058
+    ],
+    "start_m": 376.1334591355764,
+    "end_m": 564.2001887033646,
+    "radius_m": 92.3583468273282
+  },
+  {
+    "name": "Quarry Mountain Track 04",
+    "file": "Quarry_Mountain_Track_04.glb",
+    "markerOrdinal": 22,
+    "position": [
+      -113.28340416552854,
+      9.043519470890509,
+      18.489796255488333
+    ],
+    "start_m": 564.2001887033646,
+    "end_m": 752.2669182711528,
+    "radius_m": 94.10967525839806
+  }
+]

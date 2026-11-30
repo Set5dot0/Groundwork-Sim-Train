@@ -1,0 +1,10 @@
+{
+  "front": {
+    "hingeDepth": 2.264,
+    "angleDegrees": -129
+  },
+  "rear": {
+    "hingeDepth": 2.264,
+    "angleDegrees": -154
+  }
+}

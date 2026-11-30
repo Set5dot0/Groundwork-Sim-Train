@@ -1,0 +1,25 @@
+Quarry Mountain Railway geometry for Groundwork Simulator 0.1.4.7
+
+The surveyed path in route.json gives the continuous rail centerline on
+MAIN MAP v2. Heights are at the railhead. The generator places rails, ties,
+ballast, bridges and the five car centers on the same path. Rail and bridge
+models have local origins so the map can load each piece near its location.
+
+Rebuild from the package root on x86-64 Linux using Python 3 with NumPy.
+Use the stock main map from assets/maps in your matching game installation.
+
+stock=/path/to/main-map.groundwork-simulator-map
+mountain=source/main-mountain
+installer=source/main-map-installer
+native=source/0.1.4.7
+
+python3 "$mountain/build_mountain_track.py" "$mountain/route.json" "$mountain/track-build"
+python3 "$mountain/layout_bridge_route.py" --route "$mountain/route.json" --terrain "$stock" --tile-directory "$mountain/bridge-build"
+python3 "$native/build_loop_pose.py" --profile mountain --route "$mountain/route.json" --metadata "$native/asset_metadata.json" --freight-geometry "$native/motion_geometry_qa.json" --assembly "$native/train_mountain_samples.S" --summary "$mountain/mountain_poses.json"
+python3 "$installer/make_route_entities.py" "$stock" "$mountain/route.json" "$mountain/mountain_poses.json" "$mountain/mountain_entities.json" --track-tiles "$mountain/track-build/track_tiles.json" --bridge-tiles "$mountain/bridge-build/bridge_tiles.json"
+python3 "$installer/build_map_delta.py" "$stock" "$mountain/mountain_entities.json" Main_Mountain_Railway_Map_Delta.json
+
+To update the game patch, copy the regenerated GLBs into the package root
+and run the native build steps in source/0.1.4.7/BUILD_NOTES.txt.
+Use the original game executable for the build. Use the previous release's
+manifest as --previous to keep upgrading compatible with older copies.

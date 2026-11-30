@@ -1,0 +1,24 @@
+[
+  {
+    "name": "West Siding Loading Stop",
+    "minimumConservativeRailCarClearanceM": 0.3082831597117377,
+    "nearestOutwardModelBoundsM": {
+      "Quarry_No_17.glb": 1.3589755940043913,
+      "Quarry_Coal_Tender.glb": 1.16212280389389,
+      "Flatbed.glb": 1.4117168402882623,
+      "Hopper.glb": 1.1989040209814725,
+      "Caboose.glb": 1.2805312989657172
+    }
+  },
+  {
+    "name": "East Ridge Loading Stop",
+    "minimumConservativeRailCarClearanceM": 0.2826889064001643,
+    "nearestOutwardModelBoundsM": {
+      "Quarry_No_17.glb": 1.3815991075985157,
+      "Quarry_Coal_Tender.glb": 1.162441435078645,
+      "Flatbed.glb": 1.4373110935998357,
+      "Hopper.glb": 1.2057455928977467,
+      "Caboose.glb": 1.287029788178048
+    }
+  }
+]

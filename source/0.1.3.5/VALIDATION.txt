@@ -1,0 +1,22 @@
+Groundwork Railway Shuttle v0.1.2
+Game build 0.1.3.5 Windows x64
+
+The source builder checked the exact stock and selector-installed hashes.
+Both installer variants produced the same executable and reversed to their
+respective inputs byte-for-byte. Executable spans were checked against the
+base relocation table. The legacy 0.1.3.3 variants were independently
+verified with their matching executable and payload.
+
+The x86-64 Linux harness executed all 11 emitted PE hook sites at their
+preferred base and at a relocated base. Covered behavior includes train-only
+matching, the original dispatch alternatives, curve interpolation, onboard
+drive input, loss of foreground focus, and an on-foot contact through the two
+walking hooks. Additional fixtures covered acceleration, braking, reverse,
+track endpoints, automatic reversal, riding, dismount, swept contact,
+moving-train push, rotated contact, height clearance and inactive-map scope.
+
+Fixtures supply the Windows time/keyboard responses and stop native
+continuations before unrelated systems. Windows installation, Steam game
+startup, rendered alignment, ride appearance and full in-game physics
+remain unverified. The moving hitbox is a box around the locomotive and
+resolves the on-foot player's motion against it.

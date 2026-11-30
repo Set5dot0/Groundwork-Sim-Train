@@ -1,0 +1,142 @@
+[
+  {
+    "ordinal": 73,
+    "assetFile": "Quarry_West_Loading_Stop.glb",
+    "assetPath": "models/map/quarry/west_loading_stop.glb"
+  },
+  {
+    "ordinal": 74,
+    "assetFile": "Quarry_East_Loading_Stop.glb",
+    "assetPath": "models/map/quarry/east_loading_stop.glb"
+  },
+  {
+    "ordinal": 80,
+    "assetFile": "Quarry_No_17_Body.glb",
+    "assetPath": "models/map/quarry/anim_quarry_no_17_body.glb"
+  },
+  {
+    "ordinal": 81,
+    "assetFile": "Quarry_Coal_Tender_Body.glb",
+    "assetPath": "models/map/quarry/anim_quarry_coal_tender_body.glb"
+  },
+  {
+    "ordinal": 82,
+    "assetFile": "Flatbed_Body.glb",
+    "assetPath": "models/map/quarry/anim_flatbed_body.glb"
+  },
+  {
+    "ordinal": 83,
+    "assetFile": "Hopper_Body.glb",
+    "assetPath": "models/map/quarry/anim_hopper_body.glb"
+  },
+  {
+    "ordinal": 84,
+    "assetFile": "Caboose_Body.glb",
+    "assetPath": "models/map/quarry/anim_caboose_body.glb"
+  },
+  {
+    "ordinal": 85,
+    "assetFile": "Quarry_No_17_Driving_axle_1.glb",
+    "assetPath": "models/map/quarry/anim_quarry_no_17_driving_axle_1.glb"
+  },
+  {
+    "ordinal": 86,
+    "assetFile": "Quarry_No_17_Driving_axle_2.glb",
+    "assetPath": "models/map/quarry/anim_quarry_no_17_driving_axle_2.glb"
+  },
+  {
+    "ordinal": 87,
+    "assetFile": "Quarry_No_17_Driving_axle_3.glb",
+    "assetPath": "models/map/quarry/anim_quarry_no_17_driving_axle_3.glb"
+  },
+  {
+    "ordinal": 88,
+    "assetFile": "Quarry_No_17_Coupling_rod_left.glb",
+    "assetPath": "models/map/quarry/anim_quarry_no_17_coupling_rod_left.glb"
+  },
+  {
+    "ordinal": 89,
+    "assetFile": "Quarry_No_17_Connecting_rod_left.glb",
+    "assetPath": "models/map/quarry/anim_quarry_no_17_connecting_rod_left.glb"
+  },
+  {
+    "ordinal": 90,
+    "assetFile": "Quarry_No_17_Crosshead_and_piston_left.glb",
+    "assetPath": "models/map/quarry/anim_quarry_no_17_crosshead_and_piston_left.glb"
+  },
+  {
+    "ordinal": 91,
+    "assetFile": "Quarry_No_17_Coupling_rod_right.glb",
+    "assetPath": "models/map/quarry/anim_quarry_no_17_coupling_rod_right.glb"
+  },
+  {
+    "ordinal": 92,
+    "assetFile": "Quarry_No_17_Connecting_rod_right.glb",
+    "assetPath": "models/map/quarry/anim_quarry_no_17_connecting_rod_right.glb"
+  },
+  {
+    "ordinal": 93,
+    "assetFile": "Quarry_No_17_Crosshead_and_piston_right.glb",
+    "assetPath": "models/map/quarry/anim_quarry_no_17_crosshead_and_piston_right.glb"
+  },
+  {
+    "ordinal": 94,
+    "assetFile": "Quarry_Coal_Tender_Tender_axle_1.glb",
+    "assetPath": "models/map/quarry/anim_quarry_coal_tender_tender_axle_1.glb"
+  },
+  {
+    "ordinal": 95,
+    "assetFile": "Quarry_Coal_Tender_Tender_axle_2.glb",
+    "assetPath": "models/map/quarry/anim_quarry_coal_tender_tender_axle_2.glb"
+  },
+  {
+    "ordinal": 96,
+    "assetFile": "Flatbed_Flatbed_axle_1.glb",
+    "assetPath": "models/map/quarry/anim_flatbed_flatbed_axle_1.glb"
+  },
+  {
+    "ordinal": 97,
+    "assetFile": "Flatbed_Flatbed_axle_2.glb",
+    "assetPath": "models/map/quarry/anim_flatbed_flatbed_axle_2.glb"
+  },
+  {
+    "ordinal": 98,
+    "assetFile": "Hopper_Hopper_axle_1.glb",
+    "assetPath": "models/map/quarry/anim_hopper_hopper_axle_1.glb"
+  },
+  {
+    "ordinal": 99,
+    "assetFile": "Hopper_Hopper_axle_2.glb",
+    "assetPath": "models/map/quarry/anim_hopper_hopper_axle_2.glb"
+  },
+  {
+    "ordinal": 100,
+    "assetFile": "Caboose_Caboose_axle_1.glb",
+    "assetPath": "models/map/quarry/anim_caboose_caboose_axle_1.glb"
+  },
+  {
+    "ordinal": 101,
+    "assetFile": "Caboose_Caboose_axle_2.glb",
+    "assetPath": "models/map/quarry/anim_caboose_caboose_axle_2.glb"
+  },
+  {
+    "ordinal": 114,
+    "assetFile": "Quarry_Steam_Puff.glb",
+    "assetPath": "models/map/quarry/quarry-steam-puff.glb"
+  },
+  {
+    "ordinal": 115,
+    "assetFile": "Quarry_Steam_Puff.glb",
+    "assetPath": "models/map/quarry/quarry-steam-puff.glb"
+  },
+  {
+    "ordinal": 116,
+    "assetFile": "Quarry_Steam_Puff.glb",
+    "assetPath": "models/map/quarry/quarry-steam-puff.glb"
+  },
+  {
+    "ordinal": 117,
+    "assetFile": "Quarry_Steam_Puff.glb",
+    "assetPath": "models/map/quarry/quarry-steam-puff.glb"
+  }
+]

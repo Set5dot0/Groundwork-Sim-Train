@@ -1,0 +1,119 @@
+[
+  {
+    "name": "North Cut River Bridge",
+    "file": "Quarry_Perimeter_Bridge_01_01.glb",
+    "markerOrdinal": 64,
+    "position": [
+      0.4385926811651726,
+      2.7484873005878896,
+      -333.31242140519043
+    ],
+    "start_m": 173.0,
+    "end_m": 208.0,
+    "bridgeIndex": 0
+  },
+  {
+    "name": "Northeast Ravine Viaduct",
+    "file": "Quarry_Perimeter_Bridge_02_01.glb",
+    "markerOrdinal": 65,
+    "position": [
+      282.0078197194798,
+      7.042610983405266,
+      -325.4540300125588
+    ],
+    "start_m": 424.0,
+    "end_m": 522.0,
+    "bridgeIndex": 1
+  },
+  {
+    "name": "South Gulch Timber Trestle",
+    "file": "Quarry_Perimeter_Bridge_03_01.glb",
+    "markerOrdinal": 66,
+    "position": [
+      -2.6572818909359386,
+      25.547788943929806,
+      306.36635281973355
+    ],
+    "start_m": 1375.0,
+    "end_m": 1436.0,
+    "bridgeIndex": 2
+  },
+  {
+    "name": "South Rim Timber Trestle",
+    "file": "Quarry_Perimeter_Bridge_04_01.glb",
+    "markerOrdinal": 67,
+    "position": [
+      -59.020557037808146,
+      27.585967907586703,
+      298.38440506399985
+    ],
+    "start_m": 1437.0,
+    "end_m": 1488.0,
+    "bridgeIndex": 3
+  },
+  {
+    "name": "Southwest Bluff Viaduct",
+    "file": "Quarry_Perimeter_Bridge_05_01.glb",
+    "markerOrdinal": 68,
+    "position": [
+      -252.3341906827601,
+      24.1823980759694,
+      205.9384472757794
+    ],
+    "start_m": 1623.0,
+    "end_m": 1736.0,
+    "bridgeIndex": 4
+  },
+  {
+    "name": "West Highline Viaduct",
+    "file": "Quarry_Perimeter_Bridge_06_01.glb",
+    "markerOrdinal": 69,
+    "position": [
+      -332.38386373514135,
+      19.900304023361887,
+      129.90590843122965
+    ],
+    "start_m": 1745.0,
+    "end_m": 1838.0,
+    "bridgeIndex": 5
+  },
+  {
+    "name": "West Slope Timber Trestle",
+    "file": "Quarry_Perimeter_Bridge_07_01.glb",
+    "markerOrdinal": 70,
+    "position": [
+      -328.1940860277757,
+      19.347007616876162,
+      14.532056056664574
+    ],
+    "start_m": 1857.0,
+    "end_m": 1973.0,
+    "bridgeIndex": 6
+  },
+  {
+    "name": "Northwest Hillside Viaduct",
+    "file": "Quarry_Perimeter_Bridge_08_01.glb",
+    "markerOrdinal": 71,
+    "position": [
+      -323.1447224946881,
+      16.252384212970572,
+      -196.89946087060494
+    ],
+    "start_m": 2052.0,
+    "end_m": 2207.060903795041,
+    "bridgeIndex": 7
+  },
+  {
+    "name": "Granite Bend River Bridge",
+    "file": "Quarry_Perimeter_Bridge_09_01.glb",
+    "markerOrdinal": 72,
+    "position": [
+      -249.9774845297968,
+      11.07116449419236,
+      -310.77296817413117
+    ],
+    "start_m": 2252.060903795041,
+    "end_m": 2310.060903795041,
+    "bridgeIndex": 8
+  }
+]

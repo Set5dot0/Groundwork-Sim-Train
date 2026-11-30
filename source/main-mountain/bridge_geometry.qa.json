@@ -1,0 +1,365 @@
+[
+  {
+    "span_m": 180.99980772301797,
+    "profile": "deck",
+    "maximum_width_m": 5.66,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -1.9407106645683179,
+    "overhead_obstructions": false,
+    "pier_count": 10,
+    "pier_stations_m": [
+      16.454527974819815,
+      32.90905594963963,
+      49.36358392445945,
+      65.81811189927926,
+      82.27263987409907,
+      98.7271678489189,
+      115.1816958237387,
+      131.63622379855852,
+      148.09075177337834,
+      164.54527974819814
+    ],
+    "abutment_count": 2,
+    "trestle_bearings": [],
+    "girder_bottom_m": -1.791210664568318,
+    "bed_below_rail_head_m": 8.411373783503672,
+    "lowest_geometry_m": -8.731373783503672,
+    "triangle_count": 127728,
+    "start": [
+      31.537632948590563,
+      8.02084947598689,
+      -36.89511710604205
+    ],
+    "end": [
+      56.60436834508974,
+      1.7944494759868903,
+      110.14436036877473
+    ],
+    "centerline_samples": 455,
+    "asset_bounding_box_m": [
+      [
+        -59.66708390961953,
+        -6.865894434615818,
+        -72.30942785881587
+      ],
+      [
+        6.752342252426999,
+        4.020362875187988,
+        79.52768281034132
+      ]
+    ],
+    "measured_minimum_rail_height_over_water_m": 2.3244879923288373,
+    "measured_minimum_superstructure_height_over_water_m": 0.3837773277605194,
+    "dry_superstructure_at_surveyed_water": true,
+    "local_support_exclusions_m": [],
+    "footings_touching_pavement": 0,
+    "longest_supported_bay_m": 16.454527974819825,
+    "abutment_depths_m": [
+      3.006782156698791,
+      2.5506965408945197
+    ],
+    "pier_depths_m": [
+      8.411373783503672,
+      7.798467245068093,
+      7.266184366903762,
+      7.019719912587802,
+      5.911640409551593,
+      4.9872296250964965,
+      5.728205595189983,
+      4.282729523619481,
+      3.8366361666434416,
+      3.8818362754015823
+    ],
+    "crossing_wet_fraction": 0.5125220458553792,
+    "route_start_m": 89.0,
+    "route_end_m": 270.0,
+    "asset_origin_m": [
+      88.62089093358895,
+      4.907651380216194,
+      33.00750599370488
+    ],
+    "marker_ordinal": 14,
+    "asset_file": "Quarry_Mountain_Bridge_01.glb",
+    "sha256": "92b4f843c15c4c8394a340ed03821d8a8c036cb99bb3c9b0c0a37461a256c2c9"
+  },
+  {
+    "span_m": 75.99993067091549,
+    "profile": "pony",
+    "maximum_width_m": 6.04,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -0.8694999999999999,
+    "overhead_obstructions": false,
+    "pier_count": 4,
+    "pier_stations_m": [
+      15.199986134183098,
+      30.399972268366195,
+      45.59995840254929,
+      60.79994453673239
+    ],
+    "abutment_count": 2,
+    "trestle_bearings": [
+      1
+    ],
+    "girder_bottom_m": -0.72,
+    "bed_below_rail_head_m": 4.702151204403626,
+    "lowest_geometry_m": -4.981930037074262,
+    "triangle_count": 57192,
+    "start": [
+      14.248007469053306,
+      0.5170693816228364,
+      151.21671960633216
+    ],
+    "end": [
+      -45.958482435508515,
+      3.013099852339916,
+      195.29560231293652
+    ],
+    "centerline_samples": 192,
+    "asset_bounding_box_m": [
+      [
+        -34.72458074600946,
+        -4.159374764353955,
+        -29.449171336904243
+      ],
+      [
+        30.239169557193883,
+        2.4156363839146713,
+        20.58034014141256
+      ]
+    ],
+    "measured_minimum_rail_height_over_water_m": 1.3974753853868975,
+    "measured_minimum_superstructure_height_over_water_m": 0.5279753853868976,
+    "dry_superstructure_at_surveyed_water": true,
+    "local_support_exclusions_m": [],
+    "footings_touching_pavement": 0,
+    "longest_supported_bay_m": 15.1999861341831,
+    "abutment_depths_m": [
+      2.4573525273896535,
+      3.3742060465775476
+    ],
+    "pier_depths_m": [
+      3.0275591230523555,
+      3.5294756692160654,
+      4.057121017906724,
+      4.661930037074262
+    ],
+    "crossing_wet_fraction": 0.8368200836820083,
+    "route_start_m": 329.0,
+    "route_end_m": 405.0,
+    "asset_origin_m": [
+      -13.032335666972505,
+      1.7058986598796613,
+      177.6700793906144
+    ],
+    "marker_ordinal": 27,
+    "asset_file": "Quarry_Mountain_Bridge_02.glb",
+    "sha256": "b0b881a9098c8c48ae84e199437b871f714650068a046b4aca7217d6716ba33f"
+  },
+  {
+    "span_m": 89.99988905414617,
+    "profile": "trestle",
+    "maximum_width_m": 5.66,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -0.98,
+    "overhead_obstructions": false,
+    "pier_count": 17,
+    "pier_stations_m": [
+      4.999993836341454,
+      9.999987672682908,
+      14.999981509024362,
+      19.999975345365815,
+      24.999969181707268,
+      29.999963018048724,
+      34.99995685439018,
+      39.99995069073163,
+      44.99994452707308,
+      49.999938363414536,
+      54.99993219975599,
+      59.99992603609745,
+      64.9999198724389,
+      69.99991370878035,
+      74.9999075451218,
+      79.99990138146326,
+      84.99989521780472
+    ],
+    "abutment_count": 0,
+    "trestle_bearings": [],
+    "girder_bottom_m": -0.98,
+    "bed_below_rail_head_m": 7.123676674471321,
+    "lowest_geometry_m": -7.582819303207427,
+    "triangle_count": 26352,
+    "start": [
+      -45.958482435508515,
+      3.013099852339916,
+      195.29560231293652
+    ],
+    "end": [
+      -120.82042815501626,
+      6.1090998523399165,
+      154.1518673926003
+    ],
+    "centerline_samples": 227,
+    "asset_bounding_box_m": [
+      [
+        -33.540729935309315,
+        -6.45767764794628,
+        -32.94577202295835
+      ],
+      [
+        42.610597734656835,
+        2.452183480855643,
+        13.060252609314098
+      ]
+    ],
+    "measured_minimum_rail_height_over_water_m": null,
+    "local_support_exclusions_m": [],
+    "footings_touching_pavement": 0,
+    "longest_supported_bay_m": 4.99999383634146,
+    "abutment_depths_m": [
+      null,
+      null
+    ],
+    "pier_depths_m": [
+      3.0426481557558587,
+      3.72481098877886,
+      3.9251762970001702,
+      4.0976171663962075,
+      4.274190845912433,
+      4.444116416307609,
+      4.6133990712707975,
+      4.7853925304738025,
+      4.957393745010794,
+      5.129463253767783,
+      5.301392720898251,
+      5.4735830619401415,
+      5.787820019594124,
+      6.775864198188099,
+      7.088194345029015,
+      7.092819303207427,
+      6.885971329333187
+    ],
+    "crossing_wet_fraction": 0.0,
+    "route_start_m": 405.0,
+    "route_end_m": 495.0,
+    "asset_origin_m": [
+      -88.76928145685328,
+      4.561101004595903,
+      185.6596564192688
+    ],
+    "marker_ordinal": 28,
+    "asset_file": "Quarry_Mountain_Bridge_03.glb",
+    "sha256": "e9c0bb0f447e479b97aba839491ea90eb22e9e31b5005f4a91997433e4c021a3"
+  },
+  {
+    "span_m": 167.99984594743992,
+    "profile": "road",
+    "maximum_width_m": 6.04,
+    "guardrail_inner_width_m": 4.9,
+    "rail_gauge_m": 1.435,
+    "rail_top_datum_m": 0,
+    "highest_center_deck_member_m": -0.35,
+    "lowest_superstructure_m": -0.6220000000000001,
+    "overhead_obstructions": false,
+    "pier_count": 7,
+    "pier_stations_m": [
+      22.326034603142134,
+      39.08230203050337,
+      62.999942230289975,
+      83.99992297371996,
+      104.99990371714995,
+      126.9569893111063,
+      146.99986520400992
+    ],
+    "abutment_count": 2,
+    "trestle_bearings": [
+      0
+    ],
+    "girder_bottom_m": -0.53,
+    "bed_below_rail_head_m": 10.133427437589576,
+    "lowest_geometry_m": -10.096771420700932,
+    "triangle_count": 142992,
+    "start": [
+      -120.82042815501626,
+      6.1090998523399165,
+      154.1518673926003
+    ],
+    "end": [
+      -109.5984366502635,
+      8.86775057733262,
+      14.922891276721405
+    ],
+    "centerline_samples": 422,
+    "asset_bounding_box_m": [
+      [
+        -3.1765950667038703,
+        -9.665641290489294,
+        -69.4271383161651
+      ],
+      [
+        49.47261453840336,
+        2.6569277952277144,
+        74.34427223733451
+      ]
+    ],
+    "measured_minimum_rail_height_over_water_m": null,
+    "minimum_superstructure_height_over_pavement_m": 5.3401622595213425,
+    "minimum_superstructure_height_over_tutorial_road_m": 5.0057112555572,
+    "local_support_exclusions_m": [
+      [
+        44.43120389407864,
+        56.56988110532106
+      ],
+      [
+        84.02395225983273,
+        90.1637282035367
+      ],
+      [
+        106.81977707647917,
+        126.9569893111063
+      ],
+      [
+        7.088161936964703,
+        22.326034603142134
+      ],
+      [
+        39.08230203050337,
+        61.5188562177271
+      ]
+    ],
+    "footings_touching_pavement": 0,
+    "longest_supported_bay_m": 23.917640199786604,
+    "abutment_depths_m": [
+      6.612205367911989,
+      2.323744904557092
+    ],
+    "pier_depths_m": [
+      6.462990415792891,
+      7.255748381032431,
+      8.292714646709292,
+      9.065711201068074,
+      9.776771420700932,
+      5.91328386852715,
+      4.072912196991215
+    ],
+    "crossing_wet_fraction": 0.0,
+    "route_start_m": 495.0,
+    "route_end_m": 663.0,
+    "asset_origin_m": [
+      -156.45244077715347,
+      8.998700171492478,
+      82.02647817682406
+    ],
+    "marker_ordinal": 29,
+    "asset_file": "Quarry_Mountain_Bridge_04.glb",
+    "sha256": "18d3f152151fbfd7d6a5284b0e329f4c8d2eafb11f5d4dc4948443f14886ee6d"
+  }
+]
