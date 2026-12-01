@@ -6,7 +6,7 @@ Groundwork Railway Shuttle is a work-in-progress Windows mod for Groundwork Simu
 
 ## Download and install
 
-Download `Groundwork_Railway_Shuttle_v0.2.10.zip` from [Releases](https://github.com/Set5dot0/Groundwork-Sim-Train/releases/tag/v0.2.10). The current train, map, sound and caboose features were built for **Groundwork Simulator 0.1.4.8 on Windows x64**.
+Download `Groundwork_Railway_Shuttle_v0.2.10_r1.zip` from [Releases](https://github.com/Set5dot0/Groundwork-Sim-Train/releases/tag/v0.2.10-r1). The current train, map, sound and caboose features were built for **Groundwork Simulator 0.1.4.8 on Windows x64**.
 
 1. Close the game and extract the ZIP to a folder.
 2. Run `Install_Railway_Shuttle.cmd` from the extracted folder.
@@ -29,3 +29,7 @@ In v0.2.10, the cab keeps the driver seated when train rendering pauses. Rails, 
 | [Railway_Shuttle.ps1](Railway_Shuttle.ps1), [RailwayPayload.ps1](RailwayPayload.ps1) and the root `.cmd` files | Windows launchers, installer and patch assembly |
 
 The release ZIP includes the models, sound effects, map files and compiled map installer. The mod uses your local game installation. The [build notes](source/0.1.4.8/BUILD_NOTES.txt) describe the inputs and offline checks. [SHA256SUMS](SHA256SUMS) contains the installer ZIP checksum.
+
+## Asset use
+
+You may install and play using SetAName’s original mod assets. Get written permission before reuploading or reusing them. Third-party material follows its existing licenses. [Asset license](ASSET_LICENSE.txt)

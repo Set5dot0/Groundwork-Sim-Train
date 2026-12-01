@@ -1,0 +1,24 @@
+SetAName — Groundwork Simulator mod assets
+
+Copyright 2026 SetAName. All rights reserved in the original mod assets
+owned by SetAName.
+
+These terms cover SetAName's original maps, models, textures, icons,
+illustrations and audio to the extent SetAName owns the applicable rights.
+You may download, install and use these assets to play Groundwork Simulator.
+You may share links to the official releases.
+
+Get written permission from SetAName before reuploading, mirroring or
+redistributing covered asset files or modified copies, using covered assets
+in another project, or selling them. Contact SetAName through the official
+GitHub project for permission.
+
+The game, software code and third-party material follow their respective
+terms. Separate licenses, previous permissions, rights granted by GitHub's
+terms of service and permissions under applicable law continue to apply.
+
+Orange Lambo includes artwork adapted from “Lamborghini Gallardo 2010”
+by Artem Pismarev (Artem P) under Creative Commons Attribution 4.0
+International. Follow CREDITS.txt and the CC BY 4.0 license for the
+credited model and materials covered by that license.
+https://creativecommons.org/licenses/by/4.0/
