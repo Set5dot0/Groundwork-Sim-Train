@@ -87,12 +87,12 @@
       "assetSha256": "b0b881a9098c8c48ae84e199437b871f714650068a046b4aca7217d6716ba33f"
     },
     {
-      "assetFile": "Quarry_Mountain_Bridge_03.glb",
+      "assetFile": "Legacy_Quarry_Mountain_Bridge_03.glb",
       "assetPath": "models/map/quarry/quarry-mountain-bridge-03.glb",
       "assetSha256": "e9c0bb0f447e479b97aba839491ea90eb22e9e31b5005f4a91997433e4c021a3"
     },
     {
-      "assetFile": "Quarry_Mountain_Bridge_04.glb",
+      "assetFile": "Legacy_Quarry_Mountain_Bridge_04.glb",
       "assetPath": "models/map/quarry/quarry-mountain-bridge-04.glb",
       "assetSha256": "18d3f152151fbfd7d6a5284b0e329f4c8d2eafb11f5d4dc4948443f14886ee6d"
     },
@@ -187,12 +187,12 @@
       "assetSha256": "3eee4476c281c43dcade1f1df0b81a4690fd371eba2959f10e84223c85435335"
     },
     {
-      "assetFile": "Quarry_Perimeter_Bridge_06_01.glb",
+      "assetFile": "Legacy_Quarry_Perimeter_Bridge_06_01.glb",
       "assetPath": "models/map/quarry/quarry-perimeter-bridge-06-01.glb",
       "assetSha256": "7f89a9205f1321611866877973d9e1eeaeb47eab9f45572efb363bb3f68a09bf"
     },
     {
-      "assetFile": "Quarry_Perimeter_Bridge_07_01.glb",
+      "assetFile": "Legacy_Quarry_Perimeter_Bridge_07_01.glb",
       "assetPath": "models/map/quarry/quarry-perimeter-bridge-07-01.glb",
       "assetSha256": "872eba8b8cdd40c49483f163ac1126e2845c7aee291379bb723efc878fea3674"
     },

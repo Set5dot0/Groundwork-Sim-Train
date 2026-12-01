@@ -10,7 +10,7 @@ static const uint64_t train_max_age = 40000000; /* existing marked-train window 
 extern uint64_t train_clock(void) HIDDEN;
 extern uint32_t train_has_rider HIDDEN;
 extern uint64_t train_last_active HIDDEN;
-extern uint64_t train_rider_last_active HIDDEN;
+extern int train_ride_is_owner(const void *simulation) HIDDEN;
 extern MSABI void *(*rail_foreground)(void) HIDDEN;
 extern MSABI uint32_t (*rail_window_pid)(void *, uint32_t *) HIDDEN;
 extern MSABI uint32_t (*rail_own_pid)(void) HIDDEN;
@@ -191,7 +191,8 @@ void train_native_input_capture(void *simulation, const void *frame)
         __atomic_exchange_n(&input.writer_lock, 1, __ATOMIC_ACQUIRE))
         return;
     uint64_t now = train_clock();
-    if (!marked_train_active(now)) {
+    int rider_active = train_ride_is_owner(simulation);
+    if (!rider_active && !marked_train_active(now)) {
         invalidate_capture();
         __atomic_store_n(&input.writer_lock, 0, __ATOMIC_RELEASE);
         return;
@@ -203,7 +204,6 @@ void train_native_input_capture(void *simulation, const void *frame)
     const NativeTree *analog = (const void *)(bytes + FRAME_ANALOG);
     uint64_t frame_tick = *(const uint64_t *)(bytes + FRAME_TICK);
     uintptr_t previous_owner = __atomic_load_n(&train_native_input_owner, __ATOMIC_RELAXED);
-    int rider_active = __atomic_load_n(&train_has_rider, __ATOMIC_ACQUIRE);
     int focused = game_focused();
 
     if (previous_owner != (uintptr_t)simulation) {
@@ -211,7 +211,6 @@ void train_native_input_capture(void *simulation, const void *frame)
         input.parking_was_down = 0;
         input.interact_was_down = 0;
         clear_interact();
-        rider_active = 0;
     }
     FloatBits throttle = {.value = action_value(held, analog, DRIVE_THROTTLE, PLAYER_FORWARD)};
     FloatBits reverse = {.value = action_value(held, analog, DRIVE_REVERSE, PLAYER_BACKWARD)};
@@ -256,13 +255,10 @@ static int snapshot_fresh(uint64_t now)
 
 int train_input_use_vehicle_context(const void *simulation)
 {
-    if (!__atomic_load_n(&train_has_rider, __ATOMIC_ACQUIRE) ||
+    if (!train_ride_is_owner(simulation) ||
         __atomic_load_n(&train_native_input_owner, __ATOMIC_ACQUIRE) != (uintptr_t)simulation)
         return 0;
-    uint64_t now = train_clock();
-    uint64_t last_active = __atomic_load_n(&train_rider_last_active, __ATOMIC_ACQUIRE);
-    return marked_train_active(now) && within_age(now, last_active, input_max_age) &&
-           game_focused();
+    return snapshot_fresh(train_clock()) && game_focused();
 }
 
 int train_read_vehicle_controls(uint64_t now, float *throttle, float *reverse,

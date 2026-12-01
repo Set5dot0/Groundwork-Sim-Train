@@ -10,7 +10,7 @@ static void *owner=(void*)0x1234;
 static float datum=64.2998f;
 static unsigned drive_calls;
 uint64_t train_last_active=100000000;
-uint32_t train_has_rider=1,train_published_phase=100000000;
+uint32_t train_has_rider=1,train_published_phase=100000000,train_route_requested;
 uint64_t train_clock(void){return now;}
 void train_sound_camera(const float world[16], float target_height, int mounted)
 {
@@ -82,6 +82,13 @@ int main(void){
     float local[12],global[16],anchor[3]={1,2,3};uint32_t lt=7,gt=9;
     native_camera(local,global,anchor,.1f,0);float before[28];
     memcpy(before,local,48);memcpy(before+12,global,64);
+    train_last_active = now - 7000000;
+    train_camera_begin(owner,anchor);
+    train_camera_finish(local,global,&lt,&gt,11);
+    assert(lt==11&&gt==11);
+    memcpy(local,before,48);
+    memcpy(global,before+12,64);
+    lt=7;gt=9;
     train_has_rider=0;train_camera_begin(owner,anchor);
     train_camera_finish(local,global,&lt,&gt,12);
     assert(!memcmp(before,local,48)&&!memcmp(before+12,global,64)&&lt==7&&gt==9);
@@ -91,5 +98,5 @@ int main(void){
     train_camera_finish(local,global,&lt,&gt,12);assert(lt==7&&gt==9);
     train_has_rider=1;train_camera_frame_time=now-2500001;
     unsigned calls=drive_calls;train_camera_motion_phase(now);assert(drive_calls==calls+1);
-    printf("PASS: 800 forward/reverse cab/chase camera frames; current-phase anchor error <= %.8fm, preserved native mouse and axes; stale/unmounted/world switch passthrough. Camera-after-propagation bounded error <= %.6fm at tested 44-144Hz.\n",max_error,max_legacy);
+    printf("PASS: 800 forward/reverse cab/chase camera frames; current-phase anchor error <= %.8fm, preserved native mouse and axes; mounted render-gap recovery and unmounted/world switch passthrough. Camera-after-propagation bounded error <= %.6fm at tested 44-144Hz.\n",max_error,max_legacy);
 }

@@ -103,7 +103,16 @@ try {
             'Mountain' { 'Main_Mountain_Railway_Map_Delta.json' }
             'Perimeter' { 'Main_Perimeter_Railway_Map_Delta.json' }
         }
-        $DeltaPath = Join-Path $PSScriptRoot $name
+        $stockMap = Join-Path $AssetMaps 'main-map.groundwork-simulator-map'
+        if (-not (Test-Path -LiteralPath $stockMap -PathType Leaf)) {
+            throw "The selected installation is missing the stock main map at $stockMap."
+        }
+        $stockHash = (Get-FileHash -LiteralPath $stockMap -Algorithm SHA256).Hash.ToLowerInvariant()
+        $deltaFolder = $PSScriptRoot
+        if ($stockHash -eq '7b6952967f08c51c56c0557e05d6a7e257ba46c9bb01a7f9f6953dc638660b1d') {
+            $deltaFolder = Join-Path $PSScriptRoot 'Map_Deltas\7b6952967f08'
+        }
+        $DeltaPath = Join-Path $deltaFolder $name
     }
     $builder = Join-Path $PSScriptRoot 'Main_Railway_Map.exe'
     if (-not (Test-Path -LiteralPath $builder -PathType Leaf)) {

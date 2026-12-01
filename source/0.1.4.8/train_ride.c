@@ -29,6 +29,7 @@ _Static_assert(offsetof(WalkingPlayer, camera_mode) == 0x31ab, "camera mode chan
 /* One state per active single-player simulation, on its walking tick thread. */
 typedef struct {
     void *owner;
+    uintptr_t map_id;
     float floor_offset;
     float along;
     float side;
@@ -44,7 +45,7 @@ typedef struct {
 
 static RideState ride;
 static uint32_t view_sequence,view_reference_phase,view_base_bits;
-static uintptr_t view_owner;
+static uintptr_t view_owner, view_map_id;
 /* The render-side throttle reads this flag without the walking state lock. */
 uint32_t train_has_rider __attribute__((visibility("hidden")));
 uint64_t train_boarding_requests __attribute__((visibility("hidden")));
@@ -55,10 +56,28 @@ extern uint32_t train_published_phase __attribute__((visibility("hidden")));
 extern const float train_view_headings[129] __attribute__((visibility("hidden")));
 static float locomotive_heading(void);
 
+static uintptr_t session_map_id(const void *simulation)
+{
+    uintptr_t map_id;
+    /* Authored map object at 0x2428, with its installed ID at 0x278. */
+    __builtin_memcpy(&map_id, (const uint8_t *)simulation + 0x26a0, sizeof map_id);
+    return map_id;
+}
+
+__attribute__((visibility("hidden")))
+int train_ride_is_owner(const void *simulation)
+{
+    return simulation &&
+           __atomic_load_n(&train_has_rider, __ATOMIC_ACQUIRE) &&
+           __atomic_load_n(&view_owner, __ATOMIC_ACQUIRE) == (uintptr_t)simulation &&
+           ((const WalkingPlayer *)simulation)->on_foot == 1 &&
+           __atomic_load_n(&view_map_id, __ATOMIC_RELAXED) == session_map_id(simulation);
+}
+
 /* A stable cab reference, copied during the camera query. No ECS pointers escape. */
 int train_ride_camera_state(void *simulation, uint32_t *phase, float *base_y)
 {
-    if (!simulation || !__atomic_load_n(&train_has_rider, __ATOMIC_ACQUIRE))
+    if (!train_ride_is_owner(simulation))
         return 0;
     for (unsigned attempt = 0; attempt < 8; ++attempt) {
         uint32_t sequence = __atomic_load_n(&view_sequence, __ATOMIC_ACQUIRE);
@@ -83,6 +102,7 @@ static void publish_camera_reference(void *simulation,uint32_t phase,float base_
     union { float f; uint32_t u; } bits = {.f=base_y};
     __atomic_fetch_add(&view_sequence,1,__ATOMIC_ACQ_REL);
     __atomic_store_n(&view_owner,(uintptr_t)simulation,__ATOMIC_RELAXED);
+    __atomic_store_n(&view_map_id,ride.map_id,__ATOMIC_RELAXED);
     __atomic_store_n(&view_reference_phase,phase,__ATOMIC_RELAXED);
     __atomic_store_n(&view_base_bits,bits.u,__ATOMIC_RELAXED);
     __atomic_fetch_add(&view_sequence,1,__ATOMIC_RELEASE);
@@ -133,8 +153,7 @@ static float locomotive_heading(void)
 
 static void clear_ride(void *simulation)
 {
-    if (simulation && ride.owner == simulation &&
-        __atomic_load_n(&train_has_rider, __ATOMIC_RELAXED)) {
+    if (train_ride_is_owner(simulation)) {
         WalkingPlayer *player = simulation;
         if (player->on_foot == 1) {
             restore_world_look(player);
@@ -156,8 +175,9 @@ int train_ride_player_with_button(void *simulation, const float pose[5], int act
         return 0;
     }
     WalkingPlayer *player = simulation;
-    if (ride.owner != simulation) {
-        ride = (RideState){ .owner = simulation };
+    uintptr_t map_id = session_map_id(simulation);
+    if (ride.owner != simulation || ride.map_id != map_id) {
+        ride = (RideState){ .owner = simulation, .map_id = map_id };
         __atomic_store_n(&train_has_rider, 0, __ATOMIC_RELEASE);
     }
     if (player->on_foot != 1) {

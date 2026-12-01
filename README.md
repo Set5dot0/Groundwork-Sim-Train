@@ -6,7 +6,7 @@ Groundwork Railway Shuttle is a work-in-progress Windows mod for Groundwork Simu
 
 ## Download and install
 
-Download `Groundwork_Railway_Shuttle_v0.2.7.zip` from [Releases](https://github.com/Set5dot0/Groundwork-Sim-Train/releases). The current train, map, sound and caboose features were built for **Groundwork Simulator 0.1.4.8 on Windows x64**.
+Download `Groundwork_Railway_Shuttle_v0.2.10.zip` from [Releases](https://github.com/Set5dot0/Groundwork-Sim-Train/releases/tag/v0.2.10). The current train, map, sound and caboose features were built for **Groundwork Simulator 0.1.4.8 on Windows x64**.
 
 1. Close the game and extract the ZIP to a folder.
 2. Run `Install_Railway_Shuttle.cmd` from the extracted folder.
@@ -15,7 +15,7 @@ Download `Groundwork_Railway_Shuttle_v0.2.7.zip` from [Releases](https://github.
 
 Press **E** or **F7** near the locomotive cab to board. Drive with the usual vehicle controls. While parked, press **E** or **F7** near the caboose's rear side steps to board, then walk through the open door. See [START_HERE.txt](START_HERE.txt) for controls, legacy builds and how to restore the original executable.
 
-Version 0.2.7 supports the new 0.1.4.8 executable and retains the 0.1.4.7 installer. The caboose doors sit open on visible hinges. Their collision bounds follow the new poses, so the clear-glass caboose still has a walkable interior. Native camera, input, asset reading, boarding, collision and audio telemetry passed offline tests. Live Windows Steam play remains unverified. The MAIN MAP v2 installer verifies the base map archive before writing a separate railway map.
+In v0.2.10, the cab keeps the driver seated when train rendering pauses. Rails, decks, and supports have collision geometry. West Road, South Meadows, West Highline, and West Slope have wider road clearances and hitboxes that follow the updated bridge structures. Existing railway saves on 0.1.4.8 can use the update. The installer also retains support for 0.1.4.7. Road clearance and the native hooks were checked offline. Live Steam gameplay remains unverified.
 
 ## Source code
 

@@ -13,7 +13,10 @@ from zipfile import ZipFile
 
 
 MAIN_ID = "map-9a76a3b4-af3c-4f3b-aaa3-0c1105a91093"
-STOCK_SHA256 = "3e19701655bd26f81b9f7c8634b12ba7d71ca3de34fc8f107189cb5f4c7fad42"
+STOCK_SHA256 = {
+    "3e19701655bd26f81b9f7c8634b12ba7d71ca3de34fc8f107189cb5f4c7fad42",
+    "7b6952967f08c51c56c0557e05d6a7e257ba46c9bb01a7f9f6953dc638660b1d",
+}
 HEIGHT_SIZE = 785 * 753 * 4
 # Six panels in Fence path 22 overlap the Granite Bend approach.
 PERIMETER_FENCE_CLEARANCE_IDS = {
@@ -237,7 +240,9 @@ def build(archive_path, route_entities, destination, route=None, runtime_height=
     if (route in ('graded', 'stops')) != (runtime_height is not None):
         raise ValueError('A revised runtime height raster is required for the graded and loading-stop routes')
     identity = variant.identity
-    assert sha256(archive_path.read_bytes()).hexdigest() == STOCK_SHA256
+    archive_sha = sha256(archive_path.read_bytes()).hexdigest()
+    if archive_sha not in STOCK_SHA256:
+        raise ValueError(f"Unsupported stock map archive SHA-256: {archive_sha}")
     add_entities = details['entities']
     removals = set(details['remove_entity_ids'])
     with ZipFile(archive_path) as archive:
@@ -278,7 +283,7 @@ def build(archive_path, route_entities, destination, route=None, runtime_height=
         manifest['counts']['entities'] = len(actual['entities'])
         manifest['contentHash'] = result_hash.hexdigest()
     delta = {
-        'source_archive_sha256': STOCK_SHA256,
+        'source_archive_sha256': archive_sha,
         'project_member': 'project.json',
         'project_sha256': sha256(project).hexdigest(),
         'replacements': [

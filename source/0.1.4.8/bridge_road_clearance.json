@@ -1,0 +1,743 @@
+{
+  "South Meadows Timber Trestle": {
+    "route": "mountain",
+    "roads": [
+      {
+        "name": "South Meadows gravel road",
+        "points": [
+          [
+            -125,
+            179.5
+          ],
+          [
+            -117,
+            178
+          ],
+          [
+            -112,
+            176.4
+          ],
+          [
+            -109.3,
+            173.6
+          ],
+          [
+            -107,
+            170.9
+          ],
+          [
+            -104,
+            167
+          ],
+          [
+            -103.5,
+            162
+          ],
+          [
+            -103.5,
+            153
+          ],
+          [
+            -101,
+            148
+          ]
+        ],
+        "half_width": 1.65,
+        "vehicle_height": 4.0
+      }
+    ],
+    "supports": [
+      {
+        "station": 4.99999,
+        "depth": 2.87776
+      },
+      {
+        "station": 9.99999,
+        "depth": 3.69168,
+        "break_braces": false
+      },
+      {
+        "station": 14.99998,
+        "depth": 3.90767,
+        "break_braces": false
+      },
+      {
+        "station": 19.99998,
+        "depth": 4.08018,
+        "break_braces": false
+      },
+      {
+        "station": 24.99997,
+        "depth": 4.25613,
+        "break_braces": false
+      },
+      {
+        "station": 29.99996,
+        "depth": 4.42711,
+        "break_braces": false
+      },
+      {
+        "station": 34.99996,
+        "depth": 4.59603,
+        "break_braces": false
+      },
+      {
+        "station": 39.99995,
+        "depth": 4.76802,
+        "break_braces": false
+      },
+      {
+        "station": 44.99994,
+        "depth": 4.94002,
+        "break_braces": false
+      },
+      {
+        "station": 49.99994,
+        "depth": 5.11206,
+        "break_braces": false
+      },
+      {
+        "station": 54.99993,
+        "depth": 5.28402,
+        "break_braces": false
+      },
+      {
+        "station": 59.99993,
+        "depth": 5.45608,
+        "break_braces": false
+      },
+      {
+        "station": 64.99992,
+        "depth": 5.68249,
+        "break_braces": false
+      },
+      {
+        "station": 72.24991,
+        "depth": 7.00216,
+        "break_braces": true
+      },
+      {
+        "station": 75.49991,
+        "depth": 7.09909,
+        "break_braces": false
+      },
+      {
+        "station": 79.9999,
+        "depth": 7.08625,
+        "break_braces": false
+      },
+      {
+        "station": 84.9999,
+        "depth": 6.82665,
+        "break_braces": false
+      }
+    ]
+  },
+  "West Road Viaduct": {
+    "route": "mountain",
+    "roads": [
+      {
+        "name": "Tutorial road, south crossing",
+        "missionPath": [
+          16,
+          23
+        ],
+        "half_width": 3.6,
+        "vehicle_height": 4.0,
+        "points": [
+          [
+            -148.834,
+            136.915
+          ],
+          [
+            -140.575,
+            141.683
+          ],
+          [
+            -130.174,
+            144.47
+          ],
+          [
+            -113.117,
+            144.47
+          ],
+          [
+            -102.4,
+            147.342
+          ],
+          [
+            -92.835,
+            147.342
+          ],
+          [
+            -84.748,
+            142.673
+          ]
+        ]
+      },
+      {
+        "name": "Tutorial road, west crossing",
+        "missionPath": [
+          9,
+          17
+        ],
+        "half_width": 3.6,
+        "vehicle_height": 4.0,
+        "points": [
+          [
+            -190.014,
+            108.225
+          ],
+          [
+            -177.333,
+            108.225
+          ],
+          [
+            -161.751,
+            108.225
+          ],
+          [
+            -154.964,
+            110.044
+          ],
+          [
+            -151.181,
+            113.827
+          ],
+          [
+            -151.181,
+            121.218
+          ],
+          [
+            -151.181,
+            128.158
+          ],
+          [
+            -148.834,
+            136.915
+          ]
+        ]
+      },
+      {
+        "name": "Quarry access lane",
+        "points": [
+          [
+            -174,
+            96
+          ],
+          [
+            -170,
+            99
+          ],
+          [
+            -161,
+            101
+          ],
+          [
+            -154,
+            102
+          ],
+          [
+            -148,
+            102
+          ],
+          [
+            -143,
+            103
+          ]
+        ],
+        "half_width": 2.7,
+        "vehicle_height": 4.0
+      },
+      {
+        "name": "North paved road",
+        "points": [
+          [
+            -168,
+            50
+          ],
+          [
+            -160,
+            51
+          ],
+          [
+            -153,
+            51.5
+          ],
+          [
+            -148,
+            51.5
+          ],
+          [
+            -141,
+            51.5
+          ],
+          [
+            -135,
+            51.5
+          ],
+          [
+            -124,
+            50
+          ]
+        ],
+        "half_width": 3.0,
+        "vehicle_height": 4.0
+      },
+      {
+        "name": "North quarry junction",
+        "points": [
+          [
+            -174,
+            32
+          ],
+          [
+            -162,
+            34
+          ],
+          [
+            -150,
+            34
+          ],
+          [
+            -145,
+            35
+          ],
+          [
+            -140,
+            38
+          ],
+          [
+            -136,
+            38
+          ],
+          [
+            -131,
+            34
+          ],
+          [
+            -126,
+            30
+          ],
+          [
+            -122,
+            26
+          ]
+        ],
+        "half_width": 2.6,
+        "vehicle_height": 2.2
+      }
+    ],
+    "supports": [
+      {
+        "station": 22.32603,
+        "legs": [
+          [
+            -1.8,
+            6.30164
+          ],
+          [
+            10.5,
+            6.7554
+          ]
+        ]
+      },
+      {
+        "station": 39.0823,
+        "legs": [
+          [
+            -1.8,
+            5.63792
+          ],
+          [
+            10.35,
+            7.22847
+          ]
+        ]
+      },
+      {
+        "station": 69.49994,
+        "depth": 8.55308
+      },
+      {
+        "station": 83.99992,
+        "depth": 9.06111
+      },
+      {
+        "station": 104.9999,
+        "depth": 9.77233
+      },
+      {
+        "station": 126.45699,
+        "depth": 5.93389
+      },
+      {
+        "station": 146.99987,
+        "legs": [
+          [
+            -3.0,
+            4.08276
+          ],
+          [
+            4.2,
+            3.61651
+          ]
+        ]
+      }
+    ]
+  },
+  "West Highline Viaduct": {
+    "route": "perimeter",
+    "roads": [
+      {
+        "name": "West Highline gravel road",
+        "points": [
+          [
+            -352,
+            154
+          ],
+          [
+            -351,
+            149
+          ],
+          [
+            -347,
+            144
+          ],
+          [
+            -341,
+            140
+          ],
+          [
+            -333,
+            140
+          ],
+          [
+            -327,
+            140
+          ],
+          [
+            -323,
+            140
+          ],
+          [
+            -320,
+            138
+          ],
+          [
+            -316,
+            135
+          ],
+          [
+            -313,
+            131
+          ],
+          [
+            -312,
+            125
+          ]
+        ],
+        "half_width": 3.2,
+        "vehicle_height": 4.0
+      }
+    ],
+    "supports": [
+      {
+        "station": 18.59997,
+        "depth": 14.27171
+      },
+      {
+        "station": 41.19995,
+        "depth": 12.61675
+      },
+      {
+        "station": 55.79992,
+        "depth": 10.77863
+      },
+      {
+        "station": 74.3999,
+        "depth": 8.98979
+      }
+    ]
+  },
+  "West Slope Timber Trestle": {
+    "route": "perimeter",
+    "roads": [
+      {
+        "name": "West Slope gravel road",
+        "points": [
+          [
+            -331,
+            63
+          ],
+          [
+            -331,
+            45
+          ],
+          [
+            -330,
+            32
+          ],
+          [
+            -330,
+            17
+          ],
+          [
+            -330,
+            2
+          ],
+          [
+            -329,
+            -8
+          ],
+          [
+            -327,
+            -14
+          ],
+          [
+            -324,
+            -18
+          ],
+          [
+            -318,
+            -19
+          ],
+          [
+            -305,
+            -19.5
+          ]
+        ],
+        "half_width": 3.4,
+        "vehicle_height": 4.0
+      },
+      {
+        "name": "West Slope junction spur",
+        "points": [
+          [
+            -345,
+            -23
+          ],
+          [
+            -343,
+            -16
+          ],
+          [
+            -338,
+            -11.5
+          ],
+          [
+            -333,
+            -10.5
+          ],
+          [
+            -327,
+            -14
+          ]
+        ],
+        "half_width": 1.6,
+        "vehicle_height": 2.2
+      }
+    ],
+    "supports": [
+      {
+        "station": 5.04348,
+        "depth": 5.51755
+      },
+      {
+        "station": 10.08695,
+        "depth": 5.27345,
+        "break_braces": false
+      },
+      {
+        "station": 15.13043,
+        "depth": 5.79536,
+        "break_braces": false
+      },
+      {
+        "station": 20.17391,
+        "depth": 6.74576,
+        "break_braces": false
+      },
+      {
+        "station": 24.71738,
+        "depth": 7.63392,
+        "break_braces": false
+      },
+      {
+        "station": 27.76086,
+        "depth": 8.15306,
+        "break_braces": false
+      },
+      {
+        "station": 35.30433,
+        "legs": [
+          [
+            -9.9,
+            10.26831
+          ],
+          [
+            1.8,
+            7.86048
+          ]
+        ],
+        "break_braces": true
+      },
+      {
+        "station": 40.34781,
+        "legs": [
+          [
+            -8.7,
+            10.04391
+          ],
+          [
+            1.8,
+            8.88458
+          ]
+        ],
+        "break_braces": true
+      },
+      {
+        "station": 45.39129,
+        "legs": [
+          [
+            -7.2,
+            9.81732
+          ],
+          [
+            2.7,
+            9.27394
+          ]
+        ],
+        "break_braces": true
+      },
+      {
+        "station": 50.43476,
+        "legs": [
+          [
+            -5.55,
+            9.70232
+          ],
+          [
+            4.35,
+            9.29756
+          ]
+        ],
+        "break_braces": true
+      },
+      {
+        "station": 55.47824,
+        "legs": [
+          [
+            -3.9,
+            9.82425
+          ],
+          [
+            6.0,
+            9.09334
+          ]
+        ],
+        "break_braces": true
+      },
+      {
+        "station": 60.52172,
+        "legs": [
+          [
+            -2.25,
+            10.08554
+          ],
+          [
+            7.65,
+            8.65227
+          ]
+        ],
+        "break_braces": true
+      },
+      {
+        "station": 65.56519,
+        "legs": [
+          [
+            -1.8,
+            10.23448
+          ],
+          [
+            9.3,
+            7.94124
+          ]
+        ],
+        "break_braces": true
+      },
+      {
+        "station": 73.60867,
+        "legs": [
+          [
+            -1.8,
+            10.10001
+          ],
+          [
+            1.8,
+            9.49799
+          ]
+        ],
+        "break_braces": true
+      },
+      {
+        "station": 76.65214,
+        "depth": 9.95561,
+        "break_braces": true
+      },
+      {
+        "station": 80.69562,
+        "depth": 9.61557,
+        "break_braces": false
+      },
+      {
+        "station": 84.7391,
+        "depth": 9.21352,
+        "break_braces": false
+      },
+      {
+        "station": 87.78257,
+        "legs": [
+          [
+            -1.8,
+            8.83006
+          ],
+          [
+            12.0,
+            4.68849
+          ]
+        ],
+        "break_braces": true
+      },
+      {
+        "station": 90.82605,
+        "legs": [
+          [
+            -7.05,
+            9.27431
+          ],
+          [
+            10.95,
+            4.82827
+          ]
+        ],
+        "break_braces": true
+      },
+      {
+        "station": 100.86953,
+        "depth": 7.65171,
+        "break_braces": true
+      },
+      {
+        "station": 105.913,
+        "depth": 6.95661,
+        "break_braces": false
+      },
+      {
+        "station": 110.95648,
+        "depth": 5.9531,
+        "break_braces": false
+      }
+    ]
+  }
+}

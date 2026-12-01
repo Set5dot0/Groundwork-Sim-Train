@@ -69,6 +69,40 @@ static void interval(TrainDrive *drive, uint64_t *time, int steps, unsigned keys
     }
 }
 
+static void test_paydirt_shortcuts(void)
+{
+    uint64_t time = 500000000;
+    qpc_time = -1;
+    train_has_rider = 0;
+    train_drive_state = (TrainDrive){0};
+    train_drive_tick(time);
+
+    keys_down[0x10] = 0x8000;
+    keys_down[0x75] = 0x8000;
+    keys_down[0x76] = 0x8000;
+    assert(train_ride_button() == 0);
+    interact = 1;
+    assert(train_ride_button() == 1); /* Native E binding still works. */
+    interact = 0;
+    train_drive_tick(time += 1000000);
+    assert(!train_drive_state.automatic);
+
+    keys_down[0x10] = 0; /* Releasing Shift first must stay blocked. */
+    assert(train_ride_button() == 0);
+    train_drive_tick(time += 1000000);
+    assert(!train_drive_state.automatic);
+
+    keys_down[0x75] = 0;
+    keys_down[0x76] = 0;
+    assert(train_ride_button() == 0);
+    train_drive_tick(time += 1000000);
+    keys_down[0x75] = 0x8000;
+    keys_down[0x76] = 0x8000;
+    assert(train_ride_button() == 1);
+    train_drive_tick(time += 1000000);
+    assert(train_drive_state.automatic);
+}
+
 int main(void)
 {
     TrainDrive drive = {0};
@@ -188,6 +222,7 @@ int main(void)
         assert(current < preceding);
         preceding = current;
     }
-    puts("PASS: drive acceleration, reverse, brake, end stops, auto reversal, foreground input, and matching curve pose");
+    test_paydirt_shortcuts();
+    puts("PASS: train motion, boarding, foreground input, and Shift+F6/F7 isolation");
     return 0;
 }

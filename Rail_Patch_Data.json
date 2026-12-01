@@ -1,6 +1,10 @@
 {
   "gameVersion": "0.1.4.8",
-  "previousRailwaySha256": [],
+  "previousRailwaySha256": [
+    "07103d7405c3147ffeb69022629d213817cb9e7845f91dae6c2853f4c1f996b2",
+    "1a9f335bc7977244116f106fed7c16d334b3f0950829334d60a3c0b4db2abc72",
+    "a9fdaed968ed5f41e5cf49745ab72b7da663d23190cc245076f6434a50705e38"
+  ],
   "assets": [
     {
       "assetFile": "Quarry_No_17.glb",
@@ -75,12 +79,12 @@
     {
       "assetFile": "Quarry_Mountain_Bridge_03.glb",
       "assetPath": "models/map/quarry/quarry-mountain-bridge-03.glb",
-      "assetSha256": "e9c0bb0f447e479b97aba839491ea90eb22e9e31b5005f4a91997433e4c021a3"
+      "assetSha256": "05a09b0bab429a7cfbb6d60d8934f07aa321d82d805d3e15f7b90b43c2950842"
     },
     {
       "assetFile": "Quarry_Mountain_Bridge_04.glb",
       "assetPath": "models/map/quarry/quarry-mountain-bridge-04.glb",
-      "assetSha256": "18d3f152151fbfd7d6a5284b0e329f4c8d2eafb11f5d4dc4948443f14886ee6d"
+      "assetSha256": "649f4dea3722947c137290a11a524f61b06f6783973a09069a6ffcaa5b828a2d"
     },
     {
       "assetFile": "Quarry_Perimeter_Track_01.glb",
@@ -175,12 +179,12 @@
     {
       "assetFile": "Quarry_Perimeter_Bridge_06_01.glb",
       "assetPath": "models/map/quarry/quarry-perimeter-bridge-06-01.glb",
-      "assetSha256": "7f89a9205f1321611866877973d9e1eeaeb47eab9f45572efb363bb3f68a09bf"
+      "assetSha256": "d915a607d61ff32b5609ed0ed2fd7bb0c2d19f5a14d74c7ac9fa18a502c974d1"
     },
     {
       "assetFile": "Quarry_Perimeter_Bridge_07_01.glb",
       "assetPath": "models/map/quarry/quarry-perimeter-bridge-07-01.glb",
-      "assetSha256": "872eba8b8cdd40c49483f163ac1126e2845c7aee291379bb723efc878fea3674"
+      "assetSha256": "4ab15dc24fc20476e338e06966c3f36c7fc2aeab0ee2b36899cddf08728464d3"
     },
     {
       "assetFile": "Quarry_Perimeter_Bridge_08_01.glb",
@@ -327,491 +331,465 @@
     "mapSha256": "9978c1cce529f2ea735de74e255706dd542987495e7adb68753d1439b97ee827"
   },
   "diagnostics": {
-    "detectionsRva": 484065288,
-    "framesRva": 484065296,
-    "genericRva": 484065304,
-    "childFramesRva": 484065312,
-    "streamRva": 484065320,
-    "simpleFramesRva": 484065336,
-    "batchRva": 484065344,
-    "collisionsRva": 484066048,
-    "assetRedirectsRva": 484065392,
-    "trackRedirectsRva": 484065400,
-    "modelReadsRva": 484065424,
-    "boardingRequestsRva": 484066184,
-    "boardingsRva": 484066176,
-    "nativeInputFramesRva": 484065856,
-    "cameraFramesRva": 484065952,
-    "soundTelemetryRva": 484065568
+    "detectionsRva": 482738296,
+    "framesRva": 482738304,
+    "genericRva": 482738312,
+    "childFramesRva": 482738320,
+    "streamRva": 482738328,
+    "simpleFramesRva": 482738344,
+    "batchRva": 482738352,
+    "collisionsRva": 482738944,
+    "assetRedirectsRva": 482738400,
+    "trackRedirectsRva": 482738408,
+    "modelReadsRva": 482738192,
+    "boardingRequestsRva": 482739080,
+    "boardingsRva": 482739072,
+    "nativeInputFramesRva": 482738752,
+    "cameraFramesRva": 482738848,
+    "soundTelemetryRva": 482738464
   },
   "variants": [
     {
       "kind": "original",
       "inputSha256": "c16d7b048c2492c731de1aa2f9dfa5c05ec05dbfb58a4da1aab1987f1b050d7c",
       "inputSize": 216959928,
-      "outputSha256": "1a9f335bc7977244116f106fed7c16d334b3f0950829334d60a3c0b4db2abc72",
-      "outputSize": 484045752,
+      "outputSha256": "503d8f56d495aa94a2c572aa826872043c0f5a0bc380684012e71ab15a450cab",
+      "outputSize": 482726328,
+      "insertOffset": 216945152,
       "changes": [
         {
           "offset": 286,
           "before": "0600",
-          "after": "0b00"
+          "after": "0900"
         },
         {
           "offset": 308,
-          "before": "007e7f0900fc6e03",
-          "after": "00c88b09001a4e13"
+          "before": "007e7f09",
+          "after": "00f49809"
+        },
+        {
+          "offset": 312,
+          "before": "00fc6e03",
+          "after": "00cc2c13"
         },
         {
           "offset": 360,
           "before": "00b0ee0c",
-          "after": "0050da1c"
+          "after": "0010c61c"
         },
         {
           "offset": 368,
           "before": "bc2cef0c",
-          "after": "0509da1c"
+          "after": "42bbc61c"
         },
         {
-          "offset": 444,
-          "before": "9ccc4b000052ee0c",
-          "after": "a8cc4b0000bad91c"
-        },
-        {
-          "offset": 672,
-          "before": "9ccc4b00",
-          "after": "a8cc4b00"
+          "offset": 448,
+          "before": "0052ee0c",
+          "after": "0098c51c"
         },
         {
           "offset": 784,
-          "before": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-          "after": "2e67776d617000007c03000000b0ee0c000400000052ee0c000000000000000000000000200000602e677773746174654000000000c0ee0c000200000056ee0c000000000000000000000000400000c02e7261696c000000f8440c0000d0ee0c00460c000058ee0c000000000000000000000000200000602e7261696c726f001817df0f0020fb0c0018df0f009efa0c000000000000000000000000400000402e7261696c727700000400000040da1c0004000000b6d91c000000000000000000000000400000c0"
+          "before": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "after": "2e637074636f6465e075190000b0ee0c007619000052ee0c000000000000000000000000200000602e637074626f6479a8c9bd0f0030080d00cabd0f00c8070d000000000000000000000000400000402e63707464617461080400000000c61c000600000092c51c000000000000000000000000400000c0"
         },
         {
           "offset": 38793848,
           "before": "4889442468",
-          "after": "e954db9e0a"
+          "after": "e9e4bc9e0a"
         },
         {
           "offset": 38856519,
           "before": "4584e4741489ee",
-          "after": "e973e19d0a9090"
+          "after": "e903c39d0a9090"
         },
         {
           "offset": 38857751,
           "before": "4584f674244189e8",
-          "after": "e951de9d0a909090"
+          "after": "e9e1bf9d0a909090"
         },
         {
           "offset": 38858242,
           "before": "418b7d00f7d7",
-          "after": "e915de9d0a90"
+          "after": "e9a5bf9d0a90"
         },
         {
           "offset": 38863686,
           "before": "488b8398000000",
-          "after": "e991c19d0a9090"
+          "after": "e921a39d0a9090"
         },
         {
           "offset": 38885251,
           "before": "80bc24f001000000",
-          "after": "e9326f9d0a909090"
+          "after": "e9c2509d0a909090"
         },
         {
           "offset": 62013413,
           "before": "f30f10b424b0010000",
-          "after": "e995c13c0990909090"
+          "after": "e925a33c0990909090"
         },
         {
           "offset": 62017694,
           "before": "8b842488000000ffc0",
-          "after": "e936b23c0990909090"
-        },
-        {
-          "offset": 63301376,
-          "before": "498b084885c90f85cf220000488b4518488b48104885c94c8ba5e001000049ba6d61696e2d6d61700f8485010000488b4518488b400848c1e104488d148931c9eb1b66666666662e0f1f8400000000004883c1504839ca0f845601000048837c08480b75eb4c8b4408404d8b084d31d14d8b40034931f04d09c875d4",
-          "after": "498b08488b45184c8ba5e00100004885c00f849c010000483b48100f8392010000488b40084885c00f8485010000486bc950e945000000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090"
+          "after": "e9c6933c0990909090"
         },
         {
           "offset": 64508038,
           "before": "41c785c000000000000000",
-          "after": "e919ae1609909090909090"
+          "after": "e9a98f1609909090909090"
         },
         {
           "offset": 64880433,
           "before": "42837c37900b4c8b85d8020000488b95c0020000",
-          "after": "e9e2ce1009909090909090909090909090909090"
-        },
-        {
-          "offset": 66325408,
-          "before": "4d85e47471",
-          "after": "e9a49bfa08"
+          "after": "e972b01009909090909090909090909090909090"
         },
         {
           "offset": 72319168,
           "before": "4157415641554154",
-          "after": "e9e3859f08909090"
+          "after": "e973679f08909090"
         },
         {
           "offset": 72395589,
           "before": "48898d8806000048898dd0040000",
-          "after": "e9b6189e08909090909090909090"
+          "after": "e946fa9d08909090909090909090"
         },
         {
           "offset": 72641716,
           "before": "4883fe120f85f0000000",
-          "after": "e914629a089090909090"
+          "after": "e9a4439a089090909090"
         },
         {
           "offset": 72922836,
           "before": "e833b6e604",
-          "after": "e97d459608"
+          "after": "e90d279608"
         },
         {
           "offset": 76507448,
           "before": "8885df260000",
-          "after": "e9b9955f0890"
-        },
-        {
-          "offset": 77085999,
-          "before": "488b85f034020048898530690400",
-          "after": "e9bc695608909090909090909090"
-        },
-        {
-          "offset": 77087000,
-          "before": "4883bd20f7030021751d488b8d18f7030041b821000000488d1510057405e8d12ba70485c07445",
-          "after": "e96700000090909090909090909090909090909090909090909090909090909090909090909090"
-        },
-        {
-          "offset": 78265071,
-          "before": "41b80400000031d2e8b49f43044885c00f842d0b00004889c6c7004241434b41b81700000031d2e8959f43044885c00f84650b00004889c70f10058a0462050f1100",
-          "after": "4c89f1488b150779440848ff05287944084889152979440848833d19794408017507488915207944084c8d05919f43044c8d0dda319504e815694408e9d00a000090"
-        },
-        {
-          "offset": 78285673,
-          "before": "48837a08000f84d3020000",
-          "after": "e9d9020000909090909090"
-        },
-        {
-          "offset": 78286407,
-          "before": "4885ff0f8424fdffff48c1e704488d04bf31ff48b96d61696e2d6d617049b86e2d6d61702d7632eb0d4883c7504839f80f84f7fcffff49837c3c480b75eb4d8b4c3c404d8b114931ca4d8b49034d31c14d09d175d4",
-          "after": "488b42084839f80f8320fdffff4d85e40f8417fdffff486bf850e936000000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090"
-        },
-        {
-          "offset": 78289692,
-          "before": "48898db8040000488b8560060000",
-          "after": "e9df084408909090909090909090"
-        },
-        {
-          "offset": 78317949,
-          "before": "48837808000f84bd06000041b81600000031d2e81bd142044885c00f84f31600000f1005884661050f110048b9697320656d7074794889480e48c706160000004889460848c7461016000000e987030000",
-          "after": "4c8b4008488b8288000000488b004c3b40100f83f5070000488b42088b481c488b5010890a488b0848c701010000004c8941084889c8c6818d00000002e92cf5ffff909090909090909090909090909090"
+          "after": "e949775f0890"
         },
         {
           "offset": 81528538,
           "before": "e82d666304",
-          "after": "e981f51208"
+          "after": "e911d71208"
         },
         {
           "offset": 93279872,
           "before": "5657534883ec20",
-          "after": "e9bab15f079090"
+          "after": "e97b4d5f079090"
         },
         {
           "offset": 120213564,
           "before": "e8cb1c1502",
-          "after": "e929acc405"
+          "after": "e9b98dc405"
         },
         {
           "offset": 121356747,
           "before": "4c8bb298100000",
-          "after": "e95a42b3059090"
+          "after": "e9ea23b3059090"
         },
         {
           "offset": 121372929,
           "before": "f30f1086b0640000",
-          "after": "e96504b305909090"
+          "after": "e9f5e5b205909090"
+        },
+        {
+          "offset": 123861920,
+          "before": "5541574156",
+          "after": "e9eb4d8d05"
         },
         {
           "offset": 123913779,
           "before": "e8d4a6dc01",
-          "after": "e914368c05"
+          "after": "e9a4178c05"
         },
         {
           "offset": 124816394,
           "before": "e8fde0ce01",
-          "after": "e965707e05"
-        },
-        {
-          "offset": 215664796,
-          "before": "000000000000000000000000",
-          "after": "40b0ee0c92b2ee0c64b3ee0c"
+          "after": "e9f5517e05"
         }
       ],
-      "insertOffset": 216945152,
       "modelParts": [
         {
           "assetIndex": 0,
-          "offsetInPayload": 810896
+          "offsetInPayload": 1673472
         },
         {
           "assetIndex": 1,
-          "offsetInPayload": 7108032
+          "offsetInPayload": 7970608
         },
         {
           "assetIndex": 2,
-          "offsetInPayload": 11993440
+          "offsetInPayload": 12856016
         },
         {
           "assetIndex": 3,
-          "offsetInPayload": 15925248
+          "offsetInPayload": 16787824
         },
         {
           "assetIndex": 4,
-          "offsetInPayload": 17869776
+          "offsetInPayload": 18732352
         },
         {
           "assetIndex": 5,
-          "offsetInPayload": 24136096
+          "offsetInPayload": 24998672
         },
         {
           "assetIndex": 6,
-          "offsetInPayload": 50918752
+          "offsetInPayload": 51781328
         },
         {
           "assetIndex": 7,
-          "offsetInPayload": 68189280
+          "offsetInPayload": 69051856
         },
         {
           "assetIndex": 8,
-          "offsetInPayload": 73151152
+          "offsetInPayload": 74013728
         },
         {
           "assetIndex": 9,
-          "offsetInPayload": 78403632
+          "offsetInPayload": 79266208
         },
         {
           "assetIndex": 10,
-          "offsetInPayload": 89970496
+          "offsetInPayload": 90833072
         },
         {
           "assetIndex": 11,
-          "offsetInPayload": 94796336
+          "offsetInPayload": 95658912
         },
         {
           "assetIndex": 12,
-          "offsetInPayload": 99013328
+          "offsetInPayload": 99875904
         },
         {
           "assetIndex": 13,
-          "offsetInPayload": 104118352
+          "offsetInPayload": 104980928
         },
         {
           "assetIndex": 14,
-          "offsetInPayload": 109303312
+          "offsetInPayload": 110165888
         },
         {
           "assetIndex": 15,
-          "offsetInPayload": 111571824
+          "offsetInPayload": 112427344
         },
         {
           "assetIndex": 16,
-          "offsetInPayload": 124556352
+          "offsetInPayload": 123634944
         },
         {
           "assetIndex": 17,
-          "offsetInPayload": 129839104
+          "offsetInPayload": 128917696
         },
         {
           "assetIndex": 18,
-          "offsetInPayload": 135008512
+          "offsetInPayload": 134087104
         },
         {
           "assetIndex": 19,
-          "offsetInPayload": 139537744
+          "offsetInPayload": 138616336
         },
         {
           "assetIndex": 20,
-          "offsetInPayload": 145097200
+          "offsetInPayload": 144175792
         },
         {
           "assetIndex": 21,
-          "offsetInPayload": 150409792
+          "offsetInPayload": 149488384
         },
         {
           "assetIndex": 22,
-          "offsetInPayload": 155968176
+          "offsetInPayload": 155046768
         },
         {
           "assetIndex": 23,
-          "offsetInPayload": 161465888
+          "offsetInPayload": 160544480
         },
         {
           "assetIndex": 24,
-          "offsetInPayload": 166273888
+          "offsetInPayload": 165352480
         },
         {
           "assetIndex": 25,
-          "offsetInPayload": 171297584
+          "offsetInPayload": 170376176
         },
         {
           "assetIndex": 26,
-          "offsetInPayload": 175156176
+          "offsetInPayload": 174234768
         },
         {
           "assetIndex": 27,
-          "offsetInPayload": 179203088
+          "offsetInPayload": 178281680
         },
         {
           "assetIndex": 28,
-          "offsetInPayload": 183609536
+          "offsetInPayload": 182688128
         },
         {
           "assetIndex": 29,
-          "offsetInPayload": 188149968
+          "offsetInPayload": 187228560
         },
         {
           "assetIndex": 30,
-          "offsetInPayload": 191798112
+          "offsetInPayload": 190876704
         },
         {
           "assetIndex": 31,
-          "offsetInPayload": 199946832
+          "offsetInPayload": 199025424
         },
         {
           "assetIndex": 32,
-          "offsetInPayload": 202567440
+          "offsetInPayload": 201646032
         },
         {
           "assetIndex": 33,
-          "offsetInPayload": 204866064
+          "offsetInPayload": 203944656
         },
         {
           "assetIndex": 34,
-          "offsetInPayload": 213679488
+          "offsetInPayload": 212758080
         },
         {
           "assetIndex": 35,
-          "offsetInPayload": 221900208
+          "offsetInPayload": 220872816
         },
         {
           "assetIndex": 36,
-          "offsetInPayload": 226906032
+          "offsetInPayload": 225586096
         },
         {
           "assetIndex": 37,
-          "offsetInPayload": 237966928
+          "offsetInPayload": 236646992
         },
         {
           "assetIndex": 38,
-          "offsetInPayload": 242837872
+          "offsetInPayload": 241517936
         },
         {
           "assetIndex": 39,
-          "offsetInPayload": 243117520
+          "offsetInPayload": 241797584
         },
         {
           "assetIndex": 40,
-          "offsetInPayload": 243384288
+          "offsetInPayload": 242064352
         },
         {
           "assetIndex": 41,
-          "offsetInPayload": 247935488
+          "offsetInPayload": 246615552
         },
         {
           "assetIndex": 42,
-          "offsetInPayload": 251892336
+          "offsetInPayload": 250572400
         },
         {
           "assetIndex": 43,
-          "offsetInPayload": 254848336
+          "offsetInPayload": 253528400
         },
         {
           "assetIndex": 44,
-          "offsetInPayload": 255816848
+          "offsetInPayload": 254496912
         },
         {
           "assetIndex": 45,
-          "offsetInPayload": 261107616
+          "offsetInPayload": 259787680
         },
         {
           "assetIndex": 46,
-          "offsetInPayload": 261639008
+          "offsetInPayload": 260319072
         },
         {
           "assetIndex": 47,
-          "offsetInPayload": 262170416
+          "offsetInPayload": 260850480
         },
         {
           "assetIndex": 48,
-          "offsetInPayload": 262701824
+          "offsetInPayload": 261381888
         },
         {
           "assetIndex": 49,
-          "offsetInPayload": 262739392
+          "offsetInPayload": 261419456
         },
         {
           "assetIndex": 50,
-          "offsetInPayload": 262763040
+          "offsetInPayload": 261443104
         },
         {
           "assetIndex": 51,
-          "offsetInPayload": 262770800
+          "offsetInPayload": 261450864
         },
         {
           "assetIndex": 52,
-          "offsetInPayload": 262808384
+          "offsetInPayload": 261488448
         },
         {
           "assetIndex": 53,
-          "offsetInPayload": 262832032
+          "offsetInPayload": 261512096
         },
         {
           "assetIndex": 54,
-          "offsetInPayload": 262839792
+          "offsetInPayload": 261519856
         },
         {
           "assetIndex": 55,
-          "offsetInPayload": 263303168
+          "offsetInPayload": 261983232
         },
         {
           "assetIndex": 56,
-          "offsetInPayload": 263766544
+          "offsetInPayload": 262446608
         },
         {
           "assetIndex": 57,
-          "offsetInPayload": 264253472
+          "offsetInPayload": 262933536
         },
         {
           "assetIndex": 58,
-          "offsetInPayload": 264740400
+          "offsetInPayload": 263420464
         },
         {
           "assetIndex": 59,
-          "offsetInPayload": 265227328
+          "offsetInPayload": 263907392
         },
         {
           "assetIndex": 60,
-          "offsetInPayload": 265714256
+          "offsetInPayload": 264394320
         },
         {
           "assetIndex": 61,
-          "offsetInPayload": 266201184
+          "offsetInPayload": 264881248
         },
         {
           "assetIndex": 62,
-          "offsetInPayload": 266688112
+          "offsetInPayload": 265368176
         }
       ],
       "appendFile": "Rail_Patch_Tail_original.bin",
-      "appendSha256": "1d39c2f3ac81dd9d8838b7a2e66577c806851270e4f8b945ae3ac8045963d503"
+      "appendSha256": "e4d435e271c25cb93916fedf8e9e4b84ac652b0a8984c501475ad3f923d52cad",
+      "diagnostics": {
+        "detectionsRva": 482738296,
+        "framesRva": 482738304,
+        "genericRva": 482738312,
+        "childFramesRva": 482738320,
+        "streamRva": 482738328,
+        "simpleFramesRva": 482738344,
+        "batchRva": 482738352,
+        "collisionsRva": 482738944,
+        "assetRedirectsRva": 482738400,
+        "trackRedirectsRva": 482738408,
+        "modelReadsRva": 482738192,
+        "boardingRequestsRva": 482739080,
+        "boardingsRva": 482739072,
+        "nativeInputFramesRva": 482738752,
+        "cameraFramesRva": 482738848,
+        "soundTelemetryRva": 482738464
+      }
     },
     {
       "kind": "menu-selector",
       "inputSha256": "ed4c446a5f5f693cf8eee1de0b8922fa73d0b1a2a235ea565a9927bbffc7f9d7",
       "inputSize": 216961464,
-      "outputSha256": "1a9f335bc7977244116f106fed7c16d334b3f0950829334d60a3c0b4db2abc72",
-      "outputSize": 484045752,
+      "outputSha256": "8046c79077a89dfc9799493a9a292411ad195145c09f42c793194b3b1e30610a",
+      "outputSize": 482727864,
+      "insertOffset": 216946688,
       "changes": [
         {
           "offset": 286,
@@ -821,401 +799,423 @@
         {
           "offset": 308,
           "before": "00827f09",
-          "after": "00c88b09"
+          "after": "00f89809"
         },
         {
           "offset": 312,
           "before": "00fe6e03",
-          "after": "001a4e13"
+          "after": "00ce2c13"
         },
         {
           "offset": 360,
           "before": "00d0ee0c",
-          "after": "0050da1c"
+          "after": "0030c61c"
         },
         {
           "offset": 368,
           "before": "c249ef0c",
-          "after": "0509da1c"
+          "after": "a7e8c51c"
         },
         {
           "offset": 448,
           "before": "0058ee0c",
-          "after": "00bad91c"
+          "after": "009ec51c"
         },
         {
           "offset": 864,
           "before": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-          "after": "2e7261696c000000f8440c0000d0ee0c00460c000058ee0c000000000000000000000000200000602e7261696c726f001817df0f0020fb0c0018df0f009efa0c000000000000000000000000400000402e7261696c727700000400000040da1c0004000000b6d91c000000000000000000000000400000c0"
+          "after": "2e637074636f6465e075190000d0ee0c007619000058ee0c000000000000000000000000200000602e637074626f6479a8c9bd0f0050080d00cabd0f00ce070d000000000000000000000000400000402e63707464617461080400000020c61c000600000098c51c000000000000000000000000400000c0"
         },
         {
           "offset": 38793848,
           "before": "4889442468",
-          "after": "e954db9e0a"
+          "after": "e9e4dc9e0a"
         },
         {
           "offset": 38856519,
           "before": "4584e4741489ee",
-          "after": "e973e19d0a9090"
+          "after": "e903e39d0a9090"
         },
         {
           "offset": 38857751,
           "before": "4584f674244189e8",
-          "after": "e951de9d0a909090"
+          "after": "e9e1df9d0a909090"
         },
         {
           "offset": 38858242,
           "before": "418b7d00f7d7",
-          "after": "e915de9d0a90"
+          "after": "e9a5df9d0a90"
         },
         {
           "offset": 38863686,
           "before": "488b8398000000",
-          "after": "e991c19d0a9090"
+          "after": "e921c39d0a9090"
         },
         {
           "offset": 38885251,
           "before": "80bc24f001000000",
-          "after": "e9326f9d0a909090"
+          "after": "e9c2709d0a909090"
         },
         {
           "offset": 62013413,
           "before": "f30f10b424b0010000",
-          "after": "e995c13c0990909090"
+          "after": "e925c33c0990909090"
         },
         {
           "offset": 62017694,
           "before": "8b842488000000ffc0",
-          "after": "e936b23c0990909090"
+          "after": "e9c6b33c0990909090"
         },
         {
           "offset": 64508038,
           "before": "41c785c000000000000000",
-          "after": "e919ae1609909090909090"
+          "after": "e9a9af1609909090909090"
         },
         {
           "offset": 64880433,
           "before": "42837c37900b4c8b85d8020000488b95c0020000",
-          "after": "e9e2ce1009909090909090909090909090909090"
+          "after": "e972d01009909090909090909090909090909090"
         },
         {
           "offset": 72319168,
           "before": "4157415641554154",
-          "after": "e9e3859f08909090"
+          "after": "e973879f08909090"
         },
         {
           "offset": 72395589,
           "before": "48898d8806000048898dd0040000",
-          "after": "e9b6189e08909090909090909090"
+          "after": "e9461a9e08909090909090909090"
         },
         {
           "offset": 72641716,
           "before": "4883fe120f85f0000000",
-          "after": "e914629a089090909090"
+          "after": "e9a4639a089090909090"
         },
         {
           "offset": 72922836,
           "before": "e833b6e604",
-          "after": "e97d459608"
+          "after": "e90d479608"
         },
         {
           "offset": 76507448,
           "before": "8885df260000",
-          "after": "e9b9955f0890"
+          "after": "e949975f0890"
         },
         {
           "offset": 81528538,
           "before": "e82d666304",
-          "after": "e981f51208"
+          "after": "e911f71208"
         },
         {
           "offset": 93279872,
           "before": "5657534883ec20",
-          "after": "e9bab15f079090"
+          "after": "e97b6d5f079090"
         },
         {
           "offset": 120213564,
           "before": "e8cb1c1502",
-          "after": "e929acc405"
+          "after": "e9b9adc405"
         },
         {
           "offset": 121356747,
           "before": "4c8bb298100000",
-          "after": "e95a42b3059090"
+          "after": "e9ea43b3059090"
         },
         {
           "offset": 121372929,
           "before": "f30f1086b0640000",
-          "after": "e96504b305909090"
+          "after": "e9f505b305909090"
+        },
+        {
+          "offset": 123861920,
+          "before": "5541574156",
+          "after": "e9eb6d8d05"
         },
         {
           "offset": 123913779,
           "before": "e8d4a6dc01",
-          "after": "e914368c05"
+          "after": "e9a4378c05"
         },
         {
           "offset": 124816394,
           "before": "e8fde0ce01",
-          "after": "e965707e05"
+          "after": "e9f5717e05"
         }
       ],
-      "insertOffset": 216946688,
       "modelParts": [
         {
           "assetIndex": 0,
-          "offsetInPayload": 809360
+          "offsetInPayload": 1673472
         },
         {
           "assetIndex": 1,
-          "offsetInPayload": 7106496
+          "offsetInPayload": 7970608
         },
         {
           "assetIndex": 2,
-          "offsetInPayload": 11991904
+          "offsetInPayload": 12856016
         },
         {
           "assetIndex": 3,
-          "offsetInPayload": 15923712
+          "offsetInPayload": 16787824
         },
         {
           "assetIndex": 4,
-          "offsetInPayload": 17868240
+          "offsetInPayload": 18732352
         },
         {
           "assetIndex": 5,
-          "offsetInPayload": 24134560
+          "offsetInPayload": 24998672
         },
         {
           "assetIndex": 6,
-          "offsetInPayload": 50917216
+          "offsetInPayload": 51781328
         },
         {
           "assetIndex": 7,
-          "offsetInPayload": 68187744
+          "offsetInPayload": 69051856
         },
         {
           "assetIndex": 8,
-          "offsetInPayload": 73149616
+          "offsetInPayload": 74013728
         },
         {
           "assetIndex": 9,
-          "offsetInPayload": 78402096
+          "offsetInPayload": 79266208
         },
         {
           "assetIndex": 10,
-          "offsetInPayload": 89968960
+          "offsetInPayload": 90833072
         },
         {
           "assetIndex": 11,
-          "offsetInPayload": 94794800
+          "offsetInPayload": 95658912
         },
         {
           "assetIndex": 12,
-          "offsetInPayload": 99011792
+          "offsetInPayload": 99875904
         },
         {
           "assetIndex": 13,
-          "offsetInPayload": 104116816
+          "offsetInPayload": 104980928
         },
         {
           "assetIndex": 14,
-          "offsetInPayload": 109301776
+          "offsetInPayload": 110165888
         },
         {
           "assetIndex": 15,
-          "offsetInPayload": 111570288
+          "offsetInPayload": 112427344
         },
         {
           "assetIndex": 16,
-          "offsetInPayload": 124554816
+          "offsetInPayload": 123634944
         },
         {
           "assetIndex": 17,
-          "offsetInPayload": 129837568
+          "offsetInPayload": 128917696
         },
         {
           "assetIndex": 18,
-          "offsetInPayload": 135006976
+          "offsetInPayload": 134087104
         },
         {
           "assetIndex": 19,
-          "offsetInPayload": 139536208
+          "offsetInPayload": 138616336
         },
         {
           "assetIndex": 20,
-          "offsetInPayload": 145095664
+          "offsetInPayload": 144175792
         },
         {
           "assetIndex": 21,
-          "offsetInPayload": 150408256
+          "offsetInPayload": 149488384
         },
         {
           "assetIndex": 22,
-          "offsetInPayload": 155966640
+          "offsetInPayload": 155046768
         },
         {
           "assetIndex": 23,
-          "offsetInPayload": 161464352
+          "offsetInPayload": 160544480
         },
         {
           "assetIndex": 24,
-          "offsetInPayload": 166272352
+          "offsetInPayload": 165352480
         },
         {
           "assetIndex": 25,
-          "offsetInPayload": 171296048
+          "offsetInPayload": 170376176
         },
         {
           "assetIndex": 26,
-          "offsetInPayload": 175154640
+          "offsetInPayload": 174234768
         },
         {
           "assetIndex": 27,
-          "offsetInPayload": 179201552
+          "offsetInPayload": 178281680
         },
         {
           "assetIndex": 28,
-          "offsetInPayload": 183608000
+          "offsetInPayload": 182688128
         },
         {
           "assetIndex": 29,
-          "offsetInPayload": 188148432
+          "offsetInPayload": 187228560
         },
         {
           "assetIndex": 30,
-          "offsetInPayload": 191796576
+          "offsetInPayload": 190876704
         },
         {
           "assetIndex": 31,
-          "offsetInPayload": 199945296
+          "offsetInPayload": 199025424
         },
         {
           "assetIndex": 32,
-          "offsetInPayload": 202565904
+          "offsetInPayload": 201646032
         },
         {
           "assetIndex": 33,
-          "offsetInPayload": 204864528
+          "offsetInPayload": 203944656
         },
         {
           "assetIndex": 34,
-          "offsetInPayload": 213677952
+          "offsetInPayload": 212758080
         },
         {
           "assetIndex": 35,
-          "offsetInPayload": 221898672
+          "offsetInPayload": 220872816
         },
         {
           "assetIndex": 36,
-          "offsetInPayload": 226904496
+          "offsetInPayload": 225586096
         },
         {
           "assetIndex": 37,
-          "offsetInPayload": 237965392
+          "offsetInPayload": 236646992
         },
         {
           "assetIndex": 38,
-          "offsetInPayload": 242836336
+          "offsetInPayload": 241517936
         },
         {
           "assetIndex": 39,
-          "offsetInPayload": 243115984
+          "offsetInPayload": 241797584
         },
         {
           "assetIndex": 40,
-          "offsetInPayload": 243382752
+          "offsetInPayload": 242064352
         },
         {
           "assetIndex": 41,
-          "offsetInPayload": 247933952
+          "offsetInPayload": 246615552
         },
         {
           "assetIndex": 42,
-          "offsetInPayload": 251890800
+          "offsetInPayload": 250572400
         },
         {
           "assetIndex": 43,
-          "offsetInPayload": 254846800
+          "offsetInPayload": 253528400
         },
         {
           "assetIndex": 44,
-          "offsetInPayload": 255815312
+          "offsetInPayload": 254496912
         },
         {
           "assetIndex": 45,
-          "offsetInPayload": 261106080
+          "offsetInPayload": 259787680
         },
         {
           "assetIndex": 46,
-          "offsetInPayload": 261637472
+          "offsetInPayload": 260319072
         },
         {
           "assetIndex": 47,
-          "offsetInPayload": 262168880
+          "offsetInPayload": 260850480
         },
         {
           "assetIndex": 48,
-          "offsetInPayload": 262700288
+          "offsetInPayload": 261381888
         },
         {
           "assetIndex": 49,
-          "offsetInPayload": 262737856
+          "offsetInPayload": 261419456
         },
         {
           "assetIndex": 50,
-          "offsetInPayload": 262761504
+          "offsetInPayload": 261443104
         },
         {
           "assetIndex": 51,
-          "offsetInPayload": 262769264
+          "offsetInPayload": 261450864
         },
         {
           "assetIndex": 52,
-          "offsetInPayload": 262806848
+          "offsetInPayload": 261488448
         },
         {
           "assetIndex": 53,
-          "offsetInPayload": 262830496
+          "offsetInPayload": 261512096
         },
         {
           "assetIndex": 54,
-          "offsetInPayload": 262838256
+          "offsetInPayload": 261519856
         },
         {
           "assetIndex": 55,
-          "offsetInPayload": 263301632
+          "offsetInPayload": 261983232
         },
         {
           "assetIndex": 56,
-          "offsetInPayload": 263765008
+          "offsetInPayload": 262446608
         },
         {
           "assetIndex": 57,
-          "offsetInPayload": 264251936
+          "offsetInPayload": 262933536
         },
         {
           "assetIndex": 58,
-          "offsetInPayload": 264738864
+          "offsetInPayload": 263420464
         },
         {
           "assetIndex": 59,
-          "offsetInPayload": 265225792
+          "offsetInPayload": 263907392
         },
         {
           "assetIndex": 60,
-          "offsetInPayload": 265712720
+          "offsetInPayload": 264394320
         },
         {
           "assetIndex": 61,
-          "offsetInPayload": 266199648
+          "offsetInPayload": 264881248
         },
         {
           "assetIndex": 62,
-          "offsetInPayload": 266686576
+          "offsetInPayload": 265368176
         }
       ],
       "appendFile": "Rail_Patch_Tail_menu-selector.bin",
-      "appendSha256": "a2d5e5a40103822e35a73b8acc9af9750661870127e18af4a73db9db256f74e4"
+      "appendSha256": "4ec3ce002cea1b95b92f603c420187dec8be83f4f9d447fb93c2b08a0376340c",
+      "diagnostics": {
+        "detectionsRva": 482746488,
+        "framesRva": 482746496,
+        "genericRva": 482746504,
+        "childFramesRva": 482746512,
+        "streamRva": 482746520,
+        "simpleFramesRva": 482746536,
+        "batchRva": 482746544,
+        "collisionsRva": 482747136,
+        "assetRedirectsRva": 482746592,
+        "trackRedirectsRva": 482746600,
+        "modelReadsRva": 482746384,
+        "boardingRequestsRva": 482747272,
+        "boardingsRva": 482747264,
+        "nativeInputFramesRva": 482746944,
+        "cameraFramesRva": 482747040,
+        "soundTelemetryRva": 482746656
+      }
     }
   ]
 }

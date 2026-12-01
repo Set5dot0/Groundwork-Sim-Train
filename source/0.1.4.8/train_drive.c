@@ -31,6 +31,8 @@ extern int train_read_vehicle_controls(uint64_t, float *, float *, float *, unsi
 extern unsigned train_read_interact(uint64_t) HIDDEN;
 extern uint64_t train_clock(void) HIDDEN;
 static unsigned last_park_press;
+static uint8_t train_auto_blocked;
+static uint8_t train_ride_blocked;
 
 enum TrainKeys {
     TRAIN_FORWARD = 1,
@@ -181,10 +183,26 @@ static unsigned key_down(int key)
     return (rail_async_key(key) & 0x8000) != 0;
 }
 
+/* Paydirt uses Shift+F6 and Shift+F7. Once a chord is seen, keep
+ * suppressing the train shortcut until its function key is released. */
+static unsigned unshifted_key_down(int key, uint8_t *blocked)
+{
+    if (!key_down(key)) {
+        __atomic_store_n(blocked, 0, __ATOMIC_RELAXED);
+        return 0;
+    }
+    if (key_down(0x10)) {
+        __atomic_store_n(blocked, 1, __ATOMIC_RELAXED);
+        return 0;
+    }
+    return !__atomic_load_n(blocked, __ATOMIC_RELAXED);
+}
+
 unsigned train_ride_button(void)
 {
     if (!game_focused()) return 2;
-    return train_read_interact(train_clock()) || key_down(0x76);
+    unsigned shortcut = unshifted_key_down(0x76, &train_ride_blocked);
+    return train_read_interact(train_clock()) || shortcut;
 }
 
 /* Read only under the drive lock. Input freshness uses the simulation's
@@ -221,7 +239,7 @@ MSABI uint32_t train_drive_tick(uint64_t now)
             keys = key_down(0x68) * TRAIN_FORWARD
                  | key_down(0x62) * TRAIN_REVERSE
                  | key_down(0x65) * TRAIN_BRAKE
-                 | key_down(0x75) * TRAIN_AUTO_TOGGLE;
+                 | unshifted_key_down(0x75, &train_auto_blocked) * TRAIN_AUTO_TOGGLE;
             uint64_t rider_tick = __atomic_load_n(&train_rider_last_active, __ATOMIC_ACQUIRE);
             if (rider_tick && now >= rider_tick && now-rider_tick <= 2500000 &&
                 __atomic_load_n(&train_has_rider, __ATOMIC_ACQUIRE)) {

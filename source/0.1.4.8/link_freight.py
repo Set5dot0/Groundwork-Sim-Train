@@ -117,7 +117,7 @@ SECTIONS {{
              'main_map_identity.S', 'train_caboose_material.S',
              'train_freight.c',
              'train_input.c','train_input.S','train_camera.c','train_camera.S','train_sound.c',
-             'train_collision.c','train_collision.S','train_caboose.c','train_ride.c','train_asset.S','train_reader.S']
+             'train_collision.c','train_collision.S','train_track.c','train_track.S','train_caboose.c','train_ride.c','train_asset.S','train_reader.S']
     objects = []
     for name in names:
         path = source / name

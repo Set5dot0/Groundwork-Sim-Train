@@ -45,7 +45,9 @@
     "main_map_tree_simulation_profile_return": 5450240735,
     "main_map_tree_physics_profile_return": 5488925761,
     "main_map_tree_reconcile_profile_return": 5493528591,
-    "train_caboose_material_return": 5433220241
+    "train_caboose_material_return": 5433220241,
+    "train_native_collect_track_parts_resume": 5492574117,
+    "train_native_reserve_track_parts": 5527536160
   },
   "hooks": [
     {
@@ -157,6 +159,11 @@
       "symbol": "train_caboose_material",
       "address": 5433220230,
       "original": "41c785c000000000000000"
+    },
+    {
+      "symbol": "train_collect_track_parts",
+      "address": 5492574112,
+      "original": "5541574156"
     }
   ]
 }

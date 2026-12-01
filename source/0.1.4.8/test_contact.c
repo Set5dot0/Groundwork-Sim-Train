@@ -34,6 +34,9 @@ static float last_ride_y;
 static float last_ride_z;
 static int ride_clears;
 static int is_riding;
+static const void *ride_owner;
+
+int train_ride_is_owner(const void *sim) { return is_riding && sim == ride_owner; }
 
 /* The PE integration test covers the native input frame at this entry. */
 void train_input_capture_gate(void) {}
@@ -226,9 +229,21 @@ static void integration_cases(void)
     assert(test_begin(&sim,input) == input[0x1098 / sizeof(uint64_t)]);
     sim.position.x = 0;
     is_riding = 1;
+    ride_owner = &sim;
     assert(test_end(&sim) == 23.0f);
     assert(sim.position.x == 0 && train_collision_hits == 1);
 
+    /* Move the consist after a render pause and a missing start callback. */
+    int before_clears = ride_clears;
+    train_published_phase = 300;
+    now += 6000000;
+    assert(test_end(&sim) == 23.0f);
+    assert(ride_clears == before_clears);
+    assert(test_begin(&sim,input) == input[0x1098 / sizeof(uint64_t)]);
+    assert(train_rider_last_active == now);
+    assert(test_end(&sim) == 23.0f);
+    assert(ride_clears == before_clears && train_rider_last_active == now);
+    train_published_phase = 0;
     is_riding = 0;
     now += 2500001;
     sim.position.x = -5;
@@ -251,5 +266,5 @@ int main(void)
     consist_cases();
     curve_and_end_cases();
     integration_cases();
-    puts("PASS: all five walking hitboxes, coupler overlap, moving and rotated bodies, vertical clearance, stale/inactive scope, rider skip, and native instruction replay.");
+    puts("PASS: all five walking hitboxes, coupler overlap, moving and rotated bodies, vertical clearance, stale/inactive scope, mounted render-gap recovery, and native instruction replay.");
 }

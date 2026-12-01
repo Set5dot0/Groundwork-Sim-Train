@@ -68,6 +68,7 @@ extern uint64_t train_clock(void) HIDDEN;
 extern void train_get_car_pose(uint32_t phase, unsigned car, RailPose *out) HIDDEN;
 extern int train_ride_player(void *simulation, const float pose[5], int active) HIDDEN;
 extern int train_ride_player_with_button(void *simulation, const float pose[5], int active, unsigned button) HIDDEN;
+extern int train_ride_is_owner(const void *simulation) HIDDEN;
 extern unsigned train_ride_button(void) HIDDEN;
 
 static RailContactState contact_state;
@@ -308,7 +309,8 @@ HIDDEN void train_contact_begin(void *sim)
         return;
     contact_state.captured = 0;
     uint64_t now = train_clock();
-    if (!train_is_active(now)) {
+    int mounted = train_ride_is_owner(sim);
+    if (!mounted && !train_is_active(now)) {
         contact_state.have_previous_pose = 0;
         contact_state.caboose = (CabooseWalker){0};
         train_ride_player(sim, 0, 0);
@@ -317,11 +319,14 @@ HIDDEN void train_contact_begin(void *sim)
             (contact_state.have_previous_pose && now - contact_state.last_step > MAX_CONTACT_AGE)) {
             contact_state.have_previous_pose = 0;
             contact_state.caboose = (CabooseWalker){0};
-            train_ride_player(sim, 0, 0);
+            if (!mounted)
+                train_ride_player(sim, 0, 0);
         }
         contact_state.simulation = sim;
         contact_state.before = *(FootPosition *)((uint8_t *)sim + FOOT_POSITION);
         contact_state.captured = 1;
+        if (mounted)
+            __atomic_store_n(&train_rider_last_active, now, __ATOMIC_RELEASE);
     } else {
         /* A stock vehicle's E press must not become a caboose boarding
            request when the player next becomes on foot. */
@@ -335,11 +340,13 @@ HIDDEN void train_contact_end(void *sim)
     if (__atomic_exchange_n(&contact_lock, 1, __ATOMIC_ACQUIRE))
         return;
     uint64_t now = train_clock();
+    int mounted = train_ride_is_owner(sim);
     if (contact_state.simulation != sim || !contact_state.captured ||
-        ((uint8_t *)sim)[ON_FOOT] != 1 || !train_is_active(now)) {
+        ((uint8_t *)sim)[ON_FOOT] != 1 || (!mounted && !train_is_active(now))) {
         contact_state.have_previous_pose = 0;
         contact_state.caboose = (CabooseWalker){0};
-        train_ride_player(sim, 0, 0);
+        if (!mounted || ((uint8_t *)sim)[ON_FOOT] != 1)
+            train_ride_player(sim, 0, 0);
         goto unlock;
     }
     contact_state.captured = 0;

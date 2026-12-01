@@ -10,7 +10,6 @@ extern MSABI uint32_t train_drive_tick(uint64_t) HIDDEN;
 extern void train_get_pose(uint32_t,RailPose*) HIDDEN;
 extern int train_ride_camera_state(void*,uint32_t*,float*) HIDDEN;
 extern const float train_samples[129][4] HIDDEN;
-extern uint64_t train_last_active HIDDEN;
 extern uint32_t train_has_rider HIDDEN;
 extern uint32_t train_published_phase HIDDEN;
 
@@ -42,9 +41,7 @@ void train_camera_begin(void *simulation,const float native_anchor[3])
     frame.valid=0;
     for (int i = 0; i < 3; ++i) frame.native_anchor[i] = native_anchor[i];
     uint64_t now=train_clock();
-    uint64_t seen=__atomic_load_n(&train_last_active,__ATOMIC_ACQUIRE);
-    if(!seen||now<seen||now-seen>3000000||
-       !train_ride_camera_state(simulation,&frame.reference_phase,&frame.base_y)) {
+    if(!train_ride_camera_state(simulation,&frame.reference_phase,&frame.base_y)) {
         __atomic_store_n(&train_camera_frame_time,0,__ATOMIC_RELEASE);
         return;
     }

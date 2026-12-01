@@ -7,6 +7,8 @@
 uint32_t train_has_rider;
 uint64_t train_rider_last_active;
 uint64_t train_last_active;
+static const void *rider_owner;
+int train_ride_is_owner(const void *sim) {return train_has_rider && sim==rider_owner;}
 static uint64_t now=10000000,tick;
 static int focus=1;
 static unsigned foreground_queries;
@@ -40,15 +42,18 @@ int main(void){
  key(75);capture(a);assert(train_read_interact(now)==1);assert(!train_read_interact(now));
  train_native_input_capture(a,frame);assert(!train_read_interact(now));capture(a);assert(!train_read_interact(now));
  neutral(a);key(75);capture(a);now+=3000001;neutral(a);assert(!train_read_interact(now));
- train_has_rider=1;unsigned char keys[]={15,16,17,20};float vals[]={.35f,.4f,.2f};unsigned char aks[]={15,16,17};
+ rider_owner=a;train_has_rider=1;unsigned char keys[]={15,16,17,20};float vals[]={.35f,.4f,.2f};unsigned char aks[]={15,16,17};
  memset(frame,0,sizeof frame);set(0x1080,held,keys,4);unsigned char pk=20;set(0x1098,pressed,&pk,1);map(aks,vals,3);capture(a);
  assert(train_read_vehicle_controls(now,&t,&r,&s,&parks)&&t==.35f&&r==.4f&&s==.2f&&parks==1);
  assert(train_input_use_vehicle_context(a));assert(!train_input_use_vehicle_context(b));
  capture(a);assert(train_read_vehicle_controls(now,&t,&r,&s,&parks)&&parks==1);
  neutral(a);key(20);capture(a);assert(train_read_vehicle_controls(now,&t,&r,&s,&parks)&&parks==2);
+ now += 45000000;neutral(a);key(15);capture(a);
+ assert(train_input_use_vehicle_context(a)&&train_read_vehicle_controls(now,&t,&r,&s,&parks)&&t==1);
+ train_last_active=now;
  neutral(a);key(75);capture(a);focus=0;assert(!train_read_interact(now));focus=1;neutral(a);assert(!train_read_interact(now));
  neutral(a);key(75);capture(a);neutral(b);assert(!train_read_interact(now));
- train_has_rider=0;neutral(b);key(20);capture(b);train_has_rider=1;assert(train_read_vehicle_controls(now,&t,&r,&s,&parks)&&parks==2);
+ train_has_rider=0;neutral(b);key(20);capture(b);rider_owner=b;train_has_rider=1;assert(train_read_vehicle_controls(now,&t,&r,&s,&parks)&&parks==2);
  /* Empty native trees can retain a nonzero dangling sentinel; length0 avoids it. */
  neutral(b);Tree empty={(uintptr_t)0x538074608,0,0};memcpy(frame+0x1098,&empty,24);capture(b);
  /* Positive analog0.0 is authoritative even when a pedal has a held bit. */

@@ -1,6 +1,14 @@
-GROUNDWORK RAILWAY SHUTTLE v0.2.7
+GROUNDWORK RAILWAY SHUTTLE v0.2.10
 Created by SetAName
 Groundwork Simulator 0.1.4.8 for Windows x64
+
+Road clearance improves at West Road and South Meadows on Mountain Railway,
+and at West Highline and West Slope on the Perimeter maps. The visible
+supports and their hitboxes move together. Existing saves use the update.
+
+On 0.1.4.8, the locomotive cab stays attached when train rendering pauses.
+Rails, bridge decks, side structure and supports use the game collision system.
+Existing Railway maps and saves can load with the update.
 
 DRIVING ON MAIN MAP v2
 
@@ -29,7 +37,9 @@ four cars' wheelsets follow the distance traveled. Steam follows the exhaust
 events in the same runtime packet as the optional sound companion.
 
 The new terrain starts with a new save. Continue prior saves on their own
-map entries. Use -Route Graded, -Route Perimeter, -Route Mountain or
+map entries. The installer supports both surveyed stock MAIN MAP v2
+revisions, including the update with the dealer attachment pickup pads.
+Use -Route Graded, -Route Perimeter, -Route Mountain or
 -Route Circle with Install_Main_Railway_Map.cmd to reinstall those maps.
 
 WALKING INSIDE THE CABOOSE

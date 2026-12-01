@@ -83,7 +83,7 @@ void train_sound_camera(const float world[16], float target_height, int mounted)
     uint32_t speed_and_flags = sample >> 32;
     int loop = (phase & TRAIN_ROUTE_MASK) != 0;
     unsigned flags = 0;
-    if (seen && now >= seen && now - seen <= 3000000 && __builtin_isfinite(target_height) &&
+    if ((mounted || (seen && now >= seen && now - seen <= 3000000)) && __builtin_isfinite(target_height) &&
         __builtin_isfinite(world[12]) && __builtin_isfinite(world[13]) && __builtin_isfinite(world[14])) {
         flags = TRAIN_SOUND_ACTIVE;
         if (mounted) flags |= TRAIN_SOUND_RIDER;

@@ -43,7 +43,7 @@ public static class RailwayCounters {
             $path = $game.MainModule.FileName
             $hash = (Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash.ToLowerInvariant()
             $spec = Find-RailwayPatchSpec $specs $hash -PatchedOnly
-            if ($spec) { [pscustomobject]@{ Game = $game; Spec = $spec } }
+            if ($spec) { [pscustomobject]@{ Game = $game; Spec = $spec; Hash = $hash } }
         }
         catch { continue }
     })
@@ -53,6 +53,8 @@ public static class RailwayCounters {
 
     $game = $running[0].Game
     $diagnostics = $running[0].Spec.diagnostics
+    $activeVariant = $running[0].Spec.variants | Where-Object { $_.outputSha256 -eq $running[0].Hash } | Select-Object -First 1
+    if ($activeVariant -and $activeVariant.diagnostics) { $diagnostics = $activeVariant.diagnostics }
     $base = $game.MainModule.BaseAddress.ToInt64()
     if ($diagnostics.framesRva) {
         $start = [RailwayCounters]::Read($game.Id, ($base + [long]$diagnostics.framesRva))

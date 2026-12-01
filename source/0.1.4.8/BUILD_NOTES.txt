@@ -27,3 +27,13 @@ The generated game executable, linked objects and fixtures are local
 test products. Install the release from the extracted ZIP using its CMD
 launchers. The MAIN MAP v2 map-delta installer checks the exact map archive
 and project hashes before writing a separate railway map.
+
+The launcher Composition/build_profile_deltas.py can build both published Windows variants
+using --profile rail, --railway-zip, --stock-exe and --selector-exe.
+To regenerate train_track_geometry.h, run build_track_colliders.py with
+the Railway zip, source directory and output header path as arguments.
+
+Run bridge_road_geometry.py with the extracted source directory and an output model directory
+to rebuild the road crossing bridges. The same support layout in bridge_road_clearance.json
+also feeds build_track_colliders.py when regenerating the native collider table.
+Keep the map marker positions from the supplied bridge_tiles.json files.

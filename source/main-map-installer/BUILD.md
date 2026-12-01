@@ -6,7 +6,7 @@ and base heights are derived from the installed archive, and the track,
 train and bridge anchors use the new terrain datum. The installer leaves
 stock and earlier railway map files in place.
 
-On Windows, close Groundwork, extract Railway Shuttle v0.2.4 and run
+On Windows, close Groundwork, extract Railway Shuttle v0.2.8 and run
 `Install_Railway_Shuttle.cmd` first. Run `Install_Main_Railway_Map.cmd`
 to add **MAIN MAP v2 - Perimeter Railway (Loading Stops)**, then select it in a
 new save slot. Earlier railway saves still use their original map entries.
@@ -39,3 +39,9 @@ rail=source/main-perimeter
 python3 "$src/make_route_entities.py" "$stock" "$stops/stops_route.json" "$rail/perimeter_poses.json" build/stops/stops_entities.json --route-variant stops --track-tiles "$rail/track_tiles.json" --bridge-tiles "$rail/bridge_tiles.json" --runtime-height build/stops/runtime-height.f32 --extra-props "$stops/extra_props.json"
 python3 "$src/build_map_delta.py" "$stock" build/stops/stops_entities.json Main_Perimeter_Loading_Stops_Map_Delta.json --runtime-height build/stops/runtime-height.f32
 ```
+
+The package keeps one set of deltas for each verified stock map revision.
+The Windows wrapper selects the new revisions from Map_Deltas/7b6952967f08
+when that exact source archive is installed. Both revisions use the same
+surveyed track, bridges, loading pads and route coordinates. The revised
+deltas preserve the updated mission, vehicle spawns and dealer pickup pads.

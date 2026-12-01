@@ -20,6 +20,7 @@ import (
 const (
 	stockName         = "main-map.groundwork-simulator-map"
 	stockSHA          = "3e19701655bd26f81b9f7c8634b12ba7d71ca3de34fc8f107189cb5f4c7fad42"
+	updatedStockSHA   = "7b6952967f08c51c56c0557e05d6a7e257ba46c9bb01a7f9f6953dc638660b1d"
 	stockID           = "map-9a76a3b4-af3c-4f3b-aaa3-0c1105a91093"
 	projectName       = "project.json"
 	metaName          = "manifest.json"
@@ -123,7 +124,7 @@ func loadDelta(path string) (delta, string, error) {
 		return d, "", errors.New("unexpected data after the map delta")
 	}
 	route, known := knownRoutes[d.Destination]
-	if d.SourceSHA != stockSHA || d.Project != projectName || !known ||
+	if (d.SourceSHA != stockSHA && d.SourceSHA != updatedStockSHA) || d.Project != projectName || !known ||
 		!isSHA(d.ProjectSHA) || !isSHA(d.ContentSHA) || len(d.Edits) == 0 {
 		return d, "", errors.New("the map delta does not target the supported MAIN MAP v2 archive")
 	}
