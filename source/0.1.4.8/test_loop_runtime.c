@@ -19,9 +19,10 @@ void train_sound_drive(uint32_t phase, float speed, int focused, int braking)
 { (void)phase; (void)speed; (void)focused; (void)braking; }
 uint64_t train_clock(void) { return 100000000; }
 unsigned train_read_interact(uint64_t time) { (void)time; return 0; }
+unsigned train_parking_press_count(void) { return 0; }
 int train_read_vehicle_controls(uint64_t time, float *throttle, float *reverse,
-                                float *brake, unsigned *presses)
-{ (void)time; (void)throttle; (void)reverse; (void)brake; (void)presses; return 0; }
+                                float *brake)
+{ (void)time; (void)throttle; (void)reverse; (void)brake; return 0; }
 
 static void assert_pose_continuity(uint32_t tag, uint32_t length, uint32_t units)
 {

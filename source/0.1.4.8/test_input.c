@@ -34,30 +34,32 @@ static void capture(void*owner){*(uint64_t*)(frame+0x1078)=++tick;train_rider_la
 static void neutral(void*owner){memset(frame,0,sizeof frame);capture(owner);}
 static void key(unsigned action){unsigned char k=action;set(0x1080,held,&k,1);set(0x1098,pressed,&k,1);}
 int main(void){
- void*a=(void*)0x12345000,*b=(void*)0x56789000;float t,r,s;unsigned parks;
+ void*a=(void*)0x12345000,*b=(void*)0x56789000;float t,r,s;
  memset(frame,0xff,sizeof frame);capture(a);assert(foreground_queries==0&&train_native_input_frames==0);
  train_last_active=now;memset(frame,0,sizeof frame);key(75);capture(a);assert(train_read_interact(now)==1);
  neutral(a);
- neutral(a);assert(!train_read_vehicle_controls(now,&t,&r,&s,&parks));
+ neutral(a);assert(!train_read_vehicle_controls(now,&t,&r,&s));
  key(75);capture(a);assert(train_read_interact(now)==1);assert(!train_read_interact(now));
  train_native_input_capture(a,frame);assert(!train_read_interact(now));capture(a);assert(!train_read_interact(now));
  neutral(a);key(75);capture(a);now+=3000001;neutral(a);assert(!train_read_interact(now));
  rider_owner=a;train_has_rider=1;unsigned char keys[]={15,16,17,20};float vals[]={.35f,.4f,.2f};unsigned char aks[]={15,16,17};
  memset(frame,0,sizeof frame);set(0x1080,held,keys,4);unsigned char pk=20;set(0x1098,pressed,&pk,1);map(aks,vals,3);capture(a);
- assert(train_read_vehicle_controls(now,&t,&r,&s,&parks)&&t==.35f&&r==.4f&&s==.2f&&parks==1);
+ assert(train_read_vehicle_controls(now,&t,&r,&s)&&t==.35f&&r==.4f&&s==.2f&&train_parking_press_count()==1);
+ train_has_rider=0;assert(!train_read_vehicle_controls(now,&t,&r,&s)&&train_parking_press_count()==1);
+ train_has_rider=1;
  assert(train_input_use_vehicle_context(a));assert(!train_input_use_vehicle_context(b));
- capture(a);assert(train_read_vehicle_controls(now,&t,&r,&s,&parks)&&parks==1);
- neutral(a);key(20);capture(a);assert(train_read_vehicle_controls(now,&t,&r,&s,&parks)&&parks==2);
+ capture(a);assert(train_read_vehicle_controls(now,&t,&r,&s)&&train_parking_press_count()==1);
+ neutral(a);key(20);capture(a);assert(train_read_vehicle_controls(now,&t,&r,&s)&&train_parking_press_count()==2);
  now += 45000000;neutral(a);key(15);capture(a);
- assert(train_input_use_vehicle_context(a)&&train_read_vehicle_controls(now,&t,&r,&s,&parks)&&t==1);
+ assert(train_input_use_vehicle_context(a)&&train_read_vehicle_controls(now,&t,&r,&s)&&t==1);
  train_last_active=now;
  neutral(a);key(75);capture(a);focus=0;assert(!train_read_interact(now));focus=1;neutral(a);assert(!train_read_interact(now));
  neutral(a);key(75);capture(a);neutral(b);assert(!train_read_interact(now));
- train_has_rider=0;neutral(b);key(20);capture(b);rider_owner=b;train_has_rider=1;assert(train_read_vehicle_controls(now,&t,&r,&s,&parks)&&parks==2);
+ train_has_rider=0;neutral(b);key(20);capture(b);rider_owner=b;train_has_rider=1;assert(train_read_vehicle_controls(now,&t,&r,&s)&&train_parking_press_count()==2);
  /* Empty native trees can retain a nonzero dangling sentinel; length0 avoids it. */
  neutral(b);Tree empty={(uintptr_t)0x538074608,0,0};memcpy(frame+0x1098,&empty,24);capture(b);
  /* Positive analog0.0 is authoritative even when a pedal has a held bit. */
- unsigned char throttle=15;float zero=0;set(0x1080,held,&throttle,1);map(&throttle,&zero,1);capture(b);assert(train_read_vehicle_controls(now,&t,&r,&s,&parks)&&t==0);
+ unsigned char throttle=15;float zero=0;set(0x1080,held,&throttle,1);map(&throttle,&zero,1);capture(b);assert(train_read_vehicle_controls(now,&t,&r,&s)&&t==0);
  /* Match native searches through both internal keys and child nodes. */
  uint64_t set_root[16]={0},set_left[16]={0},set_right[16]={0};
  *(uint16_t*)((char*)set_root+10)=1;*((char*)set_root+12)=16;
@@ -71,9 +73,9 @@ int main(void){
  *(uint16_t*)((char*)map_right+54)=1;*((char*)map_right+56)=17;*(float*)((char*)map_right+8)=.2f;
  map_root[9]=(uintptr_t)map_left;map_root[10]=(uintptr_t)map_right;
  Tree nested_map={(uintptr_t)map_root,1,3};memcpy(frame+0x10c8,&nested_map,24);capture(b);
- assert(train_read_vehicle_controls(now,&t,&r,&s,&parks)&&t==.35f&&r==.4f&&s==.2f);
+ assert(train_read_vehicle_controls(now,&t,&r,&s)&&t==.35f&&r==.4f&&s==.2f);
  /* Native foot actions remain mapped fallbacks before the first mounted context sample. */
- memset(frame,0,sizeof frame);unsigned char foot[]={69,70,74};set(0x1080,held,foot,3);capture(b);assert(train_read_vehicle_controls(now,&t,&r,&s,&parks)&&t==1&&r==1&&s==1);
- now+=3000001;assert(!train_read_vehicle_controls(now,&t,&r,&s,&parks));assert(!train_input_use_vehicle_context(b));
+ memset(frame,0,sizeof frame);unsigned char foot[]={69,70,74};set(0x1080,held,foot,3);capture(b);assert(train_read_vehicle_controls(now,&t,&r,&s)&&t==1&&r==1&&s==1);
+ now+=3000001;assert(!train_read_vehicle_controls(now,&t,&r,&s));assert(!train_input_use_vehicle_context(b));
  puts("PASS native tree input: scoped first-active-frame E, analog+held magnitude, native foot fallback, one-shot E, rider-only park, stale/focus/world expiration");
 }

@@ -27,7 +27,8 @@ typedef struct {
     unsigned park_pressed;
 } RailPedals;
 
-extern int train_read_vehicle_controls(uint64_t, float *, float *, float *, unsigned *) HIDDEN;
+extern int train_read_vehicle_controls(uint64_t, float *, float *, float *) HIDDEN;
+extern unsigned train_parking_press_count(void) HIDDEN;
 extern unsigned train_read_interact(uint64_t) HIDDEN;
 extern uint64_t train_clock(void) HIDDEN;
 static unsigned last_park_press;
@@ -83,11 +84,8 @@ static float move_toward(float value, float target, float step)
 /* 3.125 m is the authored starting point, forty samples from the first end. */
 static void reset_drive(TrainDrive *drive, uint64_t now, unsigned route, unsigned freight)
 {
-    double phase = 100000000.0;
-    if (route)
-        phase = drive->initialized && drive->route == route && drive->freight == freight ?
-                drive->phase : train_route_start(route);
-    *drive = (TrainDrive){ .phase = phase, .last_update = now, .initialized = 1,
+    *drive = (TrainDrive){ .phase = route ? (double)train_route_start(route) : 100000000.0,
+                           .last_update = now, .initialized = 1,
                            .route = route, .freight = freight };
 }
 
@@ -110,13 +108,20 @@ static uint32_t rail_step(TrainDrive *drive, uint64_t now, unsigned keys, int fo
 {
     unsigned route = __atomic_load_n(&train_route_requested, __ATOMIC_ACQUIRE);
     unsigned freight = __atomic_load_n(&train_freight_requested, __ATOMIC_ACQUIRE);
-    if (!drive->initialized || drive->route != route || drive->freight != freight ||
-        now < drive->last_update || now - drive->last_update > RESET_INTERVAL)
+    if (!drive->initialized || drive->route != route || drive->freight != freight) {
         reset_drive(drive, now, route, freight);
+    } else if (now < drive->last_update || now - drive->last_update > RESET_INTERVAL) {
+        // Resume a stalled callback clock without moving or releasing a parked train.
+        drive->last_update = now;
+        drive->speed = 0;
+        drive->automatic = 0;
+        drive->focused = 0;
+    }
 
     float dt = (float)(now - drive->last_update) / 10000000.0f;
     if (dt > 0.100f) dt = 0.100f;
     drive->last_update = now;
+    drive->parking_brake ^= pedals->park_pressed & 1;
 
     if (!focused) {
         drive->speed = 0;
@@ -132,7 +137,6 @@ static uint32_t rail_step(TrainDrive *drive, uint64_t now, unsigned keys, int fo
     drive->toggle_held = toggle_down;
     drive->focused = 1;
 
-    drive->parking_brake ^= pedals->park_pressed & 1;
     float throttle = keys & TRAIN_FORWARD ? 1.0f : pedal(pedals->throttle);
     float reverse = keys & TRAIN_REVERSE ? 1.0f : pedal(pedals->reverse);
     float brake = keys & TRAIN_BRAKE || drive->parking_brake ? 1.0f : pedal(pedals->brake);
@@ -235,6 +239,13 @@ MSABI uint32_t train_drive_tick(uint64_t now)
         int focused = game_focused();
         unsigned keys = 0;
         RailPedals pedals = {0};
+        // The input hook records B only for a seated driver, but E may already
+        // have dismounted them by the time a motion callback samples the edge.
+        unsigned presses = train_parking_press_count();
+        if (train_drive_state.initialized && train_drive_state.route == route &&
+            train_drive_state.freight == freight)
+            pedals.park_pressed = (presses - last_park_press) & 1;
+        last_park_press = presses;
         if (focused) {
             keys = key_down(0x68) * TRAIN_FORWARD
                  | key_down(0x62) * TRAIN_REVERSE
@@ -243,12 +254,7 @@ MSABI uint32_t train_drive_tick(uint64_t now)
             uint64_t rider_tick = __atomic_load_n(&train_rider_last_active, __ATOMIC_ACQUIRE);
             if (rider_tick && now >= rider_tick && now-rider_tick <= 2500000 &&
                 __atomic_load_n(&train_has_rider, __ATOMIC_ACQUIRE)) {
-                unsigned presses = last_park_press;
-                if (train_read_vehicle_controls(now, &pedals.throttle, &pedals.reverse,
-                                                &pedals.brake, &presses)) {
-                    pedals.park_pressed = (presses - last_park_press) & 1;
-                    last_park_press = presses;
-                }
+                train_read_vehicle_controls(now, &pedals.throttle, &pedals.reverse, &pedals.brake);
             }
         }
         phase = rail_step(&train_drive_state, frame_time, keys, focused, &pedals);

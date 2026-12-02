@@ -24,14 +24,14 @@ void train_sound_drive(uint32_t phase, float speed, int focused, int braking)
     (void)braking;
 }
 unsigned train_read_interact(uint64_t now) { (void)now; return interact; }
-int train_read_vehicle_controls(uint64_t now, float *throttle, float *reverse, float *brake, unsigned *park)
+unsigned train_parking_press_count(void) { return park_presses; }
+int train_read_vehicle_controls(uint64_t now, float *throttle, float *reverse, float *brake)
 {
     (void)now;
     if (!valid_frame) return 0;
     *throttle = mapped.throttle;
     *reverse = mapped.reverse;
     *brake = mapped.brake;
-    *park = park_presses;
     return 1;
 }
 
@@ -103,6 +103,47 @@ static void test_paydirt_shortcuts(void)
     assert(train_drive_state.automatic);
 }
 
+static void test_park_gap_and_dismount(void)
+{
+    for (unsigned route = 0; route <= TRAIN_ROUTE_PERIMETER; ++route) {
+        train_route_requested = route;
+        train_freight_requested = route == TRAIN_ROUTE_PERIMETER;
+        TrainDrive drive = {0};
+        uint64_t now = 600000000;
+        digital_step(&drive, now, 0, 1);
+        interval(&drive, &now, 30, TRAIN_FORWARD);
+        rail_step(&drive, now += 1000000, 0, 1, &(RailPedals){ .park_pressed = 1 });
+        interval(&drive, &now, 10, 0);
+        double parked = drive.phase;
+        digital_step(&drive, now += RESET_INTERVAL + 1, 0, 1);
+        interval(&drive, &now, 10, TRAIN_FORWARD);
+        assert(drive.parking_brake && drive.phase == parked && drive.speed == 0.0f);
+    }
+
+    train_drive_state = (TrainDrive){0};
+    qpc_time = -1;
+    uint64_t now = 800000000;
+    train_has_rider = 1;
+    train_rider_last_active = now;
+    train_drive_tick(now);
+    assert(!train_drive_state.parking_brake);
+    ++park_presses; /* Captured in the cab just before the walking hook dismounts. */
+    train_has_rider = 0;
+    train_drive_tick(now += 1000000);
+    assert(train_drive_state.parking_brake);
+    train_has_rider = 1;
+    train_rider_last_active = now += 1000000;
+    train_drive_tick(now);
+    assert(train_drive_state.parking_brake);
+    ++park_presses;
+    train_route_requested = TRAIN_ROUTE_MOUNTAIN;
+    train_freight_requested = 0;
+    train_drive_tick(now += 1000000);
+    assert(!train_drive_state.parking_brake);
+    train_drive_tick(now + 1000000);
+    assert(!train_drive_state.parking_brake);
+}
+
 int main(void)
 {
     TrainDrive drive = {0};
@@ -136,7 +177,9 @@ int main(void)
     interval(&drive, &time, 1, 0);
     interval(&drive, &time, 1, TRAIN_AUTO_TOGGLE);
     assert(drive.automatic);
-    assert(digital_step(&drive, time+RESET_INTERVAL+1, 0, 1) == 100000000);
+    parked = drive.phase;
+    digital_step(&drive, time+RESET_INTERVAL+1, 0, 1);
+    assert(drive.phase == parked && !drive.automatic && drive.speed == 0);
 
     RailPose pose;
     train_get_pose(100000000, &pose);
@@ -223,6 +266,7 @@ int main(void)
         preceding = current;
     }
     test_paydirt_shortcuts();
+    test_park_gap_and_dismount();
     puts("PASS: train motion, boarding, foreground input, and Shift+F6/F7 isolation");
     return 0;
 }

@@ -92,6 +92,59 @@ static int within_query(const TrackBox *box, float x, float z, float radius)
            __builtin_fabsf(box->center.z - z) <= radius + box->reach_z;
 }
 
+static int bridge_deck_height(const TrackBox *box, float x, float z, float *height)
+{
+    /* The generator emits a 5.54 m wide, 0.17 m thick walking deck
+       for every span, separate from its rails and structural members. */
+    if (box->half_size.x != 2.77f || box->half_size.y != .085f ||
+        !within_query(box, x, z, .0f))
+        return 0;
+
+    float qx = box->rotation[0], qy = box->rotation[1];
+    float qz = box->rotation[2], qw = box->rotation[3];
+    float dx = x - box->center.x, dz = z - box->center.z;
+    float up_x = 2*(qx*qy - qw*qz);
+    float up_y = 1 - 2*(qx*qx + qz*qz);
+    float up_z = 2*(qy*qz + qw*qx);
+    if (up_y < .9f)
+        return 0;
+
+    /* Intersect the vertical landing ray with the deck's top face. */
+    float dy = (box->half_size.y - up_x*dx - up_z*dz) / up_y;
+    float right = (1 - 2*(qy*qy + qz*qz))*dx + 2*(qx*qy + qw*qz)*dy
+                  + 2*(qx*qz - qw*qy)*dz;
+    float forward = 2*(qx*qz + qw*qy)*dx + 2*(qy*qz - qw*qx)*dy
+                    + (1 - 2*(qx*qx + qy*qy))*dz;
+    if (__builtin_fabsf(right) > box->half_size.x ||
+        __builtin_fabsf(forward) > box->half_size.z)
+        return 0;
+    *height = box->center.y + dy;
+    return 1;
+}
+
+HIDDEN int train_bridge_exit_floor(const void *simulation, float x, float z,
+                                  float rail_y, float *floor_y)
+{
+    const size_t authored_map_offset = 0x2428;
+    const AuthoredMap *map = (const void *)((const uint8_t *)simulation + authored_map_offset);
+    const TrackGeometry track = geometry_for(map);
+    size_t first = first_near_x(&track, x - track.max_x);
+    size_t end = first_near_x(&track, x + track.max_x);
+    int found = 0;
+    float top = rail_y - 1.0f;
+    for (size_t index = first; index < end; ++index) {
+        float candidate;
+        if (bridge_deck_height(&track.boxes[index], x, z, &candidate) &&
+            candidate > top && candidate <= rail_y + .25f) {
+            top = candidate;
+            found = 1;
+        }
+    }
+    if (found)
+        *floor_y = top + .01f;
+    return found;
+}
+
 void HIDDEN train_append_track_parts(NativeParts *parts, const AuthoredMap *map,
                                      uint64_t xz_bits, float radius)
 {

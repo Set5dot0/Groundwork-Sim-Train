@@ -15,6 +15,12 @@ const float train_view_headings[129] = {
 
 unsigned train_ride_button(void) { return button_state; }
 uint64_t train_clock(void) { return now; }
+int train_bridge_exit_floor(const void *sim, float x, float z, float rail_y, float *floor_y)
+{
+    /* These cases only cover the flat route. */
+    assert(0);
+    return 0;
+}
 
 static int nearly(float a, float b) { return fabsf(a - b) < 0.001f; }
 

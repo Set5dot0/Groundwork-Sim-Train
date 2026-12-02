@@ -54,6 +54,8 @@ extern unsigned train_ride_button(void) __attribute__((visibility("hidden")));
 extern uint64_t train_clock(void) __attribute__((visibility("hidden")));
 extern uint32_t train_published_phase __attribute__((visibility("hidden")));
 extern const float train_view_headings[129] __attribute__((visibility("hidden")));
+extern int train_bridge_exit_floor(const void *, float, float, float, float *)
+    __attribute__((visibility("hidden")));
 static float locomotive_heading(void);
 
 static uintptr_t session_map_id(const void *simulation)
@@ -134,6 +136,13 @@ static void place(WalkingPlayer *player, const float pose[5], float along, float
     player->grounded = 1;
 }
 
+static void step_down(WalkingPlayer *player, const float pose[5])
+{
+    place(player, pose, ride.along, ride.side * TRAIN_EXIT_SIDE, pose[1] + ride.floor_offset);
+    if (ride.reference_phase & TRAIN_ROUTE_MASK)
+        train_bridge_exit_floor(player, player->x, player->z, pose[1], &player->feet_y);
+}
+
 static float locomotive_heading(void)
 {
     uint32_t phase = __atomic_load_n(&train_published_phase, __ATOMIC_ACQUIRE);
@@ -157,8 +166,7 @@ static void clear_ride(void *simulation)
         WalkingPlayer *player = simulation;
         if (player->on_foot == 1) {
             restore_world_look(player);
-            place(player, ride.last_pose, ride.along, ride.side * TRAIN_EXIT_SIDE,
-                  ride.last_pose[1] + ride.floor_offset);
+            step_down(player, ride.last_pose);
             player->first_person = ride.first_person_before;
             player->camera_mode = ride.camera_mode_before;
         }
@@ -193,10 +201,9 @@ int train_ride_player_with_button(void *simulation, const float pose[5], int act
     ride.held = button != 0;
 
     if (__atomic_load_n(&train_has_rider, __ATOMIC_RELAXED)) {
-        float floor_y = pose[1] + ride.floor_offset;
         if (pressed) {
             restore_world_look(player);
-            place(player, pose, ride.along, ride.side * TRAIN_EXIT_SIDE, floor_y);
+            step_down(player, pose);
             player->first_person = ride.first_person_before;
             player->camera_mode = ride.camera_mode_before;
             ride.request_until = 0;

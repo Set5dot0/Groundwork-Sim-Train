@@ -1,4 +1,4 @@
-GROUNDWORK RAILWAY SHUTTLE v0.2.10
+GROUNDWORK RAILWAY SHUTTLE v0.2.11
 Created by SetAName
 Groundwork Simulator 0.1.4.8 for Windows x64
 
@@ -9,6 +9,8 @@ supports and their hitboxes move together. Existing saves use the update.
 On 0.1.4.8, the locomotive cab stays attached when train rendering pauses.
 Rails, bridge decks, side structure and supports use the game collision system.
 Existing Railway maps and saves can load with the update.
+The train keeps its position and parking brake through a paused update.
+Stepping out on bridge decks uses the height at the current exit point.
 
 DRIVING ON MAIN MAP v2
 

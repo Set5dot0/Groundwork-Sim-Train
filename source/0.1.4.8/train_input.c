@@ -261,11 +261,15 @@ int train_input_use_vehicle_context(const void *simulation)
     return snapshot_fresh(train_clock()) && game_focused();
 }
 
+unsigned train_parking_press_count(void)
+{
+    return __atomic_load_n(&input.parking_presses, __ATOMIC_ACQUIRE);
+}
+
 int train_read_vehicle_controls(uint64_t now, float *throttle, float *reverse,
-                                float *service_brake, unsigned *park_presses)
+                                float *service_brake)
 {
     *throttle = *reverse = *service_brake = 0;
-    *park_presses = __atomic_load_n(&input.parking_presses, __ATOMIC_ACQUIRE);
     if (!snapshot_fresh(now) || !__atomic_load_n(&train_has_rider, __ATOMIC_ACQUIRE) ||
         !game_focused())
         return 0;
